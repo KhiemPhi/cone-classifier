@@ -1,0 +1,47 @@
+{
+    "prefix": "reproduce",
+    "dataset": "cub200",
+    "data_path": "data/aper/cub",
+    "shuffle": true,
+    "seed": [
+        1993,
+        1994,
+        1995,
+        1996,
+        1997
+    ],
+    "init_cls": 4,
+    "increment": 4,
+    "total_sessions": 50,
+    "model_name": "softhull",
+    "backbone": "vit_base_patch16_224.augreg_in21k",
+    "epochs": 20,
+    "batch_size": 16,
+    "eval_batch_size": 64,
+    "lr": 0.0003,
+    "lora_rank": 64,
+    "lora_alpha": 16.0,
+    "retrain_epochs": 5,
+    "pack_fraction": 0.1,
+    "cone_scale": 10.0,
+    "budget": 12,
+    "rank": 16,
+    "router_rank": 8,
+    "shrinkage": 0.5,
+    "lam": 0.01,
+    "readout_batch": 128,
+    "max_iter": 2000,
+    "fsr_epochs": 10,
+    "fsr_variants": [
+        "r8a4e10c16",
+        "r8a4e10c16s1",
+        "r8a4e10c16s2"
+    ],
+    "continual_router": "r8a4e10c16",
+    "crt_seeds": [
+        0,
+        1,
+        2
+    ],
+    "num_workers": 0
+}
