@@ -1,12 +1,13 @@
 # Phase A1: class means vs cones, static vs transported, at 100 tasks
 
-Status: 2026-12-17. ImageNet-A and ImageNet-R have 3 seeds (1993-1995), CUB-200 has 1 (1993). CUB-200 seeds 1994 and 1995
-and all 50-task runs are still in progress and are not included.
+Status: 2026-12-17. All three datasets have 3 seeds (1993-1995) at 100 tasks. The 50-task runs are still in progress and are not
+included. The attribution section at the end is interim: one seed on two datasets.
 
 ## Summary
 
-- **Cones beat class means on ImageNet-R (+1.57 points last accuracy) and trail them on ImageNet-A (-1.88)**, in every seed.
-- **Transport helps in every run**: +0.96 on ImageNet-R, and a smaller, less consistent +0.67 on ImageNet-A.
+- **Cones beat class means on ImageNet-R (+1.57 points last accuracy) and CUB-200 (+1.05), and trail them on ImageNet-A (-1.88)**,
+  in every seed.
+- **Transport helps in every run**: +1.65 on CUB-200, +0.96 on ImageNet-R, and a smaller, less consistent +0.67 on ImageNet-A.
 - **No consistent interaction** between memory type and transport.
 - **The ImageNet-A loss comes with small classes.** Building ImageNet-R's memories at ImageNet-A's class sizes turns the cone
   gain into a loss.
@@ -42,20 +43,28 @@ Forgetting is per task.
 | Transport (transported - static) | +0.67 ± 0.59 | +1.35 / +0.33 / +0.33 | +0.96 ± 0.15 | +1.08 / +0.80 / +1.01 |
 | Interaction | +0.07 ± 0.24 | -0.20 / +0.26 / +0.13 | +0.08 ± 0.43 | +0.57 / -0.23 / -0.08 |
 
-### CUB-200, seed 1993 only (%)
+### CUB-200 (%, 3 seeds)
 
-| Memory | last, `lam` 0.01 | last, `lam` 1 | avg, `lam` 0.01 | avg, `lam` 1 |
+| Memory | last, `lam` 0.01 | avg, `lam` 0.01 | forgetting, `lam` 0.01 | last, `lam` 1 | avg, `lam` 1 | forgetting, `lam` 1 |
+|---|---|---|---|---|---|---|
+| Mean, static | 85.81 ± 1.16 | 90.54 ± 2.01 | 9.23 ± 1.69 | 85.81 ± 1.16 | 90.54 ± 2.01 | 9.23 ± 1.69 |
+| Mean, transported | 87.35 ± 1.03 | 91.82 ± 1.43 | 7.39 ± 1.28 | 87.35 ± 1.03 | 91.82 ± 1.43 | 7.39 ± 1.28 |
+| Cone, static | 86.74 ± 1.18 | 90.75 ± 1.95 | 8.90 ± 1.54 | 85.72 ± 1.00 | 90.35 ± 1.82 | 9.12 ± 1.86 |
+| Cone, transported | **88.51** ± 0.89 | **92.13** ± 1.30 | **6.84** ± 1.22 | 87.18 ± 0.73 | 91.84 ± 1.31 | 7.34 ± 1.46 |
+
+| Effect on last accuracy (points) | `lam` 0.01 | by seed | `lam` 1 | by seed |
 |---|---|---|---|---|
-| Mean, static | 86.77 | 86.77 | 92.18 | 92.18 |
-| Mean, transported | 88.30 | 88.30 | 93.10 | 93.10 |
-| Cone, static | 88.04 | 86.77 | 92.48 | 91.97 |
-| Cone, transported | **89.36** | 87.83 | **93.23** | 93.09 |
+| Geometry (cone - mean) | +1.05 ± 0.30 | +1.17 / +0.70 / +1.27 | -0.13 ± 0.28 | -0.23 / -0.34 / +0.19 |
+| Transport (transported - static) | +1.65 ± 0.20 | +1.42 / +1.76 / +1.78 | +1.50 ± 0.19 | +1.29 / +1.53 / +1.68 |
+| Interaction | +0.23 ± 0.52 | -0.21 / +0.81 / +0.08 | -0.08 ± 0.40 | -0.47 / +0.34 / -0.13 |
+
+The cone gain at `lam` 0.01 is smaller on average accuracy: +0.26 ± 0.10.
 
 ### `lam` 1
 
 Chosen on ImageNet-A seed 1993, partly on its test set, and not retuned elsewhere. Transported cone minus transported mean, last
-accuracy: ImageNet-R +1.93 ± 0.22 (vs +1.61 ± 0.17 at `lam` 0.01), ImageNet-A -0.07 ± 0.17 (vs -1.84 ± 0.71), CUB-200 -0.47 (vs
-+1.06). It is not a safe default for every dataset.
+accuracy: ImageNet-R +1.93 ± 0.22 (vs +1.61 ± 0.17 at `lam` 0.01), ImageNet-A -0.07 ± 0.17 (vs -1.84 ± 0.71), CUB-200 -0.17 ± 0.30
+(vs +1.16 ± 0.14). It is not a safe default for every dataset.
 
 ## Why cones trail on ImageNet-A
 
@@ -122,10 +131,72 @@ keep 12. Change in last accuracy vs 12 rays everywhere, mean of 5 draws:
 - The likelier main cause is too many rays for too few images, so that rays follow individual photos. Both fewer rays and a larger
   `lam` remove most of the loss. This is an interpretation consistent with the controls, not a direct measurement.
 
+## Attribution (interim: seed 1993, ImageNet-A and ImageNet-R only)
+
+One seed each, so nothing here is a supported claim yet. Final session of 100 tasks, transported memories, identical generators (up to
+12 rays), metric and query features. Brackets in this section are 95% class-cluster bootstrap intervals (classes resampled), which are
+wider than the image-level intervals above.
+
+### Matched geometries
+
+Last accuracy, `lam` 0.01 for the four hulls. The soft multi-mean temperature (0.03) was chosen by cross-validation on training images.
+
+| Geometry | ImageNet-A (%) | SoftHull minus it | ImageNet-R (%) | SoftHull minus it |
+|---|---|---|---|---|
+| Class mean | 62.80 | -1.65 [-3.59, 0.19] | 77.05 | +1.78 [0.93, 2.63] |
+| Nearest ray | 58.06 | +3.09 [1.71, 4.63] | 78.03 | +0.80 [0.33, 1.31] |
+| Soft multi-mean | 59.78 | +1.38 [0.20, 2.69] | 79.15 | -0.32 [-0.77, 0.19] |
+| Linear subspace | 60.17 | +0.99 [0.27, 1.75] | 78.25 | +0.58 [0.10, 1.11] |
+| Affine hull | 58.00 | +3.16 [1.22, 4.98] | 73.97 | +4.87 [3.58, 6.13] |
+| Convex hull | 57.67 | +3.49 [1.20, 5.49] | 75.15 | +3.68 [2.70, 4.69] |
+| Cone (SoftHull) | 61.16 | | 78.83 | |
+
+| Constraint on the weights (points) | ImageNet-A | ImageNet-R |
+|---|---|---|
+| Nonnegative | +0.33 [-0.74, 1.36] | +0.88 [0.38, 1.40] |
+| Sum to one | -2.83 [-4.59, -0.90] | -3.98 [-5.08, -2.87] |
+
+### Vector transport and scatter transport, separated (points, last accuracy)
+
+| Memory | Transported part | ImageNet-A | ImageNet-R |
+|---|---|---|---|
+| Class mean | stored vectors | +1.25 [-0.16, 2.82] | +0.75 [-0.20, 1.92] |
+| Class mean | scatter | -0.07 [-0.40, 0.25] | -0.22 [-0.36, -0.07] |
+| Cone | stored vectors | +0.95 [-0.18, 2.21] | +1.39 [0.63, 2.29] |
+| Cone | scatter | -0.16 [-0.73, 0.39] | -0.22 [-0.49, 0.03] |
+
+### Cross-validated cone settings
+
+Chosen on training images of seed 1993, averaged over all three datasets. Last accuracy minus class mean (points):
+
+| Choice | Setting | ImageNet-A | ImageNet-R |
+|---|---|---|---|
+| Any ray count | 24 rays, `lam` 1 | -0.99 [-2.72, 0.73] | +2.35 [1.56, 3.16] |
+| 12 rays | 12 rays, `lam` 1 | +0.07 [-1.72, 1.78] | +2.13 [1.38, 2.89] |
+
+### Penalty and ray duplication (ImageNet-A only)
+
+Repeating a ray leaves the cone unchanged, so any change comes from the penalty. Change in last accuracy on the altered classes (points):
+
+| Penalty | Rays of half the classes repeated 4 times | 47 classes cut to 2-11 rays |
+|---|---|---|
+| none | 0.00 | -2.83 [-3.96, -1.74] |
+| `lam` a², `lam` 0.01 (released) | +0.23 [0.04, 0.51] | -2.60 [-3.67, -1.58] |
+| `lam` a², `lam` 1 | +4.55 [3.14, 6.00] | -7.35 [-9.37, -5.35] |
+| `lam` (K/12) a², `lam` 1 | 0.00 | -0.64 [-1.46, 0.24] |
+
+### Early reading, to be tested on the remaining seeds
+
+- Much of the cone gain on ImageNet-R may come from storing several vectors rather than from the cone: a linear subspace on the same
+  rays is within 0.58 points, and soft multi-mean is slightly ahead of SoftHull.
+- Transport acts through the stored vectors. Transporting the scatter shows no benefit.
+- The released penalty depends on how many rays describe a cone, strongly at `lam` 1. Scaling it by the ray count removes the
+  duplication effect.
+
 ## Limits
 
 - Three seeds at most. Seeds change the class order and training, but share the same train and test images.
-- Sections 1 and 3 use one seed. The ray settings in section 2 were compared on the test sets, including the 2-ray
+- Sections 1 and 3, the CUB-200 ray-count control and the attribution section use one seed. The ray settings in section 2 were compared on the test sets, including the 2-ray
   candidate.
 - A 12-ray cone stores up to 12 times as many vectors as a class mean, so the geometry effect includes extra storage.
 - These are single-router results. They are not comparable with the full SoftHull numbers in `expected.md`.
