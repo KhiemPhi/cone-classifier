@@ -12,6 +12,8 @@ and all 50-task runs are still in progress and are not included.
   gain into a loss.
 - **Uneven ray counts are not the main cause.** With exactly 12 rays for every class, cones still lose on ImageNet-A. With 2 rays
   per class, or a larger `lam`, they are level with class means but not ahead.
+- **2 rays for every class at `lam` 0.01 never clearly loses to class means** on the three datasets, and keeps most of the cone gain
+  on ImageNet-R and CUB-200. It was picked after seeing test results, so it is a candidate, not a confirmed setting.
 
 ## Setup
 
@@ -89,6 +91,19 @@ ImageNet-A, 3 seeds, transported, last accuracy (%):
 
 On average accuracy (every 10th task), cones stay about 0.4-0.6 points behind class means even in the best of these setups.
 
+#### All three datasets
+
+Transported cone minus transported mean, last accuracy (points):
+
+| Dataset | Up to 12 rays, `lam` 0.01 (original) | Exactly 2 rays, `lam` 0.01 | Up to 12 rays, `lam` 1 | Exactly 2 rays, `lam` 1 |
+|---|---|---|---|---|
+| ImageNet-A (3 seeds) | -1.84 ± 0.71 | -0.13 ± 0.35 | -0.07 ± 0.17 | -0.48 ± 0.65 |
+| ImageNet-R (3 seeds) | +1.61 ± 0.17 | +1.26 ± 0.30 | +1.93 ± 0.22 | +1.01 ± 0.34 |
+| CUB-200 (1 seed) | +1.06 [0.17, 1.95] | +0.81 [0.04, 1.57] | -0.47 [-1.27, 0.34] | -2.88 [-4.03, -1.82] |
+
+Every ImageNet-R and CUB-200 class has at least 32 training images, so "up to 12" is exactly 12 rays there. Going from 12 rays to 2
+at `lam` 0.01 costs about 0.3 points on those two datasets, so most of the cone gain does not come from storing many more vectors.
+
 ### 3. Fewer rays than other classes
 
 ImageNet-R seed 1993, all images kept. 47 random classes get the ray counts (2-11) of ImageNet-A's small classes and the other 153
@@ -110,6 +125,7 @@ keep 12. Change in last accuracy vs 12 rays everywhere, mean of 5 draws:
 ## Limits
 
 - Three seeds at most. Seeds change the class order and training, but share the same train and test images.
-- Sections 1 and 3 use one seed. The ray settings in section 2 were compared on the test set.
+- Sections 1 and 3 use one seed. The ray settings in section 2 were compared on the test sets, including the 2-ray
+  candidate.
 - A 12-ray cone stores up to 12 times as many vectors as a class mean, so the geometry effect includes extra storage.
 - These are single-router results. They are not comparable with the full SoftHull numbers in `expected.md`.
