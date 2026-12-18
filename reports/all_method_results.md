@@ -74,7 +74,8 @@ Accuracy (%) over all classes after the last task, mean ± SD over three seeds. 
 ## Notes
 
 - **Settings** were chosen by cross-validation on training images of ImageNet-A and ImageNet-R. The original SoftHull keeps its released penalty (0.01) and is never tuned.
-- **The soft multi-prototype's 12-ray CUB-200 scores are low** because its temperature was tuned on the other two datasets. Tuned on CUB-200's own training images, it reaches 88.03 at 100 tasks and 86.53 at 50.
+- **The soft multi-prototype's 12-ray CUB-200 scores are low** because its temperature was tuned on the other two datasets. Tuned on CUB-200's own training images, it reaches 88.03 at 100 tasks and 86.53 at 50. The linear subspace is affected too: 88.58 at 100 tasks and 87.08 at 50, level with SoftHull.
+- **Against the strongest alternative tuned on its own dataset,** SoftHull is better in 1 of 12 comparisons at 100 tasks (ImageNet-R, 12 rays, evidence-weighted: +0.36 [+0.14, +0.59]), in none at 50 tasks, and worse in none, after correction for multiple comparisons.
 - **Two-ray results are exploratory:** two rays was first chosen after seeing test results. With two rays, "SoftHull, original" is the original rule on two rays, not the released 12-ray method.
 - **No independent confirmation:** all three test sets had already informed the method's development.
 - These are single-router class-memory readouts, not the full released pipeline, whose reported accuracies are higher.

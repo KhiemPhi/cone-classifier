@@ -1,0 +1,42 @@
+cub200:1993 fold 1 K 12 14s worst 0.0e+00
+cub200:1993 fold 2 K 12 26s worst 0.0e+00
+cub200:1993 fold 3 K 12 39s worst 0.0e+00
+cub200:1993 fold 4 K 12 51s worst 0.0e+00
+cub200:1993 fold 5 K 12 64s worst 0.0e+00
+DONE cub200:1993 7
+cub200:1994 fold 1 K 12 13s worst 0.0e+00
+cub200:1994 fold 2 K 12 25s worst 0.0e+00
+cub200:1994 fold 3 K 12 38s worst 0.0e+00
+cub200:1994 fold 4 K 12 50s worst 0.0e+00
+cub200:1994 fold 5 K 12 63s worst 0.0e+00
+DONE cub200:1994 7
+cub200:1995 fold 1 K 12 14s worst 0.0e+00
+cub200:1995 fold 2 K 12 25s worst 0.0e+00
+cub200:1995 fold 3 K 12 38s worst 0.0e+00
+cub200:1995 fold 4 K 12 50s worst 0.0e+00
+cub200:1995 fold 5 K 12 63s worst 0.0e+00
+DONE cub200:1995 7
+imageneta:1994 fold 1 K 12 11s worst 0.0e+00
+imageneta:1994 fold 2 K 12 21s worst 0.0e+00
+imageneta:1994 fold 3 K 12 31s worst 0.0e+00
+imageneta:1994 fold 4 K 12 41s worst 0.0e+00
+imageneta:1994 fold 5 K 12 51s worst 0.0e+00
+DONE imageneta:1994 7
+imageneta:1995 fold 1 K 12 10s worst 0.0e+00
+imageneta:1995 fold 2 K 12 20s worst 0.0e+00
+imageneta:1995 fold 3 K 12 30s worst 0.0e+00
+imageneta:1995 fold 4 K 12 40s worst 0.0e+00
+imageneta:1995 fold 5 K 12 50s worst 0.0e+00
+DONE imageneta:1995 7
+imagenetr:1994 fold 1 K 12 17s worst 0.0e+00
+imagenetr:1994 fold 2 K 12 33s worst 0.0e+00
+imagenetr:1994 fold 3 K 12 49s worst 0.0e+00
+imagenetr:1994 fold 4 K 12 66s worst 0.0e+00
+imagenetr:1994 fold 5 K 12 83s worst 0.0e+00
+DONE imagenetr:1994 7
+imagenetr:1995 fold 1 K 12 18s worst 0.0e+00
+imagenetr:1995 fold 2 K 12 35s worst 0.0e+00
+imagenetr:1995 fold 3 K 12 52s worst 0.0e+00
+imagenetr:1995 fold 4 K 12 69s worst 0.0e+00
+imagenetr:1995 fold 5 K 12 86s worst 0.0e+00
+DONE imagenetr:1995 7

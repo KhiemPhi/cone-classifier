@@ -1,0 +1,16 @@
+{
+ "class mean": "mean",
+ "soft, plain": "soft|2|0|uniform|0.05",
+ "soft, upgraded": "soft|12|10|count|0.01",
+ "subspace, plain": "subspace|12|0|1",
+ "subspace, upgraded": "subspace|12|20|0.1",
+ "SoftHull now (evidence)": "hull|12|0|0.0833|1.0|0.0",
+ "+ discount": "hull|12|0|0.0833|1.0|0.0",
+ "+ discount + chance": "hull|12|0|0.0833|1.0|0.0",
+ "+ shrinkage only": "hull|12|10|0.0000|1.0|0.0",
+ "SoftHull, all three": "hull|12|10|0.0000|1.0|0.0",
+ "soft, upgraded, K=2": "soft|2|20|uniform|0.01",
+ "SoftHull, all three, K=2": "hull|2|20|0.0000|1.0|0.5",
+ "soft, upgraded, K=12": "soft|12|10|count|0.01",
+ "SoftHull, all three, K=12": "hull|12|10|0.0000|1.0|0.0"
+}

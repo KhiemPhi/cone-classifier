@@ -1,0 +1,14 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[load_backbone] LoRA rank 8 alpha 4 on 24 layers, 442,368 adapter params
+imageneta:1994:100 relative difference from cached features 0.0028478805907070637
+[load_backbone] LoRA rank 8 alpha 4 on 24 layers, 442,368 adapter params
+imageneta:1995:100 relative difference from cached features 2.759785274975002e-06
+[load_backbone] LoRA rank 8 alpha 4 on 24 layers, 442,368 adapter params
+cub200:1994:100 relative difference from cached features 1.2034975043206941e-06
+[load_backbone] LoRA rank 8 alpha 4 on 24 layers, 442,368 adapter params
+cub200:1995:100 relative difference from cached features 0.0029624812304973602
+[load_backbone] LoRA rank 8 alpha 4 on 24 layers, 442,368 adapter params
+imagenetr:1994:100 relative difference from cached features 1.5470762946279137e-06
+[load_backbone] LoRA rank 8 alpha 4 on 24 layers, 442,368 adapter params
+imagenetr:1995:100 relative difference from cached features 1.3516516901290743e-06

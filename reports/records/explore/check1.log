@@ -1,0 +1,77 @@
+cub200:1993 fold 1 K 2 12s
+cub200:1993 fold 1 K 12 15s
+cub200:1993 fold 2 K 2 27s
+cub200:1993 fold 2 K 12 28s
+cub200:1993 fold 3 K 2 40s
+cub200:1993 fold 3 K 12 42s
+cub200:1993 fold 4 K 2 54s
+cub200:1993 fold 4 K 12 56s
+cub200:1993 fold 5 K 2 68s
+cub200:1993 fold 5 K 12 70s
+DONE cub200:1993 4 settings 70s
+cub200:1994 fold 1 K 2 12s
+cub200:1994 fold 1 K 12 14s
+cub200:1994 fold 2 K 2 26s
+cub200:1994 fold 2 K 12 28s
+cub200:1994 fold 3 K 2 39s
+cub200:1994 fold 3 K 12 41s
+cub200:1994 fold 4 K 2 53s
+cub200:1994 fold 4 K 12 56s
+cub200:1994 fold 5 K 2 67s
+cub200:1994 fold 5 K 12 69s
+DONE cub200:1994 4 settings 69s
+cub200:1995 fold 1 K 2 12s
+cub200:1995 fold 1 K 12 15s
+cub200:1995 fold 2 K 2 27s
+cub200:1995 fold 2 K 12 28s
+cub200:1995 fold 3 K 2 40s
+cub200:1995 fold 3 K 12 42s
+cub200:1995 fold 4 K 2 54s
+cub200:1995 fold 4 K 12 56s
+cub200:1995 fold 5 K 2 67s
+cub200:1995 fold 5 K 12 69s
+DONE cub200:1995 4 settings 69s
+imageneta:1994 fold 1 K 2 10s
+imageneta:1994 fold 1 K 12 12s
+imageneta:1994 fold 2 K 2 22s
+imageneta:1994 fold 2 K 12 23s
+imageneta:1994 fold 3 K 2 33s
+imageneta:1994 fold 3 K 12 34s
+imageneta:1994 fold 4 K 2 44s
+imageneta:1994 fold 4 K 12 46s
+imageneta:1994 fold 5 K 2 56s
+imageneta:1994 fold 5 K 12 57s
+DONE imageneta:1994 4 settings 57s
+imageneta:1995 fold 1 K 2 10s
+imageneta:1995 fold 1 K 12 11s
+imageneta:1995 fold 2 K 2 21s
+imageneta:1995 fold 2 K 12 23s
+imageneta:1995 fold 3 K 2 33s
+imageneta:1995 fold 3 K 12 34s
+imageneta:1995 fold 4 K 2 46s
+imageneta:1995 fold 4 K 12 47s
+imageneta:1995 fold 5 K 2 60s
+imageneta:1995 fold 5 K 12 61s
+DONE imageneta:1995 4 settings 61s
+imagenetr:1994 fold 1 K 2 15s
+imagenetr:1994 fold 1 K 12 17s
+imagenetr:1994 fold 2 K 2 32s
+imagenetr:1994 fold 2 K 12 35s
+imagenetr:1994 fold 3 K 2 50s
+imagenetr:1994 fold 3 K 12 52s
+imagenetr:1994 fold 4 K 2 67s
+imagenetr:1994 fold 4 K 12 70s
+imagenetr:1994 fold 5 K 2 85s
+imagenetr:1994 fold 5 K 12 87s
+DONE imagenetr:1994 4 settings 87s
+imagenetr:1995 fold 1 K 2 15s
+imagenetr:1995 fold 1 K 12 17s
+imagenetr:1995 fold 2 K 2 32s
+imagenetr:1995 fold 2 K 12 35s
+imagenetr:1995 fold 3 K 2 49s
+imagenetr:1995 fold 3 K 12 51s
+imagenetr:1995 fold 4 K 2 61s
+imagenetr:1995 fold 4 K 12 62s
+imagenetr:1995 fold 5 K 2 72s
+imagenetr:1995 fold 5 K 12 74s
+DONE imagenetr:1995 4 settings 74s

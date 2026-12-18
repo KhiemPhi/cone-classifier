@@ -1,0 +1,6 @@
+{
+ "soft, plain": "soft|2|0|uniform|0.05",
+ "soft, best": "soft|12|10|count|0.01",
+ "SoftHull now": "hull|12|0|0.0833|1.0|0.0",
+ "class mean": "mean"
+}
