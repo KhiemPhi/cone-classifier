@@ -1,0 +1,77 @@
+{
+ "frontier_memory": {
+  "imageneta": [
+   "1 class mean",
+   "10 C ew",
+   "D2 ew",
+   "D4 ew",
+   "D6 ew"
+  ],
+  "imagenetr": [
+   "1 class mean",
+   "8 B l2",
+   "10 B ew",
+   "10 C ew",
+   "U2 ew",
+   "D4 ew",
+   "U4 ew"
+  ],
+  "cub200": [
+   "1 class mean",
+   "5 reference",
+   "10 B ew",
+   "10 C ew",
+   "U6 l2",
+   "D2 ew",
+   "U2 ew",
+   "U4 ew",
+   "U6 ew"
+  ]
+ },
+ "frontier_mean": [
+  "1 class mean",
+  "7 ew K12",
+  "10 B ew",
+  "10 C ew",
+  "D2 ew",
+  "D4 ew",
+  "D6 ew"
+ ],
+ "frontier_memory_latency_imagenetr": {
+  "1": [
+   "1 class mean",
+   "2 nearest K2",
+   "3 soft K2",
+   "4 SoftHull K2 l2",
+   "7 ew K12",
+   "8 B l2",
+   "10 B ew",
+   "10 C ew",
+   "11 soft matched",
+   "12 subspace matched",
+   "U2 ew",
+   "D4 ew",
+   "U4 ew",
+   "D6 ew",
+   "U6 ew"
+  ],
+  "512": [
+   "1 class mean",
+   "2 nearest K2",
+   "3 soft K2",
+   "4 SoftHull K2 l2",
+   "6 kl2 K12",
+   "7 ew K12",
+   "8 B l2",
+   "10 B ew",
+   "10 C ew",
+   "11 soft matched",
+   "12 subspace matched",
+   "U2 ew",
+   "D4 ew",
+   "U4 ew",
+   "D6 ew",
+   "U6 ew"
+  ]
+ }
+}

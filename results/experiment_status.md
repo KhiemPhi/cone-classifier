@@ -1,6 +1,6 @@
 # Experiment status
 
-Last updated: 2026-12-18 05:20 UTC. All runs are finished; nothing is running. Results are in [phase_a1_analysis.md](phase_a1_analysis.md).
+Last updated: 2026-12-18. Phases A1 and A2 are finished; nothing is running. Start with the [summary](softhull_summary.md).
 
 Legend: ✅ finished · ✅ running · ✅ queued
 
@@ -54,9 +54,24 @@ Old training images are re-encoded with the current router, for evaluation only.
 | ImageNet-R | ✅ | ✅ | ✅ |
 | CUB-200 | ✅ | ✅ | ✅ |
 
+## Phase A2: evidence-adaptive SoftHull
+
+| Step | Runs | Status |
+|---|---|---|
+| Duplication invariance and exact two-ray solver | seed 1993 | ✅ |
+| Cross-validation on training images | ImageNet-A and ImageNet-R, seed 1993 | ✅ |
+| Frozen arms, 100 tasks | 3 datasets, 3 seeds | ✅ |
+| Frozen arms, 50 tasks | 3 datasets, 3 seeds | ✅ |
+| Class-size intervention, 5 draws per seed | ImageNet-R, 3 seeds | ✅ |
+| Transport and oracle, 100 tasks | 3 datasets, 3 seeds | ✅ |
+| Latency, Pareto analysis, reports | | ✅ |
+| Confirmation of two evidence-weighted rays on an unused dataset | | not started |
+
 ## Outputs
 
-- Analysis and claims: [phase_a1_analysis.md](phase_a1_analysis.md)
+- Summary of the project: [softhull_summary.md](softhull_summary.md)
+- A2 overview and reports: [../reports/a2_overview.md](../reports/a2_overview.md)
+- A1 analysis and claims: [phase_a1_analysis.md](phase_a1_analysis.md)
 - Full tables: [phase_a1_attribution_tables.md](phase_a1_attribution_tables.md), [phase_a1_oracle_tables.md](phase_a1_oracle_tables.md)
 - Per-seed values: [phase_a1_effects_per_seed.csv](phase_a1_effects_per_seed.csv), [phase_a1_oracle_effects_per_seed.csv](phase_a1_oracle_effects_per_seed.csv)
 - Figures: [figures/phase_a1](figures/phase_a1)
