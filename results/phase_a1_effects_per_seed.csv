@@ -1,0 +1,908 @@
+table,dataset,tasks,quantity,metric,mean,sd,class_ci_low,class_ci_high,seed_t_low,seed_t_high,seed_1993,seed_1994,seed_1995,verdict
+geometry,imageneta,100,mean|vec-tr|met-tr,last,61.4,1.891,57.403,64.816,56.702,66.098,62.804,62.146,59.25,
+geometry,imageneta,100,g|cone|12|l2|0.01 minus mean|vec-tr|met-tr,last,-1.843,0.712,-3.442,-0.278,-3.612,-0.074,-1.646,-1.251,-2.633,SUPPORTED
+geometry,imagenetr,100,mean|vec-tr|met-tr,last,76.939,0.268,75.181,78.559,76.273,77.604,77.05,77.133,76.633,
+geometry,imagenetr,100,g|cone|12|l2|0.01 minus mean|vec-tr|met-tr,last,1.611,0.167,0.915,2.311,1.196,2.026,1.783,1.45,1.6,SUPPORTED
+geometry,cub200,100,mean|vec-tr|met-tr,last,87.348,1.025,85.116,89.366,84.801,89.895,88.295,87.489,86.26,
+geometry,cub200,100,g|cone|12|l2|0.01 minus mean|vec-tr|met-tr,last,1.159,0.136,0.225,2.14,0.821,1.498,1.06,1.103,1.315,SUPPORTED
+geometry,imageneta,100,g|nearest|12|-|0,last,56.704,2.243,52.264,60.77,51.131,62.277,58.065,57.933,54.115,
+geometry,imageneta,100,g|cone|12|l2|0.01 minus g|nearest|12|-|0,last,2.853,0.311,1.861,4.006,2.08,3.626,3.094,2.962,2.502,SUPPORTED
+geometry,imagenetr,100,g|nearest|12|-|0,last,77.894,0.162,76.186,79.535,77.492,78.297,78.033,77.933,77.717,
+geometry,imagenetr,100,g|cone|12|l2|0.01 minus g|nearest|12|-|0,last,0.656,0.142,0.258,1.089,0.303,1.008,0.8,0.65,0.517,SUPPORTED
+geometry,cub200,100,g|nearest|12|-|0,last,87.122,0.435,84.894,89.205,86.041,88.203,87.489,87.235,86.641,
+geometry,cub200,100,g|cone|12|l2|0.01 minus g|nearest|12|-|0,last,1.385,0.467,0.812,1.957,0.225,2.546,1.866,1.357,0.933,SUPPORTED
+geometry,imageneta,100,g|soft|12|-|0.03,last,58.481,2.357,53.864,62.447,52.625,64.338,59.776,59.908,55.76,
+geometry,imageneta,100,g|cone|12|l2|0.01 minus g|soft|12|-|0.03,last,1.075,0.274,-0.135,2.37,0.394,1.756,1.382,0.987,0.856,NOT SUPPORTED
+geometry,imagenetr,100,g|soft|12|-|0.03,last,78.783,0.394,77.112,80.409,77.804,79.762,79.15,78.833,78.367,
+geometry,imagenetr,100,g|cone|12|l2|0.01 minus g|soft|12|-|0.03,last,-0.233,0.093,-0.655,0.209,-0.464,-0.003,-0.317,-0.25,-0.133,NOT SUPPORTED
+geometry,cub200,100,g|soft|12|-|0.03,last,88.027,1.247,85.84,89.958,84.929,91.124,89.059,88.38,86.641,
+geometry,cub200,100,g|cone|12|l2|0.01 minus g|soft|12|-|0.03,last,0.481,0.394,-0.174,1.122,-0.498,1.459,0.297,0.212,0.933,NOT SUPPORTED
+geometry,imageneta,100,g|subspace|12|l2|0.01,last,59.096,2.516,54.949,62.839,52.846,65.345,60.171,60.895,56.221,
+geometry,imageneta,100,g|cone|12|l2|0.01 minus g|subspace|12|l2|0.01,last,0.461,0.497,0.088,0.844,-0.774,1.696,0.987,0.0,0.395,NOT SUPPORTED
+geometry,imagenetr,100,g|subspace|12|l2|0.01,last,77.989,0.356,76.296,79.648,77.104,78.873,78.25,78.133,77.583,
+geometry,imagenetr,100,g|cone|12|l2|0.01 minus g|subspace|12|l2|0.01,last,0.561,0.102,0.213,0.921,0.308,0.814,0.583,0.45,0.65,SUPPORTED
+geometry,cub200,100,g|subspace|12|l2|0.01,last,88.408,0.964,86.245,90.368,86.014,90.802,89.44,88.253,87.532,
+geometry,cub200,100,g|cone|12|l2|0.01 minus g|subspace|12|l2|0.01,last,0.099,0.218,-0.204,0.42,-0.442,0.64,-0.085,0.339,0.042,NOT SUPPORTED
+geometry,imageneta,100,g|affine|12|l2|0.01,last,57.253,2.456,53.333,61.018,51.15,63.355,57.999,59.25,54.51,
+geometry,imageneta,100,g|cone|12|l2|0.01 minus g|affine|12|l2|0.01,last,2.304,0.776,0.98,3.592,0.376,4.232,3.16,1.646,2.107,SUPPORTED
+geometry,imagenetr,100,g|affine|12|l2|0.01,last,73.806,0.142,71.882,75.716,73.453,74.158,73.967,73.75,73.7,
+geometry,imagenetr,100,g|cone|12|l2|0.01 minus g|affine|12|l2|0.01,last,4.744,0.184,3.652,5.861,4.288,5.2,4.867,4.833,4.533,SUPPORTED
+geometry,cub200,100,g|affine|12|l2|0.01,last,88.21,1.018,86.056,90.204,85.682,90.739,89.228,88.21,87.193,
+geometry,cub200,100,g|cone|12|l2|0.01 minus g|affine|12|l2|0.01,last,0.297,0.147,-0.129,0.701,-0.068,0.662,0.127,0.382,0.382,NOT SUPPORTED
+geometry,imageneta,100,g|convex|12|l2|0.01,last,55.651,3.216,52.057,59.168,47.662,63.639,57.67,57.34,51.942,
+geometry,imageneta,100,g|cone|12|l2|0.01 minus g|convex|12|l2|0.01,last,3.906,0.666,2.073,5.607,2.252,5.56,3.489,3.555,4.674,SUPPORTED
+geometry,imagenetr,100,g|convex|12|l2|0.01,last,74.861,0.53,72.982,76.706,73.546,76.176,75.15,75.183,74.25,
+geometry,imagenetr,100,g|cone|12|l2|0.01 minus g|convex|12|l2|0.01,last,3.689,0.292,2.745,4.585,2.964,4.414,3.683,3.4,3.983,SUPPORTED
+geometry,cub200,100,g|convex|12|l2|0.01,last,88.097,0.872,85.967,90.099,85.932,90.262,88.931,88.168,87.193,
+geometry,cub200,100,g|cone|12|l2|0.01 minus g|convex|12|l2|0.01,last,0.41,0.024,0.042,0.797,0.349,0.471,0.424,0.424,0.382,SUPPORTED
+geometry,imageneta,100,g|cone|12|l2|0.01,last,59.557,2.55,55.44,63.395,53.222,65.891,61.159,60.895,56.616,
+geometry,imagenetr,100,g|cone|12|l2|0.01,last,78.55,0.301,76.902,80.13,77.801,79.299,78.833,78.583,78.233,
+geometry,cub200,100,g|cone|12|l2|0.01,last,88.507,0.894,86.405,90.447,86.287,90.727,89.355,88.592,87.574,
+geometry,imageneta,100,mean|vec-tr|met-tr,avg5,68.345,3.019,64.133,71.711,60.847,75.844,70.483,69.661,64.892,
+geometry,imageneta,100,g|cone|12|l2|0.01 minus mean|vec-tr|met-tr,avg5,-1.979,0.462,-3.286,-0.72,-3.127,-0.831,-1.511,-1.991,-2.435,SUPPORTED
+geometry,imagenetr,100,mean|vec-tr|met-tr,avg5,81.317,0.625,79.822,82.816,79.764,82.869,81.18,81.999,80.772,
+geometry,imagenetr,100,g|cone|12|l2|0.01 minus mean|vec-tr|met-tr,avg5,0.968,0.389,0.315,1.62,0.001,1.934,1.299,0.539,1.065,SUPPORTED
+geometry,cub200,100,mean|vec-tr|met-tr,avg5,90.766,1.437,89.073,92.303,87.197,94.336,91.967,91.159,89.174,
+geometry,cub200,100,g|cone|12|l2|0.01 minus mean|vec-tr|met-tr,avg5,0.474,0.155,-0.303,1.204,0.089,0.86,0.324,0.465,0.634,NOT SUPPORTED
+geometry,imageneta,100,g|nearest|12|-|0,avg5,63.206,3.39,58.317,67.223,54.785,71.627,65.273,65.051,59.294,
+geometry,imageneta,100,g|cone|12|l2|0.01 minus g|nearest|12|-|0,avg5,3.16,0.54,2.058,4.336,1.82,4.501,3.698,2.619,3.163,SUPPORTED
+geometry,imagenetr,100,g|nearest|12|-|0,avg5,81.741,0.179,80.085,83.332,81.297,82.186,81.804,81.88,81.539,
+geometry,imagenetr,100,g|cone|12|l2|0.01 minus g|nearest|12|-|0,avg5,0.543,0.213,0.195,0.955,0.015,1.072,0.674,0.658,0.298,SUPPORTED
+geometry,cub200,100,g|nearest|12|-|0,avg5,90.418,1.458,88.501,92.126,86.796,94.04,91.395,91.118,88.742,
+geometry,cub200,100,g|cone|12|l2|0.01 minus g|nearest|12|-|0,avg5,0.823,0.287,0.396,1.269,0.109,1.536,0.896,0.506,1.066,SUPPORTED
+geometry,imageneta,100,g|soft|12|-|0.03,avg5,65.372,3.802,60.362,69.244,55.928,74.817,67.808,67.318,60.991,
+geometry,imageneta,100,g|cone|12|l2|0.01 minus g|soft|12|-|0.03,avg5,0.994,0.576,-0.105,2.218,-0.437,2.424,1.163,0.352,1.466,NOT SUPPORTED
+geometry,imagenetr,100,g|soft|12|-|0.03,avg5,82.64,0.267,81.0,84.221,81.978,83.303,82.831,82.756,82.335,
+geometry,imagenetr,100,g|cone|12|l2|0.01 minus g|soft|12|-|0.03,avg5,-0.356,0.14,-0.817,0.112,-0.705,-0.007,-0.352,-0.218,-0.498,NOT SUPPORTED
+geometry,cub200,100,g|soft|12|-|0.03,avg5,90.947,1.65,89.076,92.625,86.849,95.045,92.195,91.57,89.077,
+geometry,cub200,100,g|cone|12|l2|0.01 minus g|soft|12|-|0.03,avg5,0.294,0.38,-0.187,0.736,-0.65,1.237,0.096,0.053,0.731,NOT SUPPORTED
+geometry,imageneta,100,g|subspace|12|l2|0.01,avg5,66.087,3.62,61.615,69.733,57.094,75.081,68.394,67.954,61.915,
+geometry,imageneta,100,g|cone|12|l2|0.01 minus g|subspace|12|l2|0.01,avg5,0.279,0.488,-0.111,0.698,-0.933,1.49,0.578,-0.284,0.542,NOT SUPPORTED
+geometry,imagenetr,100,g|subspace|12|l2|0.01,avg5,81.823,0.161,80.138,83.443,81.423,82.224,81.866,81.959,81.645,
+geometry,imagenetr,100,g|cone|12|l2|0.01 minus g|subspace|12|l2|0.01,avg5,0.461,0.234,0.154,0.77,-0.12,1.042,0.612,0.579,0.192,SUPPORTED
+geometry,cub200,100,g|subspace|12|l2|0.01,avg5,91.156,1.577,89.276,92.835,87.238,95.073,92.421,91.656,89.389,
+geometry,cub200,100,g|cone|12|l2|0.01 minus g|subspace|12|l2|0.01,avg5,0.085,0.293,-0.14,0.327,-0.643,0.814,-0.131,-0.033,0.419,NOT SUPPORTED
+geometry,imageneta,100,g|affine|12|l2|0.01,avg5,62.002,3.429,57.556,65.954,53.484,70.52,63.977,63.986,58.043,
+geometry,imageneta,100,g|cone|12|l2|0.01 minus g|affine|12|l2|0.01,avg5,4.364,0.657,2.373,6.324,2.732,5.997,4.995,3.683,4.414,SUPPORTED
+geometry,imagenetr,100,g|affine|12|l2|0.01,avg5,76.132,1.067,74.158,78.053,73.482,78.782,77.336,75.754,75.306,
+geometry,imagenetr,100,g|cone|12|l2|0.01 minus g|affine|12|l2|0.01,avg5,6.152,0.884,4.687,7.541,3.956,8.348,5.142,6.784,6.531,SUPPORTED
+geometry,cub200,100,g|affine|12|l2|0.01,avg5,91.132,1.569,89.308,92.75,87.235,95.028,92.405,91.61,89.379,
+geometry,cub200,100,g|cone|12|l2|0.01 minus g|affine|12|l2|0.01,avg5,0.109,0.284,-0.171,0.391,-0.596,0.815,-0.114,0.013,0.429,NOT SUPPORTED
+geometry,imageneta,100,g|convex|12|l2|0.01,avg5,60.449,3.924,56.451,64.188,50.7,70.197,63.008,62.408,55.93,
+geometry,imageneta,100,g|cone|12|l2|0.01 minus g|convex|12|l2|0.01,avg5,5.917,0.634,3.246,8.245,4.343,7.491,5.964,5.262,6.527,SUPPORTED
+geometry,imagenetr,100,g|convex|12|l2|0.01,avg5,77.633,1.122,75.864,79.412,74.846,80.42,78.662,77.8,76.437,
+geometry,imagenetr,100,g|cone|12|l2|0.01 minus g|convex|12|l2|0.01,avg5,4.651,0.795,3.596,5.667,2.676,6.627,3.817,4.738,5.4,SUPPORTED
+geometry,cub200,100,g|convex|12|l2|0.01,avg5,90.913,1.385,89.116,92.552,87.472,94.354,92.072,91.289,89.379,
+geometry,cub200,100,g|cone|12|l2|0.01 minus g|convex|12|l2|0.01,avg5,0.328,0.105,0.012,0.656,0.066,0.589,0.219,0.335,0.429,SUPPORTED
+geometry,imageneta,100,g|cone|12|l2|0.01,avg5,66.366,3.447,61.924,70.122,57.802,74.93,68.972,67.67,62.457,
+geometry,imagenetr,100,g|cone|12|l2|0.01,avg5,82.284,0.389,80.743,83.826,81.319,83.25,82.478,82.538,81.837,
+geometry,cub200,100,g|cone|12|l2|0.01,avg5,91.241,1.285,89.401,92.885,88.049,94.433,92.291,91.624,89.808,
+claims,imageneta,100,g|cone|12|l2|0.01 minus mean|vec-tr|met-tr,last,-1.843,0.712,-3.442,-0.278,-3.612,-0.074,-1.646,-1.251,-2.633,SUPPORTED
+claims,imagenetr,100,g|cone|12|l2|0.01 minus mean|vec-tr|met-tr,last,1.611,0.167,0.915,2.311,1.196,2.026,1.783,1.45,1.6,SUPPORTED
+claims,cub200,100,g|cone|12|l2|0.01 minus mean|vec-tr|met-tr,last,1.159,0.136,0.225,2.14,0.821,1.498,1.06,1.103,1.315,SUPPORTED
+claims,imageneta,100,g|cone|12|l2|0.01 minus g|nearest|12|-|0,last,2.853,0.311,1.861,4.006,2.08,3.626,3.094,2.962,2.502,SUPPORTED
+claims,imagenetr,100,g|cone|12|l2|0.01 minus g|nearest|12|-|0,last,0.656,0.142,0.258,1.089,0.303,1.008,0.8,0.65,0.517,SUPPORTED
+claims,cub200,100,g|cone|12|l2|0.01 minus g|nearest|12|-|0,last,1.385,0.467,0.812,1.957,0.225,2.546,1.866,1.357,0.933,SUPPORTED
+claims,imageneta,100,g|cone|12|l2|0.01 minus g|soft|12|-|0.03,last,1.075,0.274,-0.135,2.37,0.394,1.756,1.382,0.987,0.856,NOT SUPPORTED
+claims,imagenetr,100,g|cone|12|l2|0.01 minus g|soft|12|-|0.03,last,-0.233,0.093,-0.655,0.209,-0.464,-0.003,-0.317,-0.25,-0.133,NOT SUPPORTED
+claims,cub200,100,g|cone|12|l2|0.01 minus g|soft|12|-|0.03,last,0.481,0.394,-0.174,1.122,-0.498,1.459,0.297,0.212,0.933,NOT SUPPORTED
+claims,imageneta,100,g|cone|12|l2|0.01 minus g|subspace|12|l2|0.01,last,0.461,0.497,0.088,0.844,-0.774,1.696,0.987,0.0,0.395,NOT SUPPORTED
+claims,imagenetr,100,g|cone|12|l2|0.01 minus g|subspace|12|l2|0.01,last,0.561,0.102,0.213,0.921,0.308,0.814,0.583,0.45,0.65,SUPPORTED
+claims,cub200,100,g|cone|12|l2|0.01 minus g|subspace|12|l2|0.01,last,0.099,0.218,-0.204,0.42,-0.442,0.64,-0.085,0.339,0.042,NOT SUPPORTED
+claims,imageneta,100,g|cone|12|l2|0.01 minus g|affine|12|l2|0.01,last,2.304,0.776,0.98,3.592,0.376,4.232,3.16,1.646,2.107,SUPPORTED
+claims,imagenetr,100,g|cone|12|l2|0.01 minus g|affine|12|l2|0.01,last,4.744,0.184,3.652,5.861,4.288,5.2,4.867,4.833,4.533,SUPPORTED
+claims,cub200,100,g|cone|12|l2|0.01 minus g|affine|12|l2|0.01,last,0.297,0.147,-0.129,0.701,-0.068,0.662,0.127,0.382,0.382,NOT SUPPORTED
+claims,imageneta,100,g|cone|12|l2|0.01 minus g|convex|12|l2|0.01,last,3.906,0.666,2.073,5.607,2.252,5.56,3.489,3.555,4.674,SUPPORTED
+claims,imagenetr,100,g|cone|12|l2|0.01 minus g|convex|12|l2|0.01,last,3.689,0.292,2.745,4.585,2.964,4.414,3.683,3.4,3.983,SUPPORTED
+claims,cub200,100,g|cone|12|l2|0.01 minus g|convex|12|l2|0.01,last,0.41,0.024,0.042,0.797,0.349,0.471,0.424,0.424,0.382,SUPPORTED
+geometry lam 0,imageneta,100,g|subspace|12|none|0,last,58.942,2.605,54.875,62.672,52.47,65.415,60.105,60.764,55.958,
+geometry lam 0,imagenetr,100,g|subspace|12|none|0,last,77.85,0.247,76.128,79.56,77.237,78.463,78.017,77.967,77.567,
+geometry lam 0,cub200,100,g|subspace|12|none|0,last,88.267,0.983,86.04,90.287,85.825,90.709,89.313,88.126,87.362,
+geometry lam 0,imageneta,100,g|affine|12|none|0,last,58.701,2.69,54.573,62.423,52.019,65.383,59.842,60.632,55.629,
+geometry lam 0,imagenetr,100,g|affine|12|none|0,last,77.85,0.247,76.128,79.56,77.237,78.463,78.017,77.967,77.567,
+geometry lam 0,cub200,100,g|affine|12|none|0,last,88.267,0.983,86.04,90.287,85.825,90.709,89.313,88.126,87.362,
+geometry lam 0,imageneta,100,g|convex|12|none|0,last,55.651,3.216,52.056,59.137,47.662,63.639,57.67,57.34,51.942,
+geometry lam 0,imagenetr,100,g|convex|12|none|0,last,74.867,0.507,73.003,76.697,73.607,76.126,75.117,75.2,74.283,
+geometry lam 0,cub200,100,g|convex|12|none|0,last,88.027,0.842,85.839,90.022,85.935,90.119,88.762,88.21,87.108,
+geometry lam 0,imageneta,100,g|cone|12|none|0,last,59.579,2.626,55.452,63.391,53.056,66.102,61.224,60.961,56.55,
+geometry lam 0,imagenetr,100,g|cone|12|none|0,last,78.533,0.325,76.885,80.123,77.725,79.341,78.85,78.55,78.2,
+geometry lam 0,cub200,100,g|cone|12|none|0,last,88.535,0.977,86.427,90.454,86.109,90.962,89.483,88.592,87.532,
+constraints,imageneta,100,nonnegativity (a >= 0),last,-0.571,0.782,-1.378,0.226,-2.513,1.372,0.329,-0.955,-1.086,NOT SUPPORTED
+constraints,imagenetr,100,nonnegativity (a >= 0),last,0.808,0.183,0.442,1.21,0.354,1.262,0.883,0.942,0.6,SUPPORTED
+constraints,cub200,100,nonnegativity (a >= 0),last,-0.007,0.171,-0.326,0.31,-0.433,0.419,-0.191,0.148,0.021,NOT SUPPORTED
+constraints,imageneta,100,sum to one,last,-2.875,0.299,-4.246,-1.406,-3.617,-2.133,-2.831,-2.6,-3.193,SUPPORTED
+constraints,imagenetr,100,sum to one,last,-3.936,0.046,-4.918,-2.925,-4.05,-3.822,-3.983,-3.892,-3.933,SUPPORTED
+constraints,cub200,100,sum to one,last,-0.304,0.065,-0.657,0.036,-0.465,-0.143,-0.318,-0.233,-0.36,NOT SUPPORTED
+constraints,imageneta,100,interaction,last,-2.063,0.834,-3.422,-0.675,-4.134,0.008,-1.317,-1.909,-2.962,SUPPORTED
+constraints,imagenetr,100,interaction,last,0.494,0.549,-0.288,1.274,-0.87,1.859,0.6,0.983,-0.1,NOT SUPPORTED
+constraints,cub200,100,interaction,last,-0.212,0.17,-0.595,0.144,-0.633,0.209,-0.212,-0.382,-0.042,NOT SUPPORTED
+transport,imageneta,100,class mean: vectors,last,0.56,0.601,-0.053,1.246,-0.933,2.052,1.251,0.165,0.263,NOT SUPPORTED
+transport,imagenetr,100,class mean: vectors,last,0.889,0.138,0.435,1.392,0.547,1.231,0.75,0.892,1.025,SUPPORTED
+transport,cub200,100,class mean: vectors,last,1.491,0.178,0.883,2.144,1.05,1.933,1.399,1.378,1.696,SUPPORTED
+transport,imageneta,100,class mean: vectors,avg5,0.615,0.243,0.097,1.161,0.013,1.218,0.746,0.765,0.336,SUPPORTED
+transport,imagenetr,100,class mean: vectors,avg5,0.832,0.035,0.312,1.434,0.745,0.918,0.872,0.816,0.808,SUPPORTED
+transport,cub200,100,class mean: vectors,avg5,1.336,0.476,0.742,2.05,0.154,2.517,1.056,1.066,1.885,SUPPORTED
+transport,imageneta,100,class mean: scatter,last,-0.055,0.019,-0.184,0.069,-0.102,-0.008,-0.066,-0.033,-0.066,NOT SUPPORTED
+transport,imagenetr,100,class mean: scatter,last,-0.194,0.061,-0.291,-0.1,-0.347,-0.042,-0.217,-0.125,-0.242,SUPPORTED
+transport,cub200,100,class mean: scatter,last,-0.021,0.021,-0.071,0.029,-0.074,0.031,-0.042,-0.021,0.0,NOT SUPPORTED
+transport,imageneta,100,class mean: scatter,avg5,-0.05,0.044,-0.15,0.045,-0.159,0.06,0.001,-0.076,-0.074,NOT SUPPORTED
+transport,imagenetr,100,class mean: scatter,avg5,-0.104,0.021,-0.168,-0.038,-0.157,-0.051,-0.089,-0.095,-0.129,SUPPORTED
+transport,cub200,100,class mean: scatter,avg5,-0.024,0.048,-0.066,0.017,-0.143,0.096,-0.07,0.026,-0.027,NOT SUPPORTED
+transport,imageneta,100,class mean: vectors x scatter,last,0.154,0.212,-0.043,0.348,-0.372,0.679,0.395,0.066,0.0,NOT SUPPORTED
+transport,imagenetr,100,class mean: vectors x scatter,last,0.067,0.029,-0.073,0.198,-0.005,0.138,0.1,0.05,0.05,NOT SUPPORTED
+transport,cub200,100,class mean: vectors x scatter,last,0.099,0.149,0.0,0.201,-0.271,0.469,0.254,-0.042,0.085,NOT SUPPORTED
+transport,imageneta,100,class mean: vectors x scatter,avg5,-0.016,0.078,-0.174,0.138,-0.211,0.178,-0.026,0.066,-0.09,NOT SUPPORTED
+transport,imagenetr,100,class mean: vectors x scatter,avg5,0.144,0.038,0.026,0.259,0.05,0.238,0.15,0.178,0.103,SUPPORTED
+transport,cub200,100,class mean: vectors x scatter,avg5,0.046,0.111,-0.036,0.143,-0.231,0.322,0.131,-0.08,0.086,NOT SUPPORTED
+transport,imageneta,100,cone: vectors,last,0.516,0.402,-0.055,1.075,-0.484,1.515,0.955,0.428,0.165,NOT SUPPORTED
+transport,imagenetr,100,cone: vectors,last,1.094,0.292,0.724,1.494,0.37,1.819,1.392,0.808,1.083,SUPPORTED
+transport,cub200,100,cone: vectors,last,1.774,0.371,1.078,2.53,0.854,2.695,1.463,2.184,1.675,SUPPORTED
+transport,imageneta,100,cone: vectors,avg5,0.662,0.541,0.154,1.199,-0.681,2.005,1.067,0.871,0.048,SUPPORTED
+transport,imagenetr,100,cone: vectors,avg5,1.197,0.278,0.756,1.682,0.506,1.888,1.492,0.94,1.159,SUPPORTED
+transport,cub200,100,cone: vectors,avg5,1.48,0.526,0.897,2.164,0.173,2.787,0.922,1.55,1.967,SUPPORTED
+transport,imageneta,100,cone: scatter,last,-0.187,0.101,-0.446,0.055,-0.436,0.063,-0.165,-0.099,-0.296,NOT SUPPORTED
+transport,imagenetr,100,cone: scatter,last,-0.267,0.118,-0.424,-0.109,-0.56,0.027,-0.225,-0.175,-0.4,SUPPORTED
+transport,cub200,100,cone: scatter,last,0.049,0.024,-0.106,0.213,-0.011,0.11,0.064,0.064,0.021,NOT SUPPORTED
+transport,imageneta,100,cone: scatter,avg5,-0.006,0.052,-0.248,0.237,-0.137,0.124,0.042,0.002,-0.062,NOT SUPPORTED
+transport,imagenetr,100,cone: scatter,avg5,-0.165,0.157,-0.296,-0.026,-0.554,0.225,-0.057,-0.093,-0.345,SUPPORTED
+transport,cub200,100,cone: scatter,avg5,0.032,0.083,-0.076,0.139,-0.175,0.239,-0.044,0.019,0.121,NOT SUPPORTED
+transport,imageneta,100,cone: vectors x scatter,last,0.373,0.274,0.064,0.697,-0.308,1.054,0.592,0.066,0.461,SUPPORTED
+transport,imagenetr,100,cone: vectors x scatter,last,-0.178,0.111,-0.347,0.0,-0.453,0.098,-0.05,-0.25,-0.233,NOT SUPPORTED
+transport,cub200,100,cone: vectors x scatter,last,-0.014,0.298,-0.25,0.207,-0.754,0.726,-0.297,-0.042,0.297,NOT SUPPORTED
+transport,imageneta,100,cone: vectors x scatter,avg5,-0.034,0.324,-0.31,0.253,-0.839,0.77,-0.137,-0.294,0.329,NOT SUPPORTED
+transport,imagenetr,100,cone: vectors x scatter,avg5,-0.172,0.028,-0.351,-0.006,-0.242,-0.102,-0.142,-0.178,-0.197,SUPPORTED
+transport,cub200,100,cone: vectors x scatter,avg5,0.065,0.17,-0.084,0.223,-0.357,0.487,-0.094,0.045,0.244,NOT SUPPORTED
+transport,imageneta,100,cone: build scatter only,last,-0.126,0.126,-0.356,0.093,-0.438,0.186,-0.016,-0.099,-0.263,NOT SUPPORTED
+transport,imagenetr,100,cone: build scatter only,last,-0.175,0.099,-0.314,-0.045,-0.42,0.07,-0.133,-0.104,-0.287,SUPPORTED
+transport,cub200,100,cone: build scatter only,last,0.011,0.011,-0.137,0.166,-0.016,0.037,0.021,0.011,0.0,NOT SUPPORTED
+transport,imageneta,100,cone: scoring scatter only,last,-0.06,0.078,-0.166,0.043,-0.254,0.133,-0.148,0.0,-0.033,NOT SUPPORTED
+transport,imagenetr,100,cone: scoring scatter only,last,-0.092,0.021,-0.16,-0.021,-0.143,-0.04,-0.092,-0.071,-0.112,SUPPORTED
+transport,cub200,100,cone: scoring scatter only,last,0.039,0.016,-0.007,0.083,-0.001,0.079,0.042,0.053,0.021,NOT SUPPORTED
+transport levels,imageneta,100,mean|vec-st|met-st,last,60.895,1.609,56.891,64.552,56.9,64.891,61.619,62.014,59.052,
+transport levels,imagenetr,100,mean|vec-st|met-st,last,76.244,0.35,74.484,78.008,75.376,77.113,76.517,76.367,75.85,
+transport levels,cub200,100,mean|vec-st|met-st,last,85.878,1.208,83.376,88.071,82.878,88.878,86.938,86.132,84.563,
+transport levels,imageneta,100,mean|vec-st|met-tr,last,60.764,1.568,56.801,64.416,56.87,64.658,61.356,61.949,58.986,
+transport levels,imagenetr,100,mean|vec-st|met-tr,last,76.017,0.376,74.255,77.807,75.084,76.95,76.25,76.217,75.583,
+transport levels,cub200,100,mean|vec-st|met-tr,last,85.807,1.159,83.312,88.021,82.929,88.685,86.768,86.132,84.521,
+transport levels,imageneta,100,mean|vec-tr|met-st,last,61.378,1.806,57.421,64.852,56.892,65.864,62.673,62.146,59.315,
+transport levels,imagenetr,100,mean|vec-tr|met-st,last,77.1,0.217,75.325,78.739,76.562,77.638,77.217,77.233,76.85,
+transport levels,cub200,100,mean|vec-tr|met-st,last,87.32,1.013,85.104,89.327,84.802,89.837,88.21,87.532,86.217,
+transport levels,imageneta,100,mean|vec-tr|met-tr,last,61.4,1.891,57.403,64.816,56.702,66.098,62.804,62.146,59.25,
+transport levels,imagenetr,100,mean|vec-tr|met-tr,last,76.939,0.268,75.181,78.559,76.273,77.604,77.05,77.133,76.633,
+transport levels,cub200,100,mean|vec-tr|met-tr,last,87.348,1.025,85.116,89.366,84.801,89.895,88.295,87.489,86.26,
+transport levels,imageneta,100,cone12|build-st|vec-st|met-st,last,59.228,2.15,55.056,63.054,53.887,64.568,60.369,60.566,56.748,
+transport levels,imagenetr,100,cone12|build-st|vec-st|met-st,last,77.722,0.206,75.981,79.379,77.211,78.233,77.667,77.95,77.55,
+transport levels,cub200,100,cone12|build-st|vec-st|met-st,last,86.684,1.019,84.232,88.898,84.153,89.214,87.829,86.344,85.878,
+transport levels,imageneta,100,cone12|build-tr|vec-st|met-tr,last,58.855,2.296,54.623,62.717,53.152,64.557,59.908,60.434,56.221,
+transport levels,imagenetr,100,cone12|build-tr|vec-st|met-tr,last,77.544,0.324,75.779,79.22,76.74,78.349,77.467,77.9,77.267,
+transport levels,cub200,100,cone12|build-tr|vec-st|met-tr,last,86.74,1.176,84.293,88.94,83.818,89.662,88.041,86.429,85.751,
+transport levels,imageneta,100,cone12|build-st|vec-tr|met-st,last,59.557,2.49,55.453,63.333,53.372,65.742,61.027,60.961,56.682,
+transport levels,imagenetr,100,cone12|build-st|vec-tr|met-st,last,78.906,0.168,77.255,80.508,78.489,79.322,79.083,78.883,78.75,
+transport levels,cub200,100,cone12|build-st|vec-tr|met-st,last,88.465,1.02,86.293,90.444,85.93,91.0,89.44,88.55,87.405,
+transport levels,imageneta,100,cone12|build-tr|vec-tr|met-tr,last,59.557,2.55,55.44,63.395,53.222,65.891,61.159,60.895,56.616,
+transport levels,imagenetr,100,cone12|build-tr|vec-tr|met-tr,last,78.55,0.301,76.902,80.13,77.801,79.299,78.833,78.583,78.233,
+transport levels,cub200,100,cone12|build-tr|vec-tr|met-tr,last,88.507,0.894,86.405,90.447,86.287,90.727,89.355,88.592,87.574,
+ray count,imageneta,100,g|cone|1|l2|0.01 minus mean|vec-tr|met-tr,last,-0.066,0.287,-0.335,0.209,-0.779,0.647,-0.197,0.263,-0.263,NOT SUPPORTED
+ray count,imagenetr,100,g|cone|1|l2|0.01 minus mean|vec-tr|met-tr,last,-0.028,0.107,-0.125,0.068,-0.294,0.238,0.017,-0.15,0.05,NOT SUPPORTED
+ray count,cub200,100,g|cone|1|l2|0.01 minus mean|vec-tr|met-tr,last,-0.028,0.136,-0.14,0.088,-0.367,0.31,-0.085,-0.127,0.127,NOT SUPPORTED
+ray count,imageneta,100,g|cone|1|l2|0.01,last,61.334,2.036,57.391,64.831,56.277,66.392,62.607,62.409,58.986,
+ray count,imagenetr,100,g|cone|1|l2|0.01,last,76.911,0.202,75.17,78.52,76.41,77.412,77.067,76.983,76.683,
+ray count,cub200,100,g|cone|1|l2|0.01,last,87.32,0.913,85.063,89.364,85.053,89.587,88.21,87.362,86.387,
+ray count,imageneta,100,g|cone|1|l2|0.01,avg5,68.467,2.956,64.313,71.82,61.122,75.811,70.585,69.726,65.089,
+ray count,imagenetr,100,g|cone|1|l2|0.01,avg5,81.278,0.601,79.799,82.778,79.784,82.772,81.131,81.939,80.764,
+ray count,cub200,100,g|cone|1|l2|0.01,avg5,90.759,1.424,89.052,92.322,87.221,94.298,91.921,91.186,89.171,
+ray count,imageneta,100,g|cone|2|l2|0.01 minus mean|vec-tr|met-tr,last,-0.132,0.348,-1.114,0.839,-0.997,0.734,0.0,0.132,-0.527,NOT SUPPORTED
+ray count,imagenetr,100,g|cone|2|l2|0.01 minus mean|vec-tr|met-tr,last,1.256,0.302,0.661,1.825,0.504,2.007,1.533,1.3,0.933,SUPPORTED
+ray count,cub200,100,g|cone|2|l2|0.01 minus mean|vec-tr|met-tr,last,0.636,0.37,-0.1,1.493,-0.282,1.555,0.806,0.212,0.891,NOT SUPPORTED
+ray count,imageneta,100,g|cone|2|l2|0.01,last,61.268,2.22,57.204,65.001,55.753,66.784,62.804,62.278,58.723,
+ray count,imagenetr,100,g|cone|2|l2|0.01,last,78.194,0.549,76.517,79.813,76.831,79.558,78.583,78.433,77.567,
+ray count,cub200,100,g|cone|2|l2|0.01,last,87.984,1.006,85.906,89.836,85.486,90.482,89.101,87.701,87.15,
+ray count,imageneta,100,g|cone|2|l2|0.01,avg5,68.098,2.985,63.845,71.599,60.683,75.513,70.36,69.219,64.715,
+ray count,imagenetr,100,g|cone|2|l2|0.01,avg5,82.195,0.532,80.637,83.721,80.873,83.517,82.154,82.747,81.685,
+ray count,cub200,100,g|cone|2|l2|0.01,avg5,91.271,1.317,89.552,92.793,87.998,94.543,92.488,91.453,89.872,
+ray count,imageneta,100,g|cone|4|l2|0.01 minus mean|vec-tr|met-tr,last,-0.922,0.891,-2.23,0.363,-3.134,1.291,-0.987,-1.777,0.0,NOT SUPPORTED
+ray count,imagenetr,100,g|cone|4|l2|0.01 minus mean|vec-tr|met-tr,last,1.256,0.417,0.676,1.806,0.22,2.291,1.667,1.267,0.833,SUPPORTED
+ray count,cub200,100,g|cone|4|l2|0.01 minus mean|vec-tr|met-tr,last,0.806,0.297,-0.085,1.721,0.068,1.543,1.103,0.806,0.509,NOT SUPPORTED
+ray count,imageneta,100,g|cone|4|l2|0.01,last,60.478,1.287,56.415,64.27,57.281,63.676,61.817,60.369,59.25,
+ray count,imagenetr,100,g|cone|4|l2|0.01,last,78.194,0.65,76.544,79.809,76.58,79.809,78.717,78.4,77.467,
+ray count,cub200,100,g|cone|4|l2|0.01,last,88.154,1.32,85.957,90.13,84.874,91.434,89.398,88.295,86.768,
+ray count,imageneta,100,g|cone|4|l2|0.01,avg5,67.717,2.832,63.617,71.26,60.681,74.753,70.283,68.19,64.678,
+ray count,imagenetr,100,g|cone|4|l2|0.01,avg5,82.134,0.731,80.591,83.658,80.317,83.95,82.34,82.739,81.321,
+ray count,cub200,100,g|cone|4|l2|0.01,avg5,91.181,1.649,89.399,92.797,87.084,95.278,92.666,91.472,89.406,
+ray count,imageneta,100,g|cone|8|l2|0.01 minus mean|vec-tr|met-tr,last,-1.756,0.698,-3.275,-0.245,-3.489,-0.022,-1.646,-1.119,-2.502,SUPPORTED
+ray count,imagenetr,100,g|cone|8|l2|0.01 minus mean|vec-tr|met-tr,last,1.583,0.28,0.937,2.215,0.887,2.28,1.9,1.483,1.367,SUPPORTED
+ray count,cub200,100,g|cone|8|l2|0.01 minus mean|vec-tr|met-tr,last,0.961,0.136,0.044,1.873,0.623,1.3,0.806,1.018,1.06,SUPPORTED
+ray count,imageneta,100,g|cone|8|l2|0.01,last,59.645,2.509,55.555,63.44,53.411,65.878,61.159,61.027,56.748,
+ray count,imagenetr,100,g|cone|8|l2|0.01,last,78.522,0.482,76.877,80.129,77.325,79.72,78.95,78.617,78.0,
+ray count,cub200,100,g|cone|8|l2|0.01,last,88.309,0.907,86.143,90.254,86.056,90.562,89.101,88.507,87.32,
+ray count,imageneta,100,g|cone|8|l2|0.01,avg5,66.595,3.51,62.269,70.355,57.876,75.313,69.287,67.871,62.625,
+ray count,imagenetr,100,g|cone|8|l2|0.01,avg5,82.354,0.532,80.788,83.866,81.034,83.675,82.518,82.784,81.76,
+ray count,cub200,100,g|cone|8|l2|0.01,avg5,91.155,1.354,89.296,92.803,87.792,94.517,92.151,91.699,89.614,
+ray count,imageneta,100,g|cone|12|l2|0.01 minus mean|vec-tr|met-tr,last,-1.843,0.712,-3.442,-0.278,-3.612,-0.074,-1.646,-1.251,-2.633,SUPPORTED
+ray count,imagenetr,100,g|cone|12|l2|0.01 minus mean|vec-tr|met-tr,last,1.611,0.167,0.915,2.311,1.196,2.026,1.783,1.45,1.6,SUPPORTED
+ray count,cub200,100,g|cone|12|l2|0.01 minus mean|vec-tr|met-tr,last,1.159,0.136,0.225,2.14,0.821,1.498,1.06,1.103,1.315,SUPPORTED
+ray count,imageneta,100,g|cone|12|l2|0.01,last,59.557,2.55,55.44,63.395,53.222,65.891,61.159,60.895,56.616,
+ray count,imagenetr,100,g|cone|12|l2|0.01,last,78.55,0.301,76.902,80.13,77.801,79.299,78.833,78.583,78.233,
+ray count,cub200,100,g|cone|12|l2|0.01,last,88.507,0.894,86.405,90.447,86.287,90.727,89.355,88.592,87.574,
+ray count,imageneta,100,g|cone|12|l2|0.01,avg5,66.366,3.447,61.924,70.122,57.802,74.93,68.972,67.67,62.457,
+ray count,imagenetr,100,g|cone|12|l2|0.01,avg5,82.284,0.389,80.743,83.826,81.319,83.25,82.478,82.538,81.837,
+ray count,cub200,100,g|cone|12|l2|0.01,avg5,91.241,1.285,89.401,92.885,88.049,94.433,92.291,91.624,89.808,
+ray count,imageneta,100,g|cone|24|l2|0.01 minus mean|vec-tr|met-tr,last,-1.712,0.863,-3.314,-0.085,-3.856,0.433,-1.843,-0.79,-2.502,SUPPORTED
+ray count,imagenetr,100,g|cone|24|l2|0.01 minus mean|vec-tr|met-tr,last,1.772,0.294,1.053,2.513,1.043,2.502,1.95,1.433,1.933,SUPPORTED
+ray count,cub200,100,g|cone|24|l2|0.01 minus mean|vec-tr|met-tr,last,1.145,0.278,0.143,2.211,0.454,1.836,0.891,1.103,1.442,SUPPORTED
+ray count,imageneta,100,g|cone|24|l2|0.01,last,59.688,2.554,55.576,63.531,53.343,66.033,60.961,61.356,56.748,
+ray count,imagenetr,100,g|cone|24|l2|0.01,last,78.711,0.25,77.065,80.302,78.09,79.333,79.0,78.567,78.567,
+ray count,cub200,100,g|cone|24|l2|0.01,last,88.493,0.747,86.342,90.45,86.637,90.349,89.186,88.592,87.701,
+ray count,imageneta,100,g|cone|24|l2|0.01,avg5,66.429,3.673,61.986,70.135,57.305,75.553,68.892,68.187,62.207,
+ray count,imagenetr,100,g|cone|24|l2|0.01,avg5,82.359,0.263,80.817,83.887,81.706,83.013,82.509,82.514,82.055,
+ray count,cub200,100,g|cone|24|l2|0.01,avg5,91.174,1.459,89.31,92.849,87.551,94.797,92.303,91.691,89.527,
+cv selected,imageneta,100,mean|vec-tr|met-tr,last,61.4,1.891,57.403,64.816,56.702,66.098,62.804,62.146,59.25,
+cv selected,imagenetr,100,mean|vec-tr|met-tr,last,76.939,0.268,75.181,78.559,76.273,77.604,77.05,77.133,76.633,
+cv selected,cub200,100,mean|vec-tr|met-tr,last,87.348,1.025,85.116,89.366,84.801,89.895,88.295,87.489,86.26,
+cv selected,imageneta,100,g|nearest|1|-|0,last,61.334,2.036,57.391,64.831,56.277,66.392,62.607,62.409,58.986,
+cv selected,imageneta,100,g|nearest|1|-|0 minus mean|vec-tr|met-tr,last,-0.066,0.287,-0.335,0.209,-0.779,0.647,-0.197,0.263,-0.263,NOT SUPPORTED
+cv selected,imagenetr,100,g|nearest|1|-|0,last,76.911,0.202,75.17,78.52,76.41,77.412,77.067,76.983,76.683,
+cv selected,imagenetr,100,g|nearest|1|-|0 minus mean|vec-tr|met-tr,last,-0.028,0.107,-0.125,0.068,-0.294,0.238,0.017,-0.15,0.05,NOT SUPPORTED
+cv selected,cub200,100,g|nearest|1|-|0,last,87.32,0.913,85.063,89.364,85.053,89.587,88.21,87.362,86.387,
+cv selected,cub200,100,g|nearest|1|-|0 minus mean|vec-tr|met-tr,last,-0.028,0.136,-0.14,0.088,-0.367,0.31,-0.085,-0.127,0.127,NOT SUPPORTED
+cv selected,imageneta,100,g|nearest|12|-|0,last,56.704,2.243,52.264,60.77,51.131,62.277,58.065,57.933,54.115,
+cv selected,imageneta,100,g|nearest|12|-|0 minus mean|vec-tr|met-tr,last,-4.696,0.462,-6.739,-2.806,-5.845,-3.547,-4.74,-4.213,-5.135,SUPPORTED
+cv selected,imagenetr,100,g|nearest|12|-|0,last,77.894,0.162,76.186,79.535,77.492,78.297,78.033,77.933,77.717,
+cv selected,imagenetr,100,g|nearest|12|-|0 minus mean|vec-tr|met-tr,last,0.956,0.144,0.103,1.707,0.599,1.313,0.983,0.8,1.083,SUPPORTED
+cv selected,cub200,100,g|nearest|12|-|0,last,87.122,0.435,84.894,89.205,86.041,88.203,87.489,87.235,86.641,
+cv selected,cub200,100,g|nearest|12|-|0 minus mean|vec-tr|met-tr,last,-0.226,0.594,-1.173,0.712,-1.702,1.25,-0.806,-0.254,0.382,NOT SUPPORTED
+cv selected,imageneta,100,g|soft|2|-|0.03,last,60.983,1.564,56.762,64.886,57.098,64.868,62.014,61.751,59.184,
+cv selected,imageneta,100,g|soft|2|-|0.03 minus mean|vec-tr|met-tr,last,-0.417,0.363,-1.475,0.657,-1.318,0.484,-0.79,-0.395,-0.066,NOT SUPPORTED
+cv selected,imagenetr,100,g|soft|2|-|0.03,last,78.056,0.576,76.359,79.721,76.626,79.485,78.533,78.217,77.417,
+cv selected,imagenetr,100,g|soft|2|-|0.03 minus mean|vec-tr|met-tr,last,1.117,0.351,0.463,1.729,0.244,1.989,1.483,1.083,0.783,SUPPORTED
+cv selected,cub200,100,g|soft|2|-|0.03,last,87.744,0.988,85.514,89.701,85.289,90.199,88.846,87.447,86.938,
+cv selected,cub200,100,g|soft|2|-|0.03 minus mean|vec-tr|met-tr,last,0.396,0.385,-0.421,1.216,-0.56,1.352,0.551,-0.042,0.679,NOT SUPPORTED
+cv selected,imageneta,100,g|soft|12|-|0.03,last,58.481,2.357,53.864,62.447,52.625,64.338,59.776,59.908,55.76,
+cv selected,imageneta,100,g|soft|12|-|0.03 minus mean|vec-tr|met-tr,last,-2.919,0.633,-5.006,-1.028,-4.49,-1.347,-3.028,-2.238,-3.489,SUPPORTED
+cv selected,imagenetr,100,g|soft|12|-|0.03,last,78.783,0.394,77.112,80.409,77.804,79.762,79.15,78.833,78.367,
+cv selected,imagenetr,100,g|soft|12|-|0.03 minus mean|vec-tr|met-tr,last,1.844,0.222,1.056,2.595,1.293,2.396,2.1,1.7,1.733,SUPPORTED
+cv selected,cub200,100,g|soft|12|-|0.03,last,88.027,1.247,85.84,89.958,84.929,91.124,89.059,88.38,86.641,
+cv selected,cub200,100,g|soft|12|-|0.03 minus mean|vec-tr|met-tr,last,0.679,0.265,-0.086,1.494,0.021,1.336,0.763,0.891,0.382,NOT SUPPORTED
+cv selected,imageneta,100,g|subspace|24|l2|1,last,60.72,1.846,56.463,64.551,56.134,65.306,61.883,61.685,58.591,
+cv selected,imageneta,100,g|subspace|24|l2|1 minus mean|vec-tr|met-tr,last,-0.68,0.231,-2.253,0.85,-1.255,-0.106,-0.922,-0.461,-0.658,NOT SUPPORTED
+cv selected,imagenetr,100,g|subspace|24|l2|1,last,78.967,0.335,77.339,80.499,78.136,79.798,79.283,79.0,78.617,
+cv selected,imagenetr,100,g|subspace|24|l2|1 minus mean|vec-tr|met-tr,last,2.028,0.187,1.38,2.671,1.562,2.493,2.233,1.867,1.983,SUPPORTED
+cv selected,cub200,100,g|subspace|24|l2|1,last,88.239,0.869,86.12,90.094,86.079,90.398,88.762,88.719,87.235,
+cv selected,cub200,100,g|subspace|24|l2|1 minus mean|vec-tr|met-tr,last,0.891,0.389,0.214,1.55,-0.075,1.856,0.466,1.23,0.975,SUPPORTED
+cv selected,imageneta,100,g|subspace|12|l2|1,last,61.203,1.82,57.094,64.968,56.681,65.724,62.475,62.014,59.118,
+cv selected,imageneta,100,g|subspace|12|l2|1 minus mean|vec-tr|met-tr,last,-0.197,0.114,-1.596,1.167,-0.481,0.086,-0.329,-0.132,-0.132,NOT SUPPORTED
+cv selected,imagenetr,100,g|subspace|12|l2|1,last,78.861,0.267,77.239,80.449,78.197,79.525,79.117,78.883,78.583,
+cv selected,imagenetr,100,g|subspace|12|l2|1 minus mean|vec-tr|met-tr,last,1.922,0.16,1.374,2.515,1.524,2.32,2.067,1.75,1.95,SUPPORTED
+cv selected,cub200,100,g|subspace|12|l2|1,last,87.221,0.731,84.752,89.442,85.404,89.037,87.871,87.362,86.429,
+cv selected,cub200,100,g|subspace|12|l2|1 minus mean|vec-tr|met-tr,last,-0.127,0.297,-1.008,0.688,-0.865,0.61,-0.424,-0.127,0.17,NOT SUPPORTED
+cv selected,imageneta,100,g|affine|1|none|0,last,61.334,2.036,57.391,64.831,56.277,66.392,62.607,62.409,58.986,
+cv selected,imageneta,100,g|affine|1|none|0 minus mean|vec-tr|met-tr,last,-0.066,0.287,-0.335,0.209,-0.779,0.647,-0.197,0.263,-0.263,NOT SUPPORTED
+cv selected,imagenetr,100,g|affine|1|none|0,last,76.911,0.202,75.17,78.52,76.41,77.412,77.067,76.983,76.683,
+cv selected,imagenetr,100,g|affine|1|none|0 minus mean|vec-tr|met-tr,last,-0.028,0.107,-0.125,0.068,-0.294,0.238,0.017,-0.15,0.05,NOT SUPPORTED
+cv selected,cub200,100,g|affine|1|none|0,last,87.32,0.913,85.063,89.364,85.053,89.587,88.21,87.362,86.387,
+cv selected,cub200,100,g|affine|1|none|0 minus mean|vec-tr|met-tr,last,-0.028,0.136,-0.14,0.088,-0.367,0.31,-0.085,-0.127,0.127,NOT SUPPORTED
+cv selected,imageneta,100,g|affine|12|none|0,last,58.701,2.69,54.573,62.423,52.019,65.383,59.842,60.632,55.629,
+cv selected,imageneta,100,g|affine|12|none|0 minus mean|vec-tr|met-tr,last,-2.699,1.078,-4.577,-0.9,-5.376,-0.022,-2.962,-1.514,-3.621,SUPPORTED
+cv selected,imagenetr,100,g|affine|12|none|0,last,77.85,0.247,76.128,79.56,77.237,78.463,78.017,77.967,77.567,
+cv selected,imagenetr,100,g|affine|12|none|0 minus mean|vec-tr|met-tr,last,0.911,0.069,0.056,1.718,0.739,1.083,0.967,0.833,0.933,SUPPORTED
+cv selected,cub200,100,g|affine|12|none|0,last,88.267,0.983,86.04,90.287,85.825,90.709,89.313,88.126,87.362,
+cv selected,cub200,100,g|affine|12|none|0 minus mean|vec-tr|met-tr,last,0.919,0.248,-0.143,1.988,0.302,1.536,1.018,0.636,1.103,NOT SUPPORTED
+cv selected,imageneta,100,g|convex|1|none|0,last,61.334,2.036,57.391,64.831,56.277,66.392,62.607,62.409,58.986,
+cv selected,imageneta,100,g|convex|1|none|0 minus mean|vec-tr|met-tr,last,-0.066,0.287,-0.335,0.209,-0.779,0.647,-0.197,0.263,-0.263,NOT SUPPORTED
+cv selected,imagenetr,100,g|convex|1|none|0,last,76.911,0.202,75.17,78.52,76.41,77.412,77.067,76.983,76.683,
+cv selected,imagenetr,100,g|convex|1|none|0 minus mean|vec-tr|met-tr,last,-0.028,0.107,-0.125,0.068,-0.294,0.238,0.017,-0.15,0.05,NOT SUPPORTED
+cv selected,cub200,100,g|convex|1|none|0,last,87.32,0.913,85.063,89.364,85.053,89.587,88.21,87.362,86.387,
+cv selected,cub200,100,g|convex|1|none|0 minus mean|vec-tr|met-tr,last,-0.028,0.136,-0.14,0.088,-0.367,0.31,-0.085,-0.127,0.127,NOT SUPPORTED
+cv selected,imageneta,100,g|convex|12|none|0,last,55.651,3.216,52.056,59.137,47.662,63.639,57.67,57.34,51.942,
+cv selected,imageneta,100,g|convex|12|none|0 minus mean|vec-tr|met-tr,last,-5.749,1.359,-7.677,-3.722,-9.126,-2.373,-5.135,-4.806,-7.307,SUPPORTED
+cv selected,imagenetr,100,g|convex|12|none|0,last,74.867,0.507,73.003,76.697,73.607,76.126,75.117,75.2,74.283,
+cv selected,imagenetr,100,g|convex|12|none|0 minus mean|vec-tr|met-tr,last,-2.072,0.241,-3.121,-1.07,-2.67,-1.475,-1.933,-1.933,-2.35,SUPPORTED
+cv selected,cub200,100,g|convex|12|none|0,last,88.027,0.842,85.839,90.022,85.935,90.119,88.762,88.21,87.108,
+cv selected,cub200,100,g|convex|12|none|0 minus mean|vec-tr|met-tr,last,0.679,0.194,-0.27,1.627,0.196,1.161,0.466,0.721,0.848,NOT SUPPORTED
+cv selected,imageneta,100,g|cone|24|l2|1,last,60.654,1.53,56.418,64.482,56.852,64.455,61.817,61.224,58.92,
+cv selected,imageneta,100,g|cone|24|l2|1 minus mean|vec-tr|met-tr,last,-0.746,0.363,-2.261,0.685,-1.647,0.155,-0.987,-0.922,-0.329,NOT SUPPORTED
+cv selected,imagenetr,100,g|cone|24|l2|1,last,79.089,0.287,77.467,80.657,78.375,79.803,79.4,79.033,78.833,
+cv selected,imagenetr,100,g|cone|24|l2|1 minus mean|vec-tr|met-tr,last,2.15,0.229,1.553,2.759,1.581,2.719,2.35,1.9,2.2,SUPPORTED
+cv selected,cub200,100,g|cone|24|l2|1,last,88.111,0.809,85.994,89.991,86.101,90.122,88.719,88.422,87.193,
+cv selected,cub200,100,g|cone|24|l2|1 minus mean|vec-tr|met-tr,last,0.763,0.294,0.114,1.408,0.033,1.493,0.424,0.933,0.933,SUPPORTED
+cv selected,imageneta,100,g|cone|12|l2|1,last,61.334,2.065,57.239,65.09,56.203,66.465,62.87,62.146,58.986,
+cv selected,imageneta,100,g|cone|12|l2|1 minus mean|vec-tr|met-tr,last,-0.066,0.174,-1.446,1.298,-0.499,0.367,0.066,0.0,-0.263,NOT SUPPORTED
+cv selected,imagenetr,100,g|cone|12|l2|1,last,78.867,0.301,77.253,80.466,78.118,79.615,79.183,78.833,78.583,
+cv selected,imagenetr,100,g|cone|12|l2|1 minus mean|vec-tr|met-tr,last,1.928,0.218,1.377,2.499,1.387,2.468,2.133,1.7,1.95,SUPPORTED
+cv selected,cub200,100,g|cone|12|l2|1,last,87.178,0.731,84.7,89.41,85.362,88.995,87.829,87.32,86.387,
+cv selected,cub200,100,g|cone|12|l2|1 minus mean|vec-tr|met-tr,last,-0.17,0.297,-1.054,0.649,-0.907,0.568,-0.466,-0.17,0.127,NOT SUPPORTED
+cv selected,imageneta,100,g|cone|24|kl2|1,last,61.29,2.235,57.067,65.116,55.737,66.843,62.804,62.344,58.723,
+cv selected,imageneta,100,g|cone|24|kl2|1 minus mean|vec-tr|met-tr,last,-0.11,0.374,-1.475,1.229,-1.04,0.82,0.0,0.197,-0.527,NOT SUPPORTED
+cv selected,imagenetr,100,g|cone|24|kl2|1,last,79.072,0.271,77.439,80.66,78.399,79.745,79.367,79.017,78.833,
+cv selected,imagenetr,100,g|cone|24|kl2|1 minus mean|vec-tr|met-tr,last,2.133,0.224,1.578,2.679,1.576,2.69,2.317,1.883,2.2,SUPPORTED
+cv selected,cub200,100,g|cone|24|kl2|1,last,87.871,0.93,85.658,89.854,85.561,90.182,88.55,88.253,86.811,
+cv selected,cub200,100,g|cone|24|kl2|1 minus mean|vec-tr|met-tr,last,0.523,0.256,-0.111,1.118,-0.112,1.158,0.254,0.763,0.551,NOT SUPPORTED
+cv selected,imageneta,100,g|cone|12|l2|1,last,61.334,2.065,57.239,65.09,56.203,66.465,62.87,62.146,58.986,
+cv selected,imageneta,100,g|cone|12|l2|1 minus mean|vec-tr|met-tr,last,-0.066,0.174,-1.446,1.298,-0.499,0.367,0.066,0.0,-0.263,NOT SUPPORTED
+cv selected,imagenetr,100,g|cone|12|l2|1,last,78.867,0.301,77.253,80.466,78.118,79.615,79.183,78.833,78.583,
+cv selected,imagenetr,100,g|cone|12|l2|1 minus mean|vec-tr|met-tr,last,1.928,0.218,1.377,2.499,1.387,2.468,2.133,1.7,1.95,SUPPORTED
+cv selected,cub200,100,g|cone|12|l2|1,last,87.178,0.731,84.7,89.41,85.362,88.995,87.829,87.32,86.387,
+cv selected,cub200,100,g|cone|12|l2|1 minus mean|vec-tr|met-tr,last,-0.17,0.297,-1.054,0.649,-0.907,0.568,-0.466,-0.17,0.127,NOT SUPPORTED
+claims,imageneta,100,g|cone|24|l2|1 minus mean|vec-tr|met-tr,last,-0.746,0.363,-2.261,0.685,-1.647,0.155,-0.987,-0.922,-0.329,NOT SUPPORTED
+claims,imagenetr,100,g|cone|24|l2|1 minus mean|vec-tr|met-tr,last,2.15,0.229,1.553,2.759,1.581,2.719,2.35,1.9,2.2,SUPPORTED
+claims,cub200,100,g|cone|24|l2|1 minus mean|vec-tr|met-tr,last,0.763,0.294,0.114,1.408,0.033,1.493,0.424,0.933,0.933,SUPPORTED
+claims,imageneta,100,g|cone|12|l2|1 minus mean|vec-tr|met-tr,last,-0.066,0.174,-1.446,1.298,-0.499,0.367,0.066,0.0,-0.263,NOT SUPPORTED
+claims,imagenetr,100,g|cone|12|l2|1 minus mean|vec-tr|met-tr,last,1.928,0.218,1.377,2.499,1.387,2.468,2.133,1.7,1.95,SUPPORTED
+claims,cub200,100,g|cone|12|l2|1 minus mean|vec-tr|met-tr,last,-0.17,0.297,-1.054,0.649,-0.907,0.568,-0.466,-0.17,0.127,NOT SUPPORTED
+geometry,imageneta,50,mean|vec-tr|met-tr,last,62.431,1.171,58.65,65.815,59.523,65.34,61.159,63.463,62.673,
+geometry,imageneta,50,g|cone|12|l2|0.01 minus mean|vec-tr|met-tr,last,-0.461,0.922,-2.006,1.001,-2.75,1.829,0.592,-1.119,-0.856,NOT SUPPORTED
+geometry,imagenetr,50,mean|vec-tr|met-tr,last,77.978,0.255,76.293,79.604,77.345,78.61,77.7,78.2,78.033,
+geometry,imagenetr,50,g|cone|12|l2|0.01 minus mean|vec-tr|met-tr,last,1.2,0.136,0.477,1.884,0.861,1.539,1.233,1.05,1.317,SUPPORTED
+geometry,cub200,50,mean|vec-tr|met-tr,last,85.949,0.196,83.435,88.177,85.462,86.435,85.835,86.175,85.835,
+geometry,cub200,50,g|cone|12|l2|0.01 minus mean|vec-tr|met-tr,last,1.145,0.612,0.295,2.005,-0.374,2.664,1.315,0.466,1.654,SUPPORTED
+geometry,imageneta,50,g|nearest|12|-|0,last,59.074,0.56,54.651,63.034,57.683,60.465,58.855,59.71,58.657,
+geometry,imageneta,50,g|cone|12|l2|0.01 minus g|nearest|12|-|0,last,2.897,0.263,1.777,4.186,2.242,3.551,2.897,2.633,3.16,SUPPORTED
+geometry,imagenetr,50,g|nearest|12|-|0,last,78.456,0.164,76.676,80.198,78.047,78.864,78.267,78.533,78.567,
+geometry,imagenetr,50,g|cone|12|l2|0.01 minus g|nearest|12|-|0,last,0.722,0.059,0.373,1.152,0.577,0.868,0.667,0.717,0.783,SUPPORTED
+geometry,cub200,50,g|nearest|12|-|0,last,85.736,0.313,83.249,88.005,84.96,86.513,85.623,85.496,86.09,
+geometry,cub200,50,g|cone|12|l2|0.01 minus g|nearest|12|-|0,last,1.357,0.194,0.774,1.965,0.874,1.84,1.527,1.145,1.399,SUPPORTED
+geometry,imageneta,50,g|soft|12|-|0.03,last,60.237,0.562,55.74,64.287,58.84,61.634,60.171,60.829,59.71,
+geometry,imageneta,50,g|cone|12|l2|0.01 minus g|soft|12|-|0.03,last,1.734,0.325,0.626,3.0,0.927,2.54,1.58,1.514,2.107,SUPPORTED
+geometry,imagenetr,50,g|soft|12|-|0.03,last,79.217,0.217,77.464,80.892,78.678,79.755,78.967,79.35,79.333,
+geometry,imagenetr,50,g|cone|12|l2|0.01 minus g|soft|12|-|0.03,last,-0.039,0.059,-0.374,0.34,-0.184,0.107,-0.033,-0.1,0.017,NOT SUPPORTED
+geometry,cub200,50,g|soft|12|-|0.03,last,86.528,0.343,84.033,88.679,85.677,87.38,86.896,86.217,86.472,
+geometry,cub200,50,g|cone|12|l2|0.01 minus g|soft|12|-|0.03,last,0.565,0.401,-0.029,1.204,-0.43,1.561,0.254,0.424,1.018,NOT SUPPORTED
+geometry,imageneta,50,g|subspace|12|l2|0.01,last,61.466,0.889,57.333,65.203,59.258,63.674,61.488,62.344,60.566,
+geometry,imageneta,50,g|cone|12|l2|0.01 minus g|subspace|12|l2|0.01,last,0.505,0.659,-0.047,1.059,-1.133,2.143,0.263,0.0,1.251,NOT SUPPORTED
+geometry,imagenetr,50,g|subspace|12|l2|0.01,last,78.683,0.487,76.953,80.377,77.474,79.893,78.233,78.617,79.2,
+geometry,imagenetr,50,g|cone|12|l2|0.01 minus g|subspace|12|l2|0.01,last,0.494,0.3,0.153,0.831,-0.251,1.24,0.7,0.633,0.15,SUPPORTED
+geometry,cub200,50,g|subspace|12|l2|0.01,last,86.754,0.612,84.355,88.941,85.234,88.275,87.108,86.047,87.108,
+geometry,cub200,50,g|cone|12|l2|0.01 minus g|subspace|12|l2|0.01,last,0.339,0.278,-0.043,0.708,-0.352,1.03,0.042,0.594,0.382,NOT SUPPORTED
+geometry,imageneta,50,g|affine|12|l2|0.01,last,59.798,0.462,55.806,63.706,58.649,60.947,59.315,60.237,59.842,
+geometry,imageneta,50,g|cone|12|l2|0.01 minus g|affine|12|l2|0.01,last,2.172,0.237,0.747,3.686,1.583,2.762,2.436,2.107,1.975,SUPPORTED
+geometry,imagenetr,50,g|affine|12|l2|0.01,last,75.244,0.774,73.358,77.162,73.321,77.168,74.717,74.883,76.133,
+geometry,imagenetr,50,g|cone|12|l2|0.01 minus g|affine|12|l2|0.01,last,3.933,0.625,3.042,4.829,2.38,5.486,4.217,4.367,3.217,SUPPORTED
+geometry,cub200,50,g|affine|12|l2|0.01,last,86.768,0.265,84.389,88.914,86.111,87.426,86.853,86.472,86.98,
+geometry,cub200,50,g|cone|12|l2|0.01 minus g|affine|12|l2|0.01,last,0.325,0.171,-0.042,0.691,-0.101,0.751,0.297,0.17,0.509,NOT SUPPORTED
+geometry,imageneta,50,g|convex|12|l2|0.01,last,59.162,0.325,55.428,62.875,58.355,59.968,59.315,59.381,58.789,
+geometry,imageneta,50,g|cone|12|l2|0.01 minus g|convex|12|l2|0.01,last,2.809,0.325,1.039,4.437,2.002,3.616,2.436,2.962,3.028,SUPPORTED
+geometry,imagenetr,50,g|convex|12|l2|0.01,last,76.222,0.251,74.374,78.007,75.599,76.845,75.983,76.2,76.483,
+geometry,imagenetr,50,g|cone|12|l2|0.01 minus g|convex|12|l2|0.01,last,2.956,0.092,2.182,3.702,2.728,3.184,2.95,3.05,2.867,SUPPORTED
+geometry,cub200,50,g|convex|12|l2|0.01,last,86.91,0.298,84.61,89.021,86.17,87.65,86.938,86.599,87.193,
+geometry,cub200,50,g|cone|12|l2|0.01 minus g|convex|12|l2|0.01,last,0.184,0.13,-0.098,0.485,-0.138,0.506,0.212,0.042,0.297,NOT SUPPORTED
+geometry,imageneta,50,g|cone|12|l2|0.01,last,61.971,0.325,57.865,65.807,61.164,62.777,61.751,62.344,61.817,
+geometry,imagenetr,50,g|cone|12|l2|0.01,last,79.178,0.218,77.477,80.82,78.637,79.718,78.933,79.25,79.35,
+geometry,cub200,50,g|cone|12|l2|0.01,last,87.094,0.427,84.736,89.199,86.033,88.154,87.15,86.641,87.489,
+geometry,imageneta,50,mean|vec-tr|met-tr,avg5,70.163,1.008,66.2,73.405,67.659,72.666,70.514,70.948,69.026,
+geometry,imageneta,50,g|cone|12|l2|0.01 minus mean|vec-tr|met-tr,avg5,-1.154,0.704,-2.342,-0.047,-2.904,0.595,-0.348,-1.65,-1.465,SUPPORTED
+geometry,imagenetr,50,mean|vec-tr|met-tr,avg5,82.298,0.236,80.817,83.77,81.711,82.886,82.044,82.512,82.339,
+geometry,imagenetr,50,g|cone|12|l2|0.01 minus mean|vec-tr|met-tr,avg5,0.909,0.264,0.332,1.446,0.252,1.565,0.862,0.671,1.194,SUPPORTED
+geometry,cub200,50,mean|vec-tr|met-tr,avg5,89.629,0.872,87.707,91.358,87.463,91.795,90.512,89.606,88.768,
+geometry,cub200,50,g|cone|12|l2|0.01 minus mean|vec-tr|met-tr,avg5,0.408,0.029,-0.328,1.128,0.336,0.479,0.375,0.427,0.422,NOT SUPPORTED
+geometry,imageneta,50,g|nearest|12|-|0,avg5,66.145,1.871,61.59,70.054,61.496,70.793,67.302,67.146,63.986,
+geometry,imageneta,50,g|cone|12|l2|0.01 minus g|nearest|12|-|0,avg5,2.864,0.712,1.909,3.991,1.096,4.631,2.864,2.152,3.575,SUPPORTED
+geometry,imagenetr,50,g|nearest|12|-|0,avg5,82.619,0.311,81.044,84.145,81.848,83.391,82.415,82.465,82.977,
+geometry,imagenetr,50,g|cone|12|l2|0.01 minus g|nearest|12|-|0,avg5,0.588,0.117,0.243,0.96,0.298,0.878,0.491,0.718,0.556,SUPPORTED
+geometry,cub200,50,g|nearest|12|-|0,avg5,89.214,0.968,87.185,91.077,86.811,91.618,90.024,89.476,88.143,
+geometry,cub200,50,g|cone|12|l2|0.01 minus g|nearest|12|-|0,avg5,0.822,0.247,0.403,1.27,0.208,1.436,0.862,0.558,1.047,SUPPORTED
+geometry,imageneta,50,g|soft|12|-|0.03,avg5,67.585,1.787,62.971,71.452,63.146,72.023,68.902,68.301,65.551,
+geometry,imageneta,50,g|cone|12|l2|0.01 minus g|soft|12|-|0.03,avg5,1.424,0.525,0.441,2.54,0.119,2.729,1.264,0.997,2.01,SUPPORTED
+geometry,imagenetr,50,g|soft|12|-|0.03,avg5,83.235,0.31,81.686,84.723,82.466,84.004,82.912,83.264,83.53,
+geometry,imagenetr,50,g|cone|12|l2|0.01 minus g|soft|12|-|0.03,avg5,-0.028,0.046,-0.397,0.386,-0.141,0.085,-0.006,-0.08,0.003,NOT SUPPORTED
+geometry,cub200,50,g|soft|12|-|0.03,avg5,89.788,0.993,87.869,91.55,87.32,92.256,90.81,89.73,88.825,
+geometry,cub200,50,g|cone|12|l2|0.01 minus g|soft|12|-|0.03,avg5,0.248,0.152,-0.26,0.76,-0.129,0.625,0.077,0.304,0.365,NOT SUPPORTED
+geometry,imageneta,50,g|subspace|12|l2|0.01,avg5,68.344,1.625,64.152,71.81,64.308,72.38,69.522,69.019,66.491,
+geometry,imageneta,50,g|cone|12|l2|0.01 minus g|subspace|12|l2|0.01,avg5,0.664,0.396,0.358,1.009,-0.319,1.648,0.643,0.279,1.07,SUPPORTED
+geometry,imagenetr,50,g|subspace|12|l2|0.01,avg5,82.723,0.445,81.084,84.303,81.618,83.828,82.355,82.596,83.217,
+geometry,imagenetr,50,g|cone|12|l2|0.01 minus g|subspace|12|l2|0.01,avg5,0.484,0.148,0.221,0.785,0.117,0.851,0.551,0.587,0.315,SUPPORTED
+geometry,cub200,50,g|subspace|12|l2|0.01,avg5,89.786,0.908,87.764,91.674,87.53,92.041,90.664,89.843,88.85,
+geometry,cub200,50,g|cone|12|l2|0.01 minus g|subspace|12|l2|0.01,avg5,0.251,0.078,0.024,0.484,0.056,0.446,0.223,0.191,0.34,SUPPORTED
+geometry,imageneta,50,g|affine|12|l2|0.01,avg5,65.183,1.175,61.096,68.901,62.264,68.102,65.176,66.361,64.011,
+geometry,imageneta,50,g|cone|12|l2|0.01 minus g|affine|12|l2|0.01,avg5,3.825,1.054,2.123,5.536,1.207,6.444,4.99,2.936,3.549,SUPPORTED
+geometry,imagenetr,50,g|affine|12|l2|0.01,avg5,78.19,0.504,76.244,80.145,76.939,79.442,78.325,77.633,78.613,
+geometry,imagenetr,50,g|cone|12|l2|0.01 minus g|affine|12|l2|0.01,avg5,5.017,0.492,3.783,6.18,3.795,6.239,4.581,5.55,4.919,SUPPORTED
+geometry,cub200,50,g|affine|12|l2|0.01,avg5,89.736,1.052,87.694,91.607,87.122,92.35,90.806,89.7,88.702,
+geometry,cub200,50,g|cone|12|l2|0.01 minus g|affine|12|l2|0.01,avg5,0.3,0.206,0.026,0.58,-0.21,0.811,0.081,0.333,0.488,SUPPORTED
+geometry,imageneta,50,g|convex|12|l2|0.01,avg5,64.413,1.715,60.355,68.088,60.152,68.673,65.029,65.734,62.475,
+geometry,imageneta,50,g|cone|12|l2|0.01 minus g|convex|12|l2|0.01,avg5,4.596,0.894,2.458,6.639,2.374,6.817,5.137,3.563,5.086,SUPPORTED
+geometry,imagenetr,50,g|convex|12|l2|0.01,avg5,79.567,0.215,77.75,81.29,79.032,80.101,79.761,79.336,79.603,
+geometry,imagenetr,50,g|cone|12|l2|0.01 minus g|convex|12|l2|0.01,avg5,3.64,0.431,2.757,4.479,2.569,4.712,3.145,3.847,3.929,SUPPORTED
+geometry,cub200,50,g|convex|12|l2|0.01,avg5,89.86,0.942,87.824,91.7,87.519,92.2,90.815,89.832,88.932,
+geometry,cub200,50,g|cone|12|l2|0.01 minus g|convex|12|l2|0.01,avg5,0.177,0.096,-0.023,0.388,-0.062,0.415,0.071,0.201,0.258,NOT SUPPORTED
+geometry,imageneta,50,g|cone|12|l2|0.01,avg5,69.008,1.326,64.873,72.485,65.713,72.303,70.166,69.298,67.561,
+geometry,imagenetr,50,g|cone|12|l2|0.01,avg5,83.207,0.314,81.717,84.678,82.427,83.987,82.906,83.183,83.532,
+geometry,cub200,50,g|cone|12|l2|0.01,avg5,90.036,0.848,88.03,91.859,87.929,92.143,90.886,90.033,89.19,
+geometry lam 0,imageneta,50,g|subspace|12|none|0,last,61.4,0.823,57.289,65.121,59.355,63.445,61.422,62.212,60.566,
+geometry lam 0,imagenetr,50,g|subspace|12|none|0,last,78.667,0.517,76.919,80.368,77.383,79.95,78.15,78.667,79.183,
+geometry lam 0,cub200,50,g|subspace|12|none|0,last,86.571,0.492,84.135,88.773,85.35,87.792,87.023,86.047,86.641,
+geometry lam 0,imageneta,50,g|affine|12|none|0,last,61.312,0.99,57.202,65.031,58.852,63.773,61.224,62.344,60.369,
+geometry lam 0,imagenetr,50,g|affine|12|none|0,last,78.667,0.517,76.919,80.368,77.383,79.95,78.15,78.667,79.183,
+geometry lam 0,cub200,50,g|affine|12|none|0,last,86.571,0.492,84.135,88.773,85.35,87.792,87.023,86.047,86.641,
+geometry lam 0,imageneta,50,g|convex|12|none|0,last,59.228,0.38,55.478,62.933,58.283,60.172,59.447,59.447,58.789,
+geometry lam 0,imagenetr,50,g|convex|12|none|0,last,76.194,0.258,74.352,78.0,75.553,76.836,75.933,76.2,76.45,
+geometry lam 0,cub200,50,g|convex|12|none|0,last,86.924,0.282,84.617,89.041,86.222,87.625,87.108,86.599,87.065,
+geometry lam 0,imageneta,50,g|cone|12|none|0,last,61.949,0.348,57.866,65.769,61.083,62.814,61.685,62.344,61.817,
+geometry lam 0,imagenetr,50,g|cone|12|none|0,last,79.15,0.236,77.461,80.781,78.563,79.737,78.883,79.233,79.333,
+geometry lam 0,cub200,50,g|cone|12|none|0,last,87.122,0.518,84.767,89.213,85.834,88.409,87.235,86.556,87.574,
+constraints,imageneta,50,nonnegativity (a >= 0),last,-0.066,0.314,-0.842,0.753,-0.846,0.714,0.132,-0.428,0.099,NOT SUPPORTED
+constraints,imagenetr,50,nonnegativity (a >= 0),last,0.736,0.421,0.403,1.078,-0.31,1.782,0.983,0.975,0.25,SUPPORTED
+constraints,cub200,50,nonnegativity (a >= 0),last,0.24,0.156,-0.098,0.562,-0.148,0.629,0.064,0.36,0.297,NOT SUPPORTED
+constraints,imageneta,50,sum to one,last,-2.238,0.334,-3.704,-0.763,-3.068,-1.408,-2.304,-2.535,-1.876,SUPPORTED
+constraints,imagenetr,50,sum to one,last,-3.197,0.215,-4.036,-2.349,-3.731,-2.664,-3.233,-3.392,-2.967,SUPPORTED
+constraints,cub200,50,sum to one,last,-0.085,0.239,-0.363,0.203,-0.678,0.509,-0.233,0.191,-0.212,NOT SUPPORTED
+constraints,imageneta,50,interaction,last,-1.141,1.05,-2.413,0.131,-3.749,1.467,-0.263,-0.856,-2.304,NOT SUPPORTED
+constraints,imagenetr,50,interaction,last,0.483,0.252,-0.051,1.008,-0.143,1.11,0.567,0.683,0.2,NOT SUPPORTED
+constraints,cub200,50,interaction,last,-0.198,0.256,-0.534,0.13,-0.833,0.437,0.042,-0.466,-0.17,NOT SUPPORTED
+transport,imageneta,50,class mean: vectors,last,2.655,0.748,1.277,4.201,0.797,4.513,1.975,2.535,3.456,SUPPORTED
+transport,imagenetr,50,class mean: vectors,last,0.719,0.067,0.325,1.136,0.553,0.885,0.783,0.65,0.725,SUPPORTED
+transport,cub200,50,class mean: vectors,last,2.205,0.618,1.495,3.026,0.67,3.74,2.057,2.884,1.675,SUPPORTED
+transport,imageneta,50,class mean: vectors,avg5,2.669,0.089,1.229,4.316,2.447,2.891,2.583,2.662,2.762,SUPPORTED
+transport,imagenetr,50,class mean: vectors,avg5,0.75,0.287,0.356,1.178,0.038,1.462,1.079,0.622,0.55,SUPPORTED
+transport,cub200,50,class mean: vectors,avg5,2.344,0.397,1.484,3.351,1.358,3.33,1.886,2.58,2.566,SUPPORTED
+transport,imageneta,50,class mean: scatter,last,0.241,0.116,0.058,0.434,-0.046,0.529,0.132,0.362,0.23,SUPPORTED
+transport,imagenetr,50,class mean: scatter,last,-0.025,0.058,-0.117,0.072,-0.17,0.12,-0.05,-0.067,0.042,NOT SUPPORTED
+transport,cub200,50,class mean: scatter,last,0.099,0.105,0.029,0.171,-0.161,0.359,-0.021,0.17,0.148,NOT SUPPORTED
+transport,imageneta,50,class mean: scatter,avg5,0.104,0.142,-0.029,0.229,-0.249,0.458,0.235,0.126,-0.048,NOT SUPPORTED
+transport,imagenetr,50,class mean: scatter,avg5,0.013,0.082,-0.068,0.096,-0.192,0.217,0.051,-0.082,0.069,NOT SUPPORTED
+transport,cub200,50,class mean: scatter,avg5,0.061,0.042,0.002,0.129,-0.044,0.165,0.031,0.109,0.042,SUPPORTED
+transport,imageneta,50,class mean: vectors x scatter,last,0.044,0.137,-0.278,0.371,-0.297,0.384,0.0,-0.066,0.197,NOT SUPPORTED
+transport,imagenetr,50,class mean: vectors x scatter,last,0.172,0.142,0.005,0.34,-0.18,0.524,0.333,0.067,0.117,SUPPORTED
+transport,cub200,50,class mean: vectors x scatter,last,-0.113,0.209,-0.237,0.014,-0.633,0.407,0.127,-0.254,-0.212,NOT SUPPORTED
+transport,imageneta,50,class mean: vectors x scatter,avg5,0.182,0.05,-0.05,0.432,0.059,0.305,0.171,0.139,0.236,NOT SUPPORTED
+transport,imagenetr,50,class mean: vectors x scatter,avg5,-0.022,0.003,-0.114,0.067,-0.03,-0.014,-0.024,-0.024,-0.019,NOT SUPPORTED
+transport,cub200,50,class mean: vectors x scatter,avg5,-0.163,0.039,-0.281,-0.063,-0.261,-0.065,-0.134,-0.208,-0.147,SUPPORTED
+transport,imageneta,50,cone: vectors,last,2.216,0.386,1.074,3.473,1.258,3.175,2.502,1.777,2.37,SUPPORTED
+transport,imagenetr,50,cone: vectors,last,1.006,0.257,0.665,1.361,0.366,1.645,1.15,0.708,1.158,SUPPORTED
+transport,cub200,50,cone: vectors,last,2.806,0.642,2.006,3.608,1.211,4.401,2.354,3.541,2.523,SUPPORTED
+transport,imageneta,50,cone: vectors,avg5,2.402,0.522,1.057,4.0,1.106,3.698,2.992,2.21,2.003,SUPPORTED
+transport,imagenetr,50,cone: vectors,avg5,1.135,0.307,0.698,1.593,0.374,1.897,1.447,1.126,0.834,SUPPORTED
+transport,cub200,50,cone: vectors,avg5,2.554,0.324,1.735,3.514,1.75,3.358,2.241,2.888,2.533,SUPPORTED
+transport,imageneta,50,cone: scatter,last,-0.066,0.066,-0.34,0.225,-0.229,0.098,-0.066,-0.132,0.0,NOT SUPPORTED
+transport,imagenetr,50,cone: scatter,last,-0.061,0.203,-0.207,0.091,-0.567,0.444,0.167,-0.125,-0.225,NOT SUPPORTED
+transport,cub200,50,cone: scatter,last,-0.078,0.177,-0.26,0.113,-0.516,0.361,0.064,-0.276,-0.021,NOT SUPPORTED
+transport,imageneta,50,cone: scatter,avg5,0.08,0.096,-0.158,0.312,-0.159,0.319,0.189,0.007,0.045,NOT SUPPORTED
+transport,imagenetr,50,cone: scatter,avg5,-0.037,0.099,-0.153,0.09,-0.283,0.209,0.061,-0.035,-0.137,NOT SUPPORTED
+transport,cub200,50,cone: scatter,avg5,0.045,0.072,-0.073,0.17,-0.134,0.223,0.126,0.018,-0.009,NOT SUPPORTED
+transport,imageneta,50,cone: vectors x scatter,last,-0.263,0.348,-0.741,0.2,-1.129,0.602,0.0,-0.658,-0.132,NOT SUPPORTED
+transport,imagenetr,50,cone: vectors x scatter,last,-0.056,0.258,-0.238,0.118,-0.697,0.586,0.133,0.05,-0.35,NOT SUPPORTED
+transport,cub200,50,cone: vectors x scatter,last,-0.014,0.098,-0.208,0.184,-0.257,0.229,-0.127,0.042,0.042,NOT SUPPORTED
+transport,imageneta,50,cone: vectors x scatter,avg5,0.106,0.066,-0.136,0.356,-0.058,0.27,0.033,0.162,0.123,NOT SUPPORTED
+transport,imagenetr,50,cone: vectors x scatter,avg5,-0.068,0.109,-0.21,0.074,-0.34,0.204,0.056,-0.111,-0.15,NOT SUPPORTED
+transport,cub200,50,cone: vectors x scatter,avg5,-0.064,0.222,-0.224,0.097,-0.616,0.488,-0.318,0.093,0.033,NOT SUPPORTED
+transport,imageneta,50,cone: build scatter only,last,-0.033,0.162,-0.289,0.209,-0.436,0.37,-0.165,-0.082,0.148,NOT SUPPORTED
+transport,imagenetr,50,cone: build scatter only,last,0.035,0.244,-0.091,0.174,-0.571,0.64,0.258,0.071,-0.225,NOT SUPPORTED
+transport,cub200,50,cone: build scatter only,last,-0.124,0.223,-0.291,0.054,-0.679,0.431,0.011,-0.382,0.0,NOT SUPPORTED
+transport,imageneta,50,cone: scoring scatter only,last,-0.033,0.124,-0.179,0.11,-0.342,0.276,0.099,-0.049,-0.148,NOT SUPPORTED
+transport,imagenetr,50,cone: scoring scatter only,last,-0.096,0.098,-0.179,-0.015,-0.339,0.148,-0.092,-0.196,0.0,NOT SUPPORTED
+transport,cub200,50,cone: scoring scatter only,last,0.046,0.064,-0.003,0.093,-0.113,0.205,0.053,0.106,-0.021,NOT SUPPORTED
+transport levels,imageneta,50,mean|vec-st|met-st,last,59.535,0.894,55.577,63.369,57.314,61.755,59.052,60.566,58.986,
+transport levels,imagenetr,50,mean|vec-st|met-st,last,77.283,0.325,75.428,79.036,76.475,78.091,76.967,77.617,77.267,
+transport levels,cub200,50,mean|vec-st|met-st,last,83.644,0.465,80.705,86.101,82.489,84.8,83.8,83.121,84.012,
+transport levels,imageneta,50,mean|vec-st|met-tr,last,59.754,1.046,55.705,63.581,57.156,62.352,59.184,60.961,59.118,
+transport levels,imagenetr,50,mean|vec-st|met-tr,last,77.172,0.389,75.332,78.937,76.205,78.139,76.75,77.517,77.25,
+transport levels,cub200,50,mean|vec-st|met-tr,last,83.8,0.43,80.884,86.245,82.731,84.869,83.715,83.418,84.266,
+transport levels,imageneta,50,mean|vec-tr|met-st,last,62.168,1.064,58.409,65.61,59.524,64.812,61.027,63.134,62.344,
+transport levels,imagenetr,50,mean|vec-tr|met-st,last,77.917,0.325,76.224,79.525,77.109,78.725,77.583,78.233,77.933,
+transport levels,cub200,50,mean|vec-tr|met-st,last,85.906,0.196,83.395,88.123,85.42,86.393,85.793,86.132,85.793,
+transport levels,imageneta,50,mean|vec-tr|met-tr,last,62.431,1.171,58.65,65.815,59.523,65.34,61.159,63.463,62.673,
+transport levels,imagenetr,50,mean|vec-tr|met-tr,last,77.978,0.255,76.293,79.604,77.345,78.61,77.7,78.2,78.033,
+transport levels,cub200,50,mean|vec-tr|met-tr,last,85.949,0.196,83.435,88.177,85.462,86.435,85.835,86.175,85.835,
+transport levels,imageneta,50,cone12|build-st|vec-st|met-st,last,59.82,0.763,55.671,63.744,57.925,61.715,59.315,60.698,59.447,
+transport levels,imagenetr,50,cone12|build-st|vec-st|met-st,last,78.233,0.548,76.338,80.03,76.871,79.596,77.617,78.667,78.417,
+transport levels,cub200,50,cone12|build-st|vec-st|met-st,last,84.365,0.866,81.547,86.865,82.213,86.517,84.733,83.376,84.987,
+transport levels,imageneta,50,cone12|build-tr|vec-st|met-tr,last,59.886,0.884,55.746,63.838,57.69,62.082,59.25,60.895,59.513,
+transport levels,imagenetr,50,cone12|build-tr|vec-st|met-tr,last,78.2,0.425,76.39,79.983,77.144,79.256,77.717,78.517,78.367,
+transport levels,cub200,50,cone12|build-tr|vec-st|met-tr,last,84.295,1.054,81.516,86.779,81.677,86.912,84.86,83.079,84.945,
+transport levels,imageneta,50,cone12|build-st|vec-tr|met-st,last,62.168,0.552,58.1,65.83,60.797,63.54,61.817,62.804,61.883,
+transport levels,imagenetr,50,cone12|build-st|vec-tr|met-st,last,79.267,0.53,77.53,80.902,77.95,80.583,78.7,79.35,79.75,
+transport levels,cub200,50,cone12|build-st|vec-tr|met-st,last,87.178,0.298,84.875,89.312,86.438,87.918,87.15,86.896,87.489,
+transport levels,imageneta,50,cone12|build-tr|vec-tr|met-tr,last,61.971,0.325,57.865,65.807,61.164,62.777,61.751,62.344,61.817,
+transport levels,imagenetr,50,cone12|build-tr|vec-tr|met-tr,last,79.178,0.218,77.477,80.82,78.637,79.718,78.933,79.25,79.35,
+transport levels,cub200,50,cone12|build-tr|vec-tr|met-tr,last,87.094,0.427,84.736,89.199,86.033,88.154,87.15,86.641,87.489,
+ray count,imageneta,50,g|cone|1|l2|0.01 minus mean|vec-tr|met-tr,last,-0.088,0.438,-0.381,0.201,-1.177,1.001,0.395,-0.461,-0.197,NOT SUPPORTED
+ray count,imagenetr,50,g|cone|1|l2|0.01 minus mean|vec-tr|met-tr,last,-0.039,0.042,-0.133,0.052,-0.143,0.065,-0.033,0.0,-0.083,NOT SUPPORTED
+ray count,cub200,50,g|cone|1|l2|0.01 minus mean|vec-tr|met-tr,last,0.057,0.024,-0.058,0.194,-0.004,0.117,0.042,0.085,0.042,NOT SUPPORTED
+ray count,imageneta,50,g|cone|1|l2|0.01,last,62.344,0.733,58.552,65.777,60.523,64.165,61.554,63.002,62.475,
+ray count,imagenetr,50,g|cone|1|l2|0.01,last,77.939,0.267,76.235,79.57,77.276,78.602,77.667,78.2,77.95,
+ray count,cub200,50,g|cone|1|l2|0.01,last,86.005,0.22,83.503,88.242,85.458,86.553,85.878,86.26,85.878,
+ray count,imageneta,50,g|cone|1|l2|0.01,avg5,70.075,0.94,66.079,73.344,67.739,72.411,70.605,70.631,68.989,
+ray count,imagenetr,50,g|cone|1|l2|0.01,avg5,82.267,0.254,80.794,83.745,81.635,82.899,81.989,82.489,82.322,
+ray count,cub200,50,g|cone|1|l2|0.01,avg5,89.66,0.908,87.772,91.363,87.405,91.915,90.602,89.586,88.791,
+ray count,imageneta,50,g|cone|2|l2|0.01 minus mean|vec-tr|met-tr,last,-0.285,0.692,-1.147,0.579,-2.003,1.433,0.395,-0.987,-0.263,NOT SUPPORTED
+ray count,imagenetr,50,g|cone|2|l2|0.01 minus mean|vec-tr|met-tr,last,0.878,0.2,0.372,1.364,0.38,1.375,1.083,0.683,0.867,SUPPORTED
+ray count,cub200,50,g|cone|2|l2|0.01 minus mean|vec-tr|met-tr,last,0.424,0.466,-0.332,1.192,-0.735,1.583,0.424,-0.042,0.891,NOT SUPPORTED
+ray count,imageneta,50,g|cone|2|l2|0.01,last,62.146,0.514,58.206,65.785,60.869,63.423,61.554,62.475,62.409,
+ray count,imagenetr,50,g|cone|2|l2|0.01,last,78.856,0.063,77.168,80.485,78.699,79.012,78.783,78.883,78.9,
+ray count,cub200,50,g|cone|2|l2|0.01,last,86.373,0.313,84.024,88.478,85.596,87.149,86.26,86.132,86.726,
+ray count,imageneta,50,g|cone|2|l2|0.01,avg5,69.822,0.628,65.967,73.16,68.263,71.382,70.292,70.066,69.109,
+ray count,imagenetr,50,g|cone|2|l2|0.01,avg5,82.956,0.265,81.381,84.473,82.297,83.615,82.653,83.145,83.071,
+ray count,cub200,50,g|cone|2|l2|0.01,avg5,89.844,0.655,87.958,91.56,88.216,91.471,90.579,89.63,89.322,
+ray count,imageneta,50,g|cone|4|l2|0.01 minus mean|vec-tr|met-tr,last,-0.549,0.594,-1.821,0.67,-2.023,0.926,0.066,-1.119,-0.592,NOT SUPPORTED
+ray count,imagenetr,50,g|cone|4|l2|0.01 minus mean|vec-tr|met-tr,last,0.889,0.234,0.261,1.471,0.309,1.469,0.9,0.65,1.117,SUPPORTED
+ray count,cub200,50,g|cone|4|l2|0.01 minus mean|vec-tr|met-tr,last,0.58,0.449,-0.271,1.474,-0.537,1.696,0.17,0.509,1.06,NOT SUPPORTED
+ray count,imageneta,50,g|cone|4|l2|0.01,last,61.883,0.585,57.831,65.542,60.429,63.336,61.224,62.344,62.08,
+ray count,imagenetr,50,g|cone|4|l2|0.01,last,78.867,0.275,77.133,80.546,78.183,79.551,78.6,78.85,79.15,
+ray count,cub200,50,g|cone|4|l2|0.01,last,86.528,0.465,84.085,88.662,85.372,87.684,86.005,86.684,86.896,
+ray count,imageneta,50,g|cone|4|l2|0.01,avg5,69.452,0.931,65.532,72.699,67.14,71.764,70.286,69.622,68.448,
+ray count,imagenetr,50,g|cone|4|l2|0.01,avg5,82.84,0.482,81.251,84.374,81.643,84.036,82.4,82.764,83.355,
+ray count,cub200,50,g|cone|4|l2|0.01,avg5,89.685,0.732,87.732,91.455,87.867,91.504,90.199,90.009,88.847,
+ray count,imageneta,50,g|cone|8|l2|0.01 minus mean|vec-tr|met-tr,last,-0.636,0.734,-2.093,0.774,-2.46,1.187,0.197,-0.922,-1.185,NOT SUPPORTED
+ray count,imagenetr,50,g|cone|8|l2|0.01 minus mean|vec-tr|met-tr,last,1.15,0.073,0.496,1.782,0.97,1.33,1.1,1.117,1.233,SUPPORTED
+ray count,cub200,50,g|cone|8|l2|0.01 minus mean|vec-tr|met-tr,last,0.792,0.366,-0.058,1.64,-0.117,1.7,0.721,0.466,1.187,NOT SUPPORTED
+ray count,imageneta,50,g|cone|8|l2|0.01,last,61.795,0.649,57.763,65.498,60.182,63.408,61.356,62.541,61.488,
+ray count,imagenetr,50,g|cone|8|l2|0.01,last,79.128,0.285,77.456,80.776,78.42,79.836,78.8,79.317,79.267,
+ray count,cub200,50,g|cone|8|l2|0.01,last,86.74,0.248,84.39,88.866,86.123,87.357,86.556,86.641,87.023,
+ray count,imageneta,50,g|cone|8|l2|0.01,avg5,69.163,0.908,64.985,72.571,66.907,71.418,69.871,69.477,68.139,
+ray count,imagenetr,50,g|cone|8|l2|0.01,avg5,83.028,0.36,81.49,84.515,82.134,83.923,82.633,83.114,83.338,
+ray count,cub200,50,g|cone|8|l2|0.01,avg5,89.946,0.702,88.003,91.684,88.203,91.689,90.651,89.939,89.248,
+ray count,imageneta,50,g|cone|12|l2|0.01 minus mean|vec-tr|met-tr,last,-0.461,0.922,-2.006,1.001,-2.75,1.829,0.592,-1.119,-0.856,NOT SUPPORTED
+ray count,imagenetr,50,g|cone|12|l2|0.01 minus mean|vec-tr|met-tr,last,1.2,0.136,0.477,1.884,0.861,1.539,1.233,1.05,1.317,SUPPORTED
+ray count,cub200,50,g|cone|12|l2|0.01 minus mean|vec-tr|met-tr,last,1.145,0.612,0.295,2.005,-0.374,2.664,1.315,0.466,1.654,SUPPORTED
+ray count,imageneta,50,g|cone|12|l2|0.01,last,61.971,0.325,57.865,65.807,61.164,62.777,61.751,62.344,61.817,
+ray count,imagenetr,50,g|cone|12|l2|0.01,last,79.178,0.218,77.477,80.82,78.637,79.718,78.933,79.25,79.35,
+ray count,cub200,50,g|cone|12|l2|0.01,last,87.094,0.427,84.736,89.199,86.033,88.154,87.15,86.641,87.489,
+ray count,imageneta,50,g|cone|12|l2|0.01,avg5,69.008,1.326,64.873,72.485,65.713,72.303,70.166,69.298,67.561,
+ray count,imagenetr,50,g|cone|12|l2|0.01,avg5,83.207,0.314,81.717,84.678,82.427,83.987,82.906,83.183,83.532,
+ray count,cub200,50,g|cone|12|l2|0.01,avg5,90.036,0.848,88.03,91.859,87.929,92.143,90.886,90.033,89.19,
+ray count,imageneta,50,g|cone|24|l2|0.01 minus mean|vec-tr|met-tr,last,-0.746,0.849,-2.365,0.707,-2.855,1.363,0.197,-0.987,-1.448,NOT SUPPORTED
+ray count,imagenetr,50,g|cone|24|l2|0.01 minus mean|vec-tr|met-tr,last,1.044,0.31,0.28,1.76,0.275,1.814,1.133,0.7,1.3,SUPPORTED
+ray count,cub200,50,g|cone|24|l2|0.01 minus mean|vec-tr|met-tr,last,1.103,0.405,0.157,2.036,0.098,2.108,1.315,0.636,1.357,SUPPORTED
+ray count,imageneta,50,g|cone|24|l2|0.01,last,61.685,0.687,57.501,65.448,59.978,63.393,61.356,62.475,61.224,
+ray count,imagenetr,50,g|cone|24|l2|0.01,last,79.022,0.271,77.327,80.723,78.348,79.697,78.833,78.9,79.333,
+ray count,cub200,50,g|cone|24|l2|0.01,last,87.051,0.209,84.646,89.199,86.531,87.571,87.15,86.811,87.193,
+ray count,imageneta,50,g|cone|24|l2|0.01,avg5,68.656,1.558,64.478,72.122,64.785,72.526,69.838,69.239,66.89,
+ray count,imagenetr,50,g|cone|24|l2|0.01,avg5,83.02,0.34,81.453,84.52,82.176,83.865,82.773,82.881,83.408,
+ray count,cub200,50,g|cone|24|l2|0.01,avg5,89.973,1.009,87.979,91.834,87.468,92.479,90.942,90.05,88.929,
+cv selected,imageneta,50,mean|vec-tr|met-tr,last,62.431,1.171,58.65,65.815,59.523,65.34,61.159,63.463,62.673,
+cv selected,imagenetr,50,mean|vec-tr|met-tr,last,77.978,0.255,76.293,79.604,77.345,78.61,77.7,78.2,78.033,
+cv selected,cub200,50,mean|vec-tr|met-tr,last,85.949,0.196,83.435,88.177,85.462,86.435,85.835,86.175,85.835,
+cv selected,imageneta,50,g|nearest|1|-|0,last,62.344,0.733,58.552,65.777,60.523,64.165,61.554,63.002,62.475,
+cv selected,imageneta,50,g|nearest|1|-|0 minus mean|vec-tr|met-tr,last,-0.088,0.438,-0.381,0.201,-1.177,1.001,0.395,-0.461,-0.197,NOT SUPPORTED
+cv selected,imagenetr,50,g|nearest|1|-|0,last,77.939,0.267,76.235,79.57,77.276,78.602,77.667,78.2,77.95,
+cv selected,imagenetr,50,g|nearest|1|-|0 minus mean|vec-tr|met-tr,last,-0.039,0.042,-0.133,0.052,-0.143,0.065,-0.033,0.0,-0.083,NOT SUPPORTED
+cv selected,cub200,50,g|nearest|1|-|0,last,86.005,0.22,83.503,88.242,85.458,86.553,85.878,86.26,85.878,
+cv selected,cub200,50,g|nearest|1|-|0 minus mean|vec-tr|met-tr,last,0.057,0.024,-0.058,0.194,-0.004,0.117,0.042,0.085,0.042,NOT SUPPORTED
+cv selected,imageneta,50,g|nearest|12|-|0,last,59.074,0.56,54.651,63.034,57.683,60.465,58.855,59.71,58.657,
+cv selected,imageneta,50,g|nearest|12|-|0 minus mean|vec-tr|met-tr,last,-3.357,0.922,-5.556,-1.43,-5.647,-1.068,-2.304,-3.752,-4.016,SUPPORTED
+cv selected,imagenetr,50,g|nearest|12|-|0,last,78.456,0.164,76.676,80.198,78.047,78.864,78.267,78.533,78.567,
+cv selected,imagenetr,50,g|nearest|12|-|0 minus mean|vec-tr|met-tr,last,0.478,0.126,-0.386,1.254,0.164,0.791,0.567,0.333,0.533,NOT SUPPORTED
+cv selected,cub200,50,g|nearest|12|-|0,last,85.736,0.313,83.249,88.005,84.96,86.513,85.623,85.496,86.09,
+cv selected,cub200,50,g|nearest|12|-|0 minus mean|vec-tr|met-tr,last,-0.212,0.466,-1.117,0.731,-1.371,0.947,-0.212,-0.679,0.254,NOT SUPPORTED
+cv selected,imageneta,50,g|soft|2|-|0.03,last,61.532,0.532,57.344,65.237,60.21,62.854,60.961,62.014,61.619,
+cv selected,imageneta,50,g|soft|2|-|0.03 minus mean|vec-tr|met-tr,last,-0.9,0.639,-2.03,0.106,-2.488,0.689,-0.197,-1.448,-1.053,NOT SUPPORTED
+cv selected,imagenetr,50,g|soft|2|-|0.03,last,78.933,0.104,77.198,80.607,78.675,79.192,78.9,79.05,78.85,
+cv selected,imagenetr,50,g|soft|2|-|0.03 minus mean|vec-tr|met-tr,last,0.956,0.212,0.401,1.478,0.428,1.483,1.2,0.85,0.817,SUPPORTED
+cv selected,cub200,50,g|soft|2|-|0.03,last,85.878,0.516,83.291,88.149,84.596,87.159,86.217,85.284,86.132,
+cv selected,cub200,50,g|soft|2|-|0.03 minus mean|vec-tr|met-tr,last,-0.071,0.711,-0.968,0.876,-1.838,1.696,0.382,-0.891,0.297,NOT SUPPORTED
+cv selected,imageneta,50,g|soft|12|-|0.03,last,60.237,0.562,55.74,64.287,58.84,61.634,60.171,60.829,59.71,
+cv selected,imageneta,50,g|soft|12|-|0.03 minus mean|vec-tr|met-tr,last,-2.194,1.058,-4.184,-0.395,-4.823,0.434,-0.987,-2.633,-2.962,SUPPORTED
+cv selected,imagenetr,50,g|soft|12|-|0.03,last,79.217,0.217,77.464,80.892,78.678,79.755,78.967,79.35,79.333,
+cv selected,imagenetr,50,g|soft|12|-|0.03 minus mean|vec-tr|met-tr,last,1.239,0.079,0.511,1.929,1.043,1.435,1.267,1.15,1.3,SUPPORTED
+cv selected,cub200,50,g|soft|12|-|0.03,last,86.528,0.343,84.033,88.679,85.677,87.38,86.896,86.217,86.472,
+cv selected,cub200,50,g|soft|12|-|0.03 minus mean|vec-tr|met-tr,last,0.58,0.511,-0.208,1.422,-0.69,1.85,1.06,0.042,0.636,NOT SUPPORTED
+cv selected,imageneta,50,g|subspace|24|l2|1,last,62.102,0.785,57.933,65.947,60.151,64.053,61.751,63.002,61.554,
+cv selected,imageneta,50,g|subspace|24|l2|1 minus mean|vec-tr|met-tr,last,-0.329,0.863,-1.802,1.026,-2.474,1.816,0.592,-0.461,-1.119,NOT SUPPORTED
+cv selected,imagenetr,50,g|subspace|24|l2|1,last,79.283,0.356,77.638,80.932,78.398,80.168,79.0,79.167,79.683,
+cv selected,imagenetr,50,g|subspace|24|l2|1 minus mean|vec-tr|met-tr,last,1.306,0.342,0.694,1.917,0.457,2.154,1.3,0.967,1.65,SUPPORTED
+cv selected,cub200,50,g|subspace|24|l2|1,last,87.065,0.194,84.691,89.121,86.583,87.548,87.023,86.896,87.277,
+cv selected,cub200,50,g|subspace|24|l2|1 minus mean|vec-tr|met-tr,last,1.117,0.366,0.569,1.688,0.208,2.025,1.187,0.721,1.442,SUPPORTED
+cv selected,imageneta,50,g|subspace|12|l2|1,last,62.607,0.694,58.682,66.21,60.884,64.33,61.883,63.265,62.673,
+cv selected,imageneta,50,g|subspace|12|l2|1 minus mean|vec-tr|met-tr,last,0.176,0.485,-0.948,1.256,-1.03,1.381,0.724,-0.197,0.0,NOT SUPPORTED
+cv selected,imagenetr,50,g|subspace|12|l2|1,last,79.494,0.077,77.842,81.11,79.303,79.686,79.45,79.45,79.583,
+cv selected,imagenetr,50,g|subspace|12|l2|1 minus mean|vec-tr|met-tr,last,1.517,0.252,0.969,2.068,0.892,2.142,1.75,1.25,1.55,SUPPORTED
+cv selected,cub200,50,g|subspace|12|l2|1,last,86.132,0.625,83.543,88.445,84.58,87.684,86.26,85.454,86.684,
+cv selected,cub200,50,g|subspace|12|l2|1 minus mean|vec-tr|met-tr,last,0.184,0.812,-0.803,1.037,-1.833,2.2,0.424,-0.721,0.848,NOT SUPPORTED
+cv selected,imageneta,50,g|affine|1|none|0,last,62.344,0.733,58.552,65.777,60.523,64.165,61.554,63.002,62.475,
+cv selected,imageneta,50,g|affine|1|none|0 minus mean|vec-tr|met-tr,last,-0.088,0.438,-0.381,0.201,-1.177,1.001,0.395,-0.461,-0.197,NOT SUPPORTED
+cv selected,imagenetr,50,g|affine|1|none|0,last,77.939,0.267,76.235,79.57,77.276,78.602,77.667,78.2,77.95,
+cv selected,imagenetr,50,g|affine|1|none|0 minus mean|vec-tr|met-tr,last,-0.039,0.042,-0.133,0.052,-0.143,0.065,-0.033,0.0,-0.083,NOT SUPPORTED
+cv selected,cub200,50,g|affine|1|none|0,last,86.005,0.22,83.503,88.242,85.458,86.553,85.878,86.26,85.878,
+cv selected,cub200,50,g|affine|1|none|0 minus mean|vec-tr|met-tr,last,0.057,0.024,-0.058,0.194,-0.004,0.117,0.042,0.085,0.042,NOT SUPPORTED
+cv selected,imageneta,50,g|affine|12|none|0,last,61.312,0.99,57.202,65.031,58.852,63.773,61.224,62.344,60.369,
+cv selected,imageneta,50,g|affine|12|none|0 minus mean|vec-tr|met-tr,last,-1.119,1.185,-2.802,0.398,-4.063,1.825,0.066,-1.119,-2.304,NOT SUPPORTED
+cv selected,imagenetr,50,g|affine|12|none|0,last,78.667,0.517,76.919,80.368,77.383,79.95,78.15,78.667,79.183,
+cv selected,imagenetr,50,g|affine|12|none|0 minus mean|vec-tr|met-tr,last,0.689,0.399,-0.125,1.451,-0.303,1.681,0.45,0.467,1.15,NOT SUPPORTED
+cv selected,cub200,50,g|affine|12|none|0,last,86.571,0.492,84.135,88.773,85.35,87.792,87.023,86.047,86.641,
+cv selected,cub200,50,g|affine|12|none|0 minus mean|vec-tr|met-tr,last,0.622,0.676,-0.386,1.619,-1.058,2.302,1.187,-0.127,0.806,NOT SUPPORTED
+cv selected,imageneta,50,g|convex|1|none|0,last,62.344,0.733,58.552,65.777,60.523,64.165,61.554,63.002,62.475,
+cv selected,imageneta,50,g|convex|1|none|0 minus mean|vec-tr|met-tr,last,-0.088,0.438,-0.381,0.201,-1.177,1.001,0.395,-0.461,-0.197,NOT SUPPORTED
+cv selected,imagenetr,50,g|convex|1|none|0,last,77.939,0.267,76.235,79.57,77.276,78.602,77.667,78.2,77.95,
+cv selected,imagenetr,50,g|convex|1|none|0 minus mean|vec-tr|met-tr,last,-0.039,0.042,-0.133,0.052,-0.143,0.065,-0.033,0.0,-0.083,NOT SUPPORTED
+cv selected,cub200,50,g|convex|1|none|0,last,86.005,0.22,83.503,88.242,85.458,86.553,85.878,86.26,85.878,
+cv selected,cub200,50,g|convex|1|none|0 minus mean|vec-tr|met-tr,last,0.057,0.024,-0.058,0.194,-0.004,0.117,0.042,0.085,0.042,NOT SUPPORTED
+cv selected,imageneta,50,g|convex|12|none|0,last,59.228,0.38,55.478,62.933,58.283,60.172,59.447,59.447,58.789,
+cv selected,imageneta,50,g|convex|12|none|0 minus mean|vec-tr|met-tr,last,-3.204,1.294,-5.038,-1.233,-6.418,0.011,-1.712,-4.016,-3.884,SUPPORTED
+cv selected,imagenetr,50,g|convex|12|none|0,last,76.194,0.258,74.352,78.0,75.553,76.836,75.933,76.2,76.45,
+cv selected,imagenetr,50,g|convex|12|none|0 minus mean|vec-tr|met-tr,last,-1.783,0.209,-2.705,-0.872,-2.302,-1.265,-1.767,-2.0,-1.583,SUPPORTED
+cv selected,cub200,50,g|convex|12|none|0,last,86.924,0.282,84.617,89.041,86.222,87.625,87.108,86.599,87.065,
+cv selected,cub200,50,g|convex|12|none|0 minus mean|vec-tr|met-tr,last,0.975,0.478,0.161,1.852,-0.212,2.163,1.272,0.424,1.23,SUPPORTED
+cv selected,imageneta,50,g|cone|24|l2|1,last,62.146,0.915,57.98,65.972,59.874,64.418,61.685,63.199,61.554,
+cv selected,imageneta,50,g|cone|24|l2|1 minus mean|vec-tr|met-tr,last,-0.285,0.823,-1.658,1.042,-2.33,1.759,0.527,-0.263,-1.119,NOT SUPPORTED
+cv selected,imagenetr,50,g|cone|24|l2|1,last,79.356,0.302,77.682,80.997,78.604,80.107,79.233,79.133,79.7,
+cv selected,imagenetr,50,g|cone|24|l2|1 minus mean|vec-tr|met-tr,last,1.378,0.391,0.785,1.95,0.407,2.348,1.533,0.933,1.667,SUPPORTED
+cv selected,cub200,50,g|cone|24|l2|1,last,87.009,0.171,84.611,89.077,86.583,87.435,86.98,86.853,87.193,
+cv selected,cub200,50,g|cone|24|l2|1 minus mean|vec-tr|met-tr,last,1.06,0.347,0.519,1.62,0.198,1.923,1.145,0.679,1.357,SUPPORTED
+cv selected,imageneta,50,g|cone|12|l2|1,last,62.563,0.725,58.653,66.149,60.762,64.364,61.817,63.265,62.607,
+cv selected,imageneta,50,g|cone|12|l2|1 minus mean|vec-tr|met-tr,last,0.132,0.461,-0.952,1.192,-1.013,1.276,0.658,-0.197,-0.066,NOT SUPPORTED
+cv selected,imagenetr,50,g|cone|12|l2|1,last,79.467,0.033,77.814,81.119,79.384,79.549,79.467,79.433,79.5,
+cv selected,imagenetr,50,g|cone|12|l2|1 minus mean|vec-tr|met-tr,last,1.489,0.267,0.933,2.056,0.825,2.153,1.767,1.233,1.467,SUPPORTED
+cv selected,cub200,50,g|cone|12|l2|1,last,86.118,0.606,83.517,88.432,84.612,87.624,86.26,85.454,86.641,
+cv selected,cub200,50,g|cone|12|l2|1 minus mean|vec-tr|met-tr,last,0.17,0.795,-0.817,1.027,-1.804,2.143,0.424,-0.721,0.806,NOT SUPPORTED
+cv selected,imageneta,50,g|cone|24|kl2|1,last,62.761,0.796,58.697,66.421,60.782,64.739,62.146,63.66,62.475,
+cv selected,imageneta,50,g|cone|24|kl2|1 minus mean|vec-tr|met-tr,last,0.329,0.603,-0.771,1.359,-1.17,1.828,0.987,0.197,-0.197,NOT SUPPORTED
+cv selected,imagenetr,50,g|cone|24|kl2|1,last,79.461,0.063,77.808,81.094,79.304,79.618,79.433,79.417,79.533,
+cv selected,imagenetr,50,g|cone|24|kl2|1 minus mean|vec-tr|met-tr,last,1.483,0.259,0.943,2.029,0.841,2.126,1.733,1.217,1.5,SUPPORTED
+cv selected,cub200,50,g|cone|24|kl2|1,last,86.5,0.13,84.028,88.703,86.178,86.822,86.641,86.472,86.387,
+cv selected,cub200,50,g|cone|24|kl2|1 minus mean|vec-tr|met-tr,last,0.551,0.254,0.058,1.019,-0.081,1.183,0.806,0.297,0.551,SUPPORTED
+cv selected,imageneta,50,g|cone|12|l2|1,last,62.563,0.725,58.653,66.149,60.762,64.364,61.817,63.265,62.607,
+cv selected,imageneta,50,g|cone|12|l2|1 minus mean|vec-tr|met-tr,last,0.132,0.461,-0.952,1.192,-1.013,1.276,0.658,-0.197,-0.066,NOT SUPPORTED
+cv selected,imagenetr,50,g|cone|12|l2|1,last,79.467,0.033,77.814,81.119,79.384,79.549,79.467,79.433,79.5,
+cv selected,imagenetr,50,g|cone|12|l2|1 minus mean|vec-tr|met-tr,last,1.489,0.267,0.933,2.056,0.825,2.153,1.767,1.233,1.467,SUPPORTED
+cv selected,cub200,50,g|cone|12|l2|1,last,86.118,0.606,83.517,88.432,84.612,87.624,86.26,85.454,86.641,
+cv selected,cub200,50,g|cone|12|l2|1 minus mean|vec-tr|met-tr,last,0.17,0.795,-0.817,1.027,-1.804,2.143,0.424,-0.721,0.806,NOT SUPPORTED
+class size,imagenetr,100,full: cone12|0.01 minus mean,last,1.611,0.167,0.915,2.311,1.196,2.026,1.783,1.45,1.6,SUPPORTED
+class size,imagenetr,100,full: cone12|1 minus mean,last,1.928,0.218,1.377,2.499,1.387,2.468,2.133,1.7,1.95,SUPPORTED
+class size,imagenetr,100,full: cone2|0.01 minus mean,last,1.256,0.302,0.661,1.825,0.504,2.007,1.533,1.3,0.933,SUPPORTED
+class size,imagenetr,100,full: nearest12 minus mean,last,0.956,0.144,0.103,1.707,0.599,1.313,0.983,0.8,1.083,SUPPORTED
+class size,imagenetr,100,max40: cone12|0.01 minus mean,last,-0.167,0.198,-0.728,0.342,-0.659,0.325,-0.307,-0.253,0.06,NOT SUPPORTED
+class size,imagenetr,100,max40: cone12|1 minus mean,last,0.537,0.2,0.073,0.97,0.041,1.033,0.46,0.387,0.763,SUPPORTED
+class size,imagenetr,100,max40: cone2|0.01 minus mean,last,0.151,0.122,-0.246,0.539,-0.152,0.454,0.043,0.127,0.283,NOT SUPPORTED
+class size,imagenetr,100,max40: nearest12 minus mean,last,-2.12,0.213,-2.765,-1.495,-2.649,-1.591,-1.937,-2.353,-2.07,SUPPORTED
+class size,imagenetr,100,max20: cone12|0.01 minus mean,last,-1.083,0.059,-1.506,-0.675,-1.229,-0.938,-1.017,-1.127,-1.107,SUPPORTED
+class size,imagenetr,100,max20: cone12|1 minus mean,last,-0.329,0.149,-0.694,0.012,-0.698,0.041,-0.187,-0.483,-0.317,NOT SUPPORTED
+class size,imagenetr,100,max20: cone2|0.01 minus mean,last,-0.576,0.125,-0.818,-0.335,-0.887,-0.264,-0.72,-0.513,-0.493,SUPPORTED
+class size,imagenetr,100,max20: nearest12 minus mean,last,-3.471,0.236,-4.084,-2.912,-4.058,-2.884,-3.21,-3.67,-3.533,SUPPORTED
+class size,imagenetr,100,max10: cone12|0.01 minus mean,last,-1.784,0.291,-2.18,-1.412,-2.507,-1.062,-1.47,-1.84,-2.043,SUPPORTED
+class size,imagenetr,100,max10: cone12|1 minus mean,last,-0.61,0.143,-0.882,-0.341,-0.965,-0.255,-0.453,-0.643,-0.733,SUPPORTED
+class size,imagenetr,100,max10: cone2|0.01 minus mean,last,-0.782,0.109,-0.974,-0.605,-1.052,-0.513,-0.67,-0.79,-0.887,SUPPORTED
+class size,imagenetr,100,max10: nearest12 minus mean,last,-5.763,0.124,-6.449,-5.134,-6.072,-5.454,-5.627,-5.793,-5.87,SUPPORTED
+class size,imagenetr,100,Asizes: cone12|0.01 minus mean,last,-1.658,0.166,-2.157,-1.188,-2.069,-1.246,-1.747,-1.76,-1.467,SUPPORTED
+class size,imagenetr,100,Asizes: cone12|1 minus mean,last,-2.173,0.217,-2.695,-1.63,-2.713,-1.634,-2.28,-2.317,-1.923,SUPPORTED
+class size,imagenetr,100,Asizes: cone2|0.01 minus mean,last,-0.661,0.125,-1.009,-0.342,-0.971,-0.351,-0.52,-0.757,-0.707,SUPPORTED
+class size,imagenetr,100,Asizes: nearest12 minus mean,last,-5.816,0.224,-6.653,-5.032,-6.373,-5.258,-5.907,-5.98,-5.56,SUPPORTED
+class size,imagenetr,100,Asizes minus full: cone12|0.01 gap,last,-3.269,0.237,-3.826,-2.706,-3.858,-2.68,-3.53,-3.21,-3.067,SUPPORTED
+class size,imagenetr,100,Asizes minus full: cone12|1 gap,last,-4.101,0.28,-4.708,-3.495,-4.796,-3.406,-4.413,-4.017,-3.873,SUPPORTED
+duplication,imageneta,100,"every ray x4, none|0",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, altered classes, none|0",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, other classes, none|0",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"uneven, altered classes, none|0",last,-2.776,0.667,-3.846,-1.84,-4.433,-1.119,-2.834,-3.412,-2.082,SUPPORTED
+duplication,imageneta,100,"uneven, other classes, none|0",last,0.727,0.052,0.528,0.929,0.598,0.857,0.682,0.716,0.784,SUPPORTED
+penalty,imageneta,100,dup-all|1|none|0,last,59.579,2.626,55.452,63.391,53.056,66.102,61.224,60.961,56.55,
+duplication,imagenetr,100,"every ray x4, none|0",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, altered classes, none|0",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, other classes, none|0",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"uneven, altered classes, none|0",last,-2.398,0.103,-3.249,-1.644,-2.655,-2.141,-2.331,-2.345,-2.517,SUPPORTED
+duplication,imagenetr,100,"uneven, other classes, none|0",last,0.49,0.093,0.402,0.582,0.258,0.721,0.535,0.382,0.552,SUPPORTED
+penalty,imagenetr,100,dup-all|1|none|0,last,78.533,0.325,76.885,80.123,77.725,79.341,78.85,78.55,78.2,
+duplication,cub200,100,"every ray x4, none|0",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"dup-half, altered classes, none|0",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"dup-half, other classes, none|0",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"uneven, altered classes, none|0",last,-1.973,0.321,-2.83,-1.228,-2.771,-1.175,-2.243,-1.618,-2.059,SUPPORTED
+duplication,cub200,100,"uneven, other classes, none|0",last,0.481,0.147,0.324,0.683,0.117,0.846,0.518,0.32,0.606,SUPPORTED
+penalty,cub200,100,dup-all|1|none|0,last,88.535,0.977,86.427,90.454,86.109,90.962,89.483,88.592,87.532,
+duplication,imageneta,100,"every ray x4, l2|0.01",last,0.066,0.066,-0.042,0.184,-0.098,0.229,0.066,0.132,0.0,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, altered classes, l2|0.01",last,0.17,0.107,-0.014,0.356,-0.096,0.436,0.232,0.232,0.046,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, other classes, l2|0.01",last,-0.056,0.024,-0.12,0.0,-0.115,0.004,-0.042,-0.042,-0.083,NOT SUPPORTED
+duplication,imageneta,100,"uneven, altered classes, l2|0.01",last,-2.66,0.494,-3.762,-1.691,-3.888,-1.433,-2.603,-3.181,-2.198,SUPPORTED
+duplication,imageneta,100,"uneven, other classes, l2|0.01",last,0.756,0.052,0.559,0.962,0.626,0.885,0.699,0.767,0.801,SUPPORTED
+penalty,imageneta,100,dup-all|1|l2|0.01,last,59.557,2.55,55.44,63.395,53.222,65.891,61.159,60.895,56.616,
+duplication,imagenetr,100,"every ray x4, l2|0.01",last,-0.006,0.035,-0.043,0.028,-0.092,0.081,0.033,-0.017,-0.033,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, altered classes, l2|0.01",last,0.07,0.039,0.029,0.117,-0.027,0.167,0.067,0.111,0.033,SUPPORTED
+duplication,imagenetr,100,"dup-half, other classes, l2|0.01",last,-0.082,0.028,-0.13,-0.041,-0.151,-0.012,-0.056,-0.111,-0.078,SUPPORTED
+duplication,imagenetr,100,"uneven, altered classes, l2|0.01",last,-2.431,0.076,-3.288,-1.666,-2.619,-2.243,-2.402,-2.374,-2.517,SUPPORTED
+duplication,imagenetr,100,"uneven, other classes, l2|0.01",last,0.511,0.097,0.422,0.604,0.271,0.752,0.574,0.4,0.561,SUPPORTED
+penalty,imagenetr,100,dup-all|1|l2|0.01,last,78.55,0.301,76.902,80.13,77.801,79.299,78.833,78.583,78.233,
+duplication,cub200,100,"every ray x4, l2|0.01",last,0.028,0.13,-0.057,0.116,-0.294,0.35,0.17,-0.085,0.0,NOT SUPPORTED
+duplication,cub200,100,"dup-half, altered classes, l2|0.01",last,0.197,0.129,0.076,0.348,-0.123,0.517,0.337,0.169,0.084,SUPPORTED
+duplication,cub200,100,"dup-half, other classes, l2|0.01",last,-0.275,0.131,-0.449,-0.135,-0.601,0.051,-0.199,-0.199,-0.427,SUPPORTED
+duplication,cub200,100,"uneven, altered classes, l2|0.01",last,-2.108,0.139,-3.018,-1.337,-2.454,-1.762,-2.169,-1.949,-2.206,SUPPORTED
+duplication,cub200,100,"uneven, other classes, l2|0.01",last,0.467,0.143,0.314,0.663,0.11,0.823,0.474,0.32,0.606,SUPPORTED
+penalty,cub200,100,dup-all|1|l2|0.01,last,88.507,0.894,86.405,90.447,86.287,90.727,89.355,88.592,87.574,
+duplication,imageneta,100,"every ray x4, l2|0.1",last,-0.329,0.395,-0.612,-0.081,-1.31,0.652,-0.329,0.066,-0.724,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, altered classes, l2|0.1",last,1.237,0.256,0.832,1.695,0.603,1.872,1.253,1.485,0.974,SUPPORTED
+duplication,imageneta,100,"dup-half, other classes, l2|0.1",last,-0.971,0.396,-1.311,-0.642,-1.954,0.012,-0.958,-0.583,-1.374,SUPPORTED
+duplication,imageneta,100,"uneven, altered classes, l2|0.1",last,-3.297,0.231,-4.417,-2.229,-3.871,-2.722,-3.528,-3.297,-3.065,SUPPORTED
+duplication,imageneta,100,"uneven, other classes, l2|0.1",last,0.83,0.071,0.622,1.054,0.653,1.006,0.75,0.852,0.886,SUPPORTED
+penalty,imageneta,100,dup-all|1|l2|0.1,last,59.952,2.29,55.848,63.716,54.262,65.641,61.619,60.895,57.34,
+duplication,imagenetr,100,"every ray x4, l2|0.1",last,-0.083,0.017,-0.186,0.016,-0.125,-0.042,-0.067,-0.083,-0.1,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, altered classes, l2|0.1",last,0.725,0.134,0.552,0.909,0.393,1.057,0.865,0.71,0.599,SUPPORTED
+duplication,imagenetr,100,"dup-half, other classes, l2|0.1",last,-0.857,0.04,-1.035,-0.703,-0.956,-0.757,-0.846,-0.823,-0.901,SUPPORTED
+duplication,imagenetr,100,"uneven, altered classes, l2|0.1",last,-2.889,0.066,-3.734,-2.083,-3.051,-2.726,-2.831,-2.96,-2.874,SUPPORTED
+duplication,imagenetr,100,"uneven, other classes, l2|0.1",last,0.571,0.081,0.473,0.683,0.37,0.771,0.626,0.478,0.609,SUPPORTED
+penalty,imagenetr,100,dup-all|1|l2|0.1,last,78.639,0.25,76.999,80.234,78.017,79.26,78.883,78.65,78.383,
+duplication,cub200,100,"every ray x4, l2|0.1",last,-0.028,0.107,-0.257,0.191,-0.293,0.237,-0.042,-0.127,0.085,NOT SUPPORTED
+duplication,cub200,100,"dup-half, altered classes, l2|0.1",last,0.965,0.165,0.572,1.433,0.556,1.374,0.899,0.843,1.152,SUPPORTED
+duplication,cub200,100,"dup-half, other classes, l2|0.1",last,-1.82,0.205,-2.616,-1.213,-2.33,-1.311,-1.991,-1.593,-1.877,SUPPORTED
+duplication,cub200,100,"uneven, altered classes, l2|0.1",last,-3.493,0.327,-5.016,-2.237,-4.304,-2.681,-3.86,-3.235,-3.382,SUPPORTED
+duplication,cub200,100,"uneven, other classes, l2|0.1",last,0.537,0.139,0.379,0.725,0.192,0.881,0.518,0.408,0.684,SUPPORTED
+penalty,cub200,100,dup-all|1|l2|0.1,last,88.55,0.93,86.498,90.422,86.239,90.86,89.355,88.762,87.532,
+duplication,imageneta,100,"every ray x4, l2|1",last,-0.9,0.076,-1.423,-0.306,-1.089,-0.711,-0.987,-0.856,-0.856,SUPPORTED
+duplication,imageneta,100,"dup-half, altered classes, l2|1",last,4.578,0.372,3.623,5.632,3.654,5.503,4.548,4.965,4.223,SUPPORTED
+duplication,imageneta,100,"dup-half, other classes, l2|1",last,-9.117,0.63,-10.491,-7.765,-10.682,-7.552,-9.326,-8.41,-9.617,SUPPORTED
+duplication,imageneta,100,"uneven, altered classes, l2|1",last,-7.866,0.459,-9.679,-6.119,-9.006,-6.725,-7.345,-8.039,-8.213,SUPPORTED
+duplication,imageneta,100,"uneven, other classes, l2|1",last,1.296,0.163,0.99,1.636,0.892,1.7,1.21,1.193,1.483,SUPPORTED
+penalty,imageneta,100,dup-all|1|l2|1,last,61.334,2.065,57.239,65.09,56.203,66.465,62.87,62.146,58.986,
+duplication,imagenetr,100,"every ray x4, l2|1",last,-0.011,0.158,-0.233,0.217,-0.402,0.38,-0.133,0.167,-0.067,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, altered classes, l2|1",last,2.837,0.112,2.442,3.257,2.559,3.114,2.851,2.94,2.718,SUPPORTED
+duplication,imagenetr,100,"dup-half, other classes, l2|1",last,-5.282,0.455,-5.908,-4.673,-6.411,-4.152,-5.608,-4.762,-5.475,SUPPORTED
+duplication,imagenetr,100,"uneven, altered classes, l2|1",last,-6.654,0.358,-8.54,-5.072,-7.543,-5.766,-7.064,-6.492,-6.406,SUPPORTED
+duplication,imagenetr,100,"uneven, other classes, l2|1",last,0.848,0.11,0.719,0.99,0.575,1.12,0.939,0.726,0.878,SUPPORTED
+penalty,imagenetr,100,dup-all|1|l2|1,last,78.867,0.301,77.253,80.466,78.118,79.615,79.183,78.833,78.583,
+duplication,cub200,100,"every ray x4, l2|1",last,0.975,0.194,0.428,1.58,0.493,1.458,0.763,1.145,1.018,SUPPORTED
+duplication,cub200,100,"dup-half, altered classes, l2|1",last,4.075,0.24,3.041,5.38,3.479,4.672,3.822,4.3,4.103,SUPPORTED
+duplication,cub200,100,"dup-half, other classes, l2|1",last,-9.642,0.271,-11.79,-7.518,-10.316,-8.968,-9.329,-9.784,-9.812,SUPPORTED
+duplication,cub200,100,"uneven, altered classes, l2|1",last,-12.157,0.515,-15.034,-9.584,-13.437,-10.877,-11.654,-12.132,-12.684,SUPPORTED
+duplication,cub200,100,"uneven, other classes, l2|1",last,1.261,0.269,0.913,1.671,0.591,1.93,1.202,1.025,1.555,SUPPORTED
+penalty,cub200,100,dup-all|1|l2|1,last,87.178,0.731,84.7,89.41,85.362,88.995,87.829,87.32,86.387,
+duplication,imageneta,100,"every ray x4, kl2|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, altered classes, kl2|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, other classes, kl2|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"uneven, altered classes, kl2|0.01",last,-2.545,0.587,-3.592,-1.601,-4.003,-1.087,-2.429,-3.181,-2.024,SUPPORTED
+duplication,imageneta,100,"uneven, other classes, kl2|0.01",last,0.733,0.045,0.541,0.938,0.621,0.845,0.682,0.75,0.767,SUPPORTED
+penalty,imageneta,100,dup-all|1|kl2|0.01,last,59.557,2.55,55.44,63.395,53.222,65.891,61.159,60.895,56.616,
+duplication,imagenetr,100,"every ray x4, kl2|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, altered classes, kl2|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, other classes, kl2|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"uneven, altered classes, kl2|0.01",last,-2.336,0.101,-3.169,-1.585,-2.588,-2.084,-2.245,-2.317,-2.445,SUPPORTED
+duplication,imagenetr,100,"uneven, other classes, kl2|0.01",last,0.481,0.101,0.396,0.57,0.23,0.732,0.552,0.365,0.526,SUPPORTED
+penalty,imagenetr,100,dup-all|1|kl2|0.01,last,78.55,0.301,76.902,80.13,77.801,79.299,78.833,78.583,78.233,
+duplication,cub200,100,"every ray x4, kl2|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"dup-half, altered classes, kl2|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"dup-half, other classes, kl2|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"uneven, altered classes, kl2|0.01",last,-1.765,0.097,-2.508,-1.129,-2.006,-1.523,-1.838,-1.654,-1.801,SUPPORTED
+duplication,cub200,100,"uneven, other classes, kl2|0.01",last,0.415,0.144,0.279,0.593,0.058,0.773,0.43,0.265,0.551,SUPPORTED
+penalty,cub200,100,dup-all|1|kl2|0.01,last,88.507,0.894,86.405,90.447,86.287,90.727,89.355,88.592,87.574,
+duplication,imageneta,100,"every ray x4, kl2|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, altered classes, kl2|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, other classes, kl2|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"uneven, altered classes, kl2|0.1",last,-2.063,0.585,-2.926,-1.237,-3.516,-0.609,-2.371,-2.429,-1.388,SUPPORTED
+duplication,imageneta,100,"uneven, other classes, kl2|0.1",last,0.602,0.121,0.422,0.795,0.302,0.903,0.494,0.733,0.58,SUPPORTED
+penalty,imageneta,100,dup-all|1|kl2|0.1,last,59.886,2.29,55.763,63.65,54.196,65.575,61.554,60.829,57.275,
+duplication,imagenetr,100,"every ray x4, kl2|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, altered classes, kl2|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, other classes, kl2|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"uneven, altered classes, kl2|0.1",last,-1.816,0.131,-2.487,-1.206,-2.142,-1.491,-1.673,-1.845,-1.931,SUPPORTED
+duplication,imagenetr,100,"uneven, other classes, kl2|0.1",last,0.409,0.057,0.337,0.486,0.267,0.55,0.461,0.348,0.417,SUPPORTED
+penalty,imagenetr,100,dup-all|1|kl2|0.1,last,78.639,0.25,76.999,80.234,78.017,79.26,78.883,78.65,78.383,
+duplication,cub200,100,"every ray x4, kl2|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"dup-half, altered classes, kl2|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"dup-half, other classes, kl2|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"uneven, altered classes, kl2|0.1",last,-1.532,0.021,-2.43,-0.828,-1.585,-1.479,-1.544,-1.507,-1.544,SUPPORTED
+duplication,cub200,100,"uneven, other classes, kl2|0.1",last,0.224,0.108,0.132,0.33,-0.045,0.493,0.287,0.099,0.287,SUPPORTED
+penalty,cub200,100,dup-all|1|kl2|0.1,last,88.55,0.93,86.498,90.422,86.239,90.86,89.355,88.762,87.532,
+duplication,imageneta,100,"every ray x4, kl2|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, altered classes, kl2|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, other classes, kl2|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"uneven, altered classes, kl2|1",last,-0.54,0.12,-1.24,0.162,-0.839,-0.241,-0.636,-0.578,-0.405,NOT SUPPORTED
+duplication,imageneta,100,"uneven, other classes, kl2|1",last,-0.011,0.2,-0.139,0.122,-0.508,0.485,-0.239,0.068,0.136,NOT SUPPORTED
+penalty,imageneta,100,dup-all|1|kl2|1,last,61.268,2.093,57.117,65.088,56.07,66.467,62.936,61.949,58.92,
+duplication,imagenetr,100,"every ray x4, kl2|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, altered classes, kl2|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, other classes, kl2|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"uneven, altered classes, kl2|1",last,-0.691,0.274,-0.972,-0.405,-1.371,-0.011,-0.386,-0.772,-0.915,SUPPORTED
+duplication,imagenetr,100,"uneven, other classes, kl2|1",last,0.122,0.057,0.064,0.182,-0.019,0.263,0.161,0.057,0.148,SUPPORTED
+penalty,imagenetr,100,dup-all|1|kl2|1,last,78.867,0.301,77.253,80.466,78.118,79.615,79.183,78.833,78.583,
+duplication,cub200,100,"every ray x4, kl2|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"dup-half, altered classes, kl2|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"dup-half, other classes, kl2|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"uneven, altered classes, kl2|1",last,-0.674,0.174,-1.312,-0.161,-1.106,-0.242,-0.478,-0.809,-0.735,SUPPORTED
+duplication,cub200,100,"uneven, other classes, kl2|1",last,0.132,0.055,0.048,0.217,-0.005,0.269,0.132,0.077,0.187,SUPPORTED
+penalty,cub200,100,dup-all|1|kl2|1,last,87.178,0.731,84.7,89.41,85.362,88.995,87.829,87.32,86.387,
+duplication,imageneta,100,"every ray x4, l1|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, altered classes, l1|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, other classes, l1|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"uneven, altered classes, l1|0.01",last,-2.564,0.608,-3.612,-1.604,-4.073,-1.055,-2.545,-3.181,-1.966,SUPPORTED
+duplication,imageneta,100,"uneven, other classes, l1|0.01",last,0.693,0.043,0.499,0.89,0.587,0.8,0.648,0.699,0.733,SUPPORTED
+penalty,imageneta,100,dup-all|1|l1|0.01,last,59.557,2.609,55.434,63.404,53.076,66.037,61.224,60.895,56.55,
+duplication,imagenetr,100,"every ray x4, l1|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, altered classes, l1|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, other classes, l1|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"uneven, altered classes, l1|0.01",last,-2.331,0.108,-3.162,-1.592,-2.599,-2.063,-2.345,-2.217,-2.431,SUPPORTED
+duplication,imagenetr,100,"uneven, other classes, l1|0.01",last,0.475,0.1,0.388,0.569,0.228,0.723,0.522,0.361,0.543,SUPPORTED
+penalty,imagenetr,100,dup-all|1|l1|0.01,last,78.544,0.36,76.902,80.129,77.65,79.439,78.883,78.583,78.167,
+duplication,cub200,100,"every ray x4, l1|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"dup-half, altered classes, l1|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"dup-half, other classes, l1|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"uneven, altered classes, l1|0.01",last,-1.924,0.342,-2.758,-1.184,-2.773,-1.075,-2.206,-1.544,-2.022,SUPPORTED
+duplication,cub200,100,"uneven, other classes, l1|0.01",last,0.452,0.127,0.304,0.639,0.136,0.768,0.496,0.309,0.551,SUPPORTED
+penalty,cub200,100,dup-all|1|l1|0.01,last,88.535,0.954,86.416,90.473,86.165,90.906,89.483,88.55,87.574,
+duplication,imageneta,100,"every ray x4, l1|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, altered classes, l1|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, other classes, l1|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"uneven, altered classes, l1|0.1",last,-1.986,0.534,-2.845,-1.126,-3.313,-0.659,-1.677,-2.603,-1.677,SUPPORTED
+duplication,imageneta,100,"uneven, other classes, l1|0.1",last,0.551,0.069,0.378,0.739,0.38,0.722,0.631,0.511,0.511,SUPPORTED
+penalty,imageneta,100,dup-all|1|l1|0.1,last,59.184,2.281,54.942,63.029,53.516,64.851,60.566,60.434,56.55,
+duplication,imagenetr,100,"every ray x4, l1|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, altered classes, l1|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, other classes, l1|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"uneven, altered classes, l1|0.1",last,-2.112,0.092,-2.787,-1.476,-2.34,-1.883,-2.045,-2.217,-2.074,SUPPORTED
+duplication,imagenetr,100,"uneven, other classes, l1|0.1",last,0.404,0.098,0.326,0.494,0.16,0.648,0.452,0.291,0.469,SUPPORTED
+penalty,imagenetr,100,dup-all|1|l1|0.1,last,78.667,0.448,77.027,80.267,77.553,79.781,79.033,78.8,78.167,
+duplication,cub200,100,"every ray x4, l1|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"dup-half, altered classes, l1|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"dup-half, other classes, l1|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"uneven, altered classes, l1|0.1",last,-1.642,0.139,-2.347,-1.016,-1.988,-1.296,-1.801,-1.544,-1.581,SUPPORTED
+duplication,cub200,100,"uneven, other classes, l1|0.1",last,0.404,0.102,0.27,0.562,0.15,0.659,0.452,0.287,0.474,SUPPORTED
+penalty,cub200,100,dup-all|1|l1|0.1,last,88.592,0.961,86.424,90.576,86.206,90.978,89.483,88.719,87.574,
+duplication,imageneta,100,"every ray x4, l1|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, altered classes, l1|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, other classes, l1|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"uneven, altered classes, l1|1",last,-0.675,0.261,-1.35,-0.035,-1.323,-0.027,-0.405,-0.694,-0.925,SUPPORTED
+duplication,imageneta,100,"uneven, other classes, l1|1",last,0.028,0.026,-0.006,0.084,-0.036,0.093,0.051,0.034,0.0,NOT SUPPORTED
+penalty,imageneta,100,dup-all|1|l1|1,last,19.991,3.077,16.978,23.02,12.348,27.634,20.803,22.581,16.59,
+duplication,imagenetr,100,"every ray x4, l1|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, altered classes, l1|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, other classes, l1|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"uneven, altered classes, l1|1",last,-1.616,0.286,-2.152,-1.102,-2.325,-0.906,-1.373,-1.544,-1.931,SUPPORTED
+duplication,imagenetr,100,"uneven, other classes, l1|1",last,0.07,0.039,0.023,0.127,-0.026,0.166,0.113,0.039,0.057,SUPPORTED
+penalty,imagenetr,100,dup-all|1|l1|1,last,58.667,1.225,55.862,61.421,55.623,61.71,59.8,57.367,58.833,
+duplication,cub200,100,"every ray x4, l1|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"dup-half, altered classes, l1|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"dup-half, other classes, l1|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"uneven, altered classes, l1|1",last,-0.699,0.241,-1.161,-0.251,-1.297,-0.1,-0.478,-0.956,-0.662,SUPPORTED
+duplication,cub200,100,"uneven, other classes, l1|1",last,0.209,0.029,0.097,0.33,0.137,0.282,0.176,0.221,0.232,SUPPORTED
+penalty,cub200,100,dup-all|1|l1|1,last,87.065,0.779,84.816,89.097,85.131,88.999,87.617,87.405,86.175,
+duplication,imageneta,100,"every ray x4, l1sq|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, altered classes, l1sq|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, other classes, l1sq|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"uneven, altered classes, l1sq|0.01",last,-2.583,0.579,-3.64,-1.623,-4.023,-1.144,-2.545,-3.181,-2.024,SUPPORTED
+duplication,imageneta,100,"uneven, other classes, l1sq|0.01",last,0.699,0.045,0.504,0.896,0.587,0.811,0.648,0.716,0.733,SUPPORTED
+penalty,imageneta,100,dup-all|1|l1sq|0.01,last,59.557,2.609,55.434,63.404,53.076,66.037,61.224,60.895,56.55,
+duplication,imagenetr,100,"every ray x4, l1sq|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, altered classes, l1sq|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, other classes, l1sq|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"uneven, altered classes, l1sq|0.01",last,-2.355,0.123,-3.191,-1.609,-2.661,-2.048,-2.331,-2.245,-2.488,SUPPORTED
+duplication,imagenetr,100,"uneven, other classes, l1sq|0.01",last,0.475,0.099,0.389,0.567,0.228,0.722,0.526,0.361,0.539,SUPPORTED
+penalty,imagenetr,100,dup-all|1|l1sq|0.01,last,78.544,0.36,76.902,80.129,77.65,79.439,78.883,78.583,78.167,
+duplication,cub200,100,"every ray x4, l1sq|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"dup-half, altered classes, l1sq|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"dup-half, other classes, l1sq|0.01",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"uneven, altered classes, l1sq|0.01",last,-1.9,0.347,-2.719,-1.172,-2.763,-1.036,-2.169,-1.507,-2.022,SUPPORTED
+duplication,cub200,100,"uneven, other classes, l1sq|0.01",last,0.456,0.132,0.311,0.64,0.129,0.782,0.496,0.309,0.562,SUPPORTED
+penalty,cub200,100,dup-all|1|l1sq|0.01,last,88.521,0.976,86.402,90.466,86.098,90.945,89.483,88.55,87.532,
+duplication,imageneta,100,"every ray x4, l1sq|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, altered classes, l1sq|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, other classes, l1sq|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"uneven, altered classes, l1sq|0.1",last,-2.179,0.579,-3.083,-1.33,-3.618,-0.739,-1.966,-2.834,-1.735,SUPPORTED
+duplication,imageneta,100,"uneven, other classes, l1sq|0.1",last,0.597,0.059,0.427,0.787,0.45,0.743,0.665,0.563,0.563,SUPPORTED
+penalty,imageneta,100,dup-all|1|l1sq|0.1,last,59.293,2.433,55.087,63.12,53.248,65.338,60.764,60.632,56.485,
+duplication,imagenetr,100,"every ray x4, l1sq|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, altered classes, l1sq|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, other classes, l1sq|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"uneven, altered classes, l1sq|0.1",last,-2.088,0.052,-2.766,-1.458,-2.216,-1.96,-2.074,-2.045,-2.145,SUPPORTED
+duplication,imagenetr,100,"uneven, other classes, l1sq|0.1",last,0.398,0.078,0.321,0.484,0.205,0.592,0.439,0.309,0.448,SUPPORTED
+penalty,imagenetr,100,dup-all|1|l1sq|0.1,last,78.65,0.404,77.018,80.267,77.646,79.654,79.017,78.717,78.217,
+duplication,cub200,100,"every ray x4, l1sq|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"dup-half, altered classes, l1sq|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"dup-half, other classes, l1sq|0.1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"uneven, altered classes, l1sq|0.1",last,-1.618,0.205,-2.38,-0.969,-2.126,-1.109,-1.654,-1.801,-1.397,SUPPORTED
+duplication,cub200,100,"uneven, other classes, l1sq|0.1",last,0.419,0.098,0.28,0.575,0.176,0.662,0.452,0.309,0.496,SUPPORTED
+penalty,cub200,100,dup-all|1|l1sq|0.1,last,88.578,0.926,86.437,90.526,86.279,90.877,89.398,88.762,87.574,
+duplication,imageneta,100,"every ray x4, l1sq|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, altered classes, l1sq|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"dup-half, other classes, l1sq|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imageneta,100,"uneven, altered classes, l1sq|1",last,-1.677,0.352,-2.566,-0.813,-2.551,-0.803,-1.851,-1.909,-1.272,SUPPORTED
+duplication,imageneta,100,"uneven, other classes, l1sq|1",last,0.301,0.128,0.159,0.448,-0.017,0.619,0.307,0.426,0.17,SUPPORTED
+penalty,imageneta,100,dup-all|1|l1sq|1,last,58.24,2.205,53.823,62.097,52.761,63.719,59.579,59.447,55.695,
+duplication,imagenetr,100,"every ray x4, l1sq|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, altered classes, l1sq|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"dup-half, other classes, l1sq|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,imagenetr,100,"uneven, altered classes, l1sq|1",last,-1.706,0.219,-2.27,-1.155,-2.25,-1.163,-1.573,-1.959,-1.587,SUPPORTED
+duplication,imagenetr,100,"uneven, other classes, l1sq|1",last,0.265,0.017,0.195,0.344,0.222,0.308,0.248,0.283,0.265,SUPPORTED
+penalty,imagenetr,100,dup-all|1|l1sq|1,last,78.433,0.409,76.76,80.028,77.418,79.448,78.85,78.417,78.033,
+duplication,cub200,100,"every ray x4, l1sq|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"dup-half, altered classes, l1sq|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"dup-half, other classes, l1sq|1",last,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,NOT SUPPORTED
+duplication,cub200,100,"uneven, altered classes, l1sq|1",last,-1.042,0.39,-1.572,-0.584,-2.01,-0.074,-0.625,-1.397,-1.103,SUPPORTED
+duplication,cub200,100,"uneven, other classes, l1sq|1",last,0.224,0.023,0.121,0.337,0.167,0.281,0.198,0.232,0.243,SUPPORTED
+penalty,cub200,100,dup-all|1|l1sq|1,last,87.772,0.697,85.568,89.783,86.04,89.504,88.295,88.041,86.98,
+penalty,imageneta,100,dup-all|1|kl2|1 minus dup-all|1|l2|0.01,last,1.712,0.628,0.905,2.53,0.152,3.272,1.777,1.053,2.304,SUPPORTED
+penalty,imagenetr,100,dup-all|1|kl2|1 minus dup-all|1|l2|0.01,last,0.317,0.058,0.005,0.631,0.173,0.46,0.35,0.25,0.35,SUPPORTED
+penalty,cub200,100,dup-all|1|kl2|1 minus dup-all|1|l2|0.01,last,-1.329,0.177,-2.231,-0.5,-1.767,-0.89,-1.527,-1.272,-1.187,SUPPORTED
+penalty,imageneta,100,dup-all|1|l1|0.01 minus dup-all|1|l2|0.01,last,0.0,0.066,-0.135,0.14,-0.164,0.164,0.066,0.0,-0.066,NOT SUPPORTED
+penalty,imagenetr,100,dup-all|1|l1|0.01 minus dup-all|1|l2|0.01,last,-0.006,0.059,-0.06,0.048,-0.151,0.14,0.05,0.0,-0.067,NOT SUPPORTED
+penalty,cub200,100,dup-all|1|l1|0.01 minus dup-all|1|l2|0.01,last,0.028,0.088,-0.084,0.143,-0.191,0.248,0.127,-0.042,0.0,NOT SUPPORTED
+penalty,imageneta,100,dup-all|1|l1|1 minus dup-all|1|l2|0.01,last,-39.566,1.096,-42.321,-36.745,-42.287,-36.844,-40.355,-38.315,-40.026,SUPPORTED
+penalty,imagenetr,100,dup-all|1|l1|1 minus dup-all|1|l2|0.01,last,-19.883,1.169,-21.6,-18.122,-22.788,-16.979,-19.033,-21.217,-19.4,SUPPORTED
+penalty,cub200,100,dup-all|1|l1|1 minus dup-all|1|l2|0.01,last,-1.442,0.278,-1.999,-0.862,-2.133,-0.751,-1.739,-1.187,-1.399,SUPPORTED
+penalty,imageneta,100,dup-all|1|l1sq|1 minus dup-all|1|l2|0.01,last,-1.317,0.348,-2.369,-0.379,-2.182,-0.451,-1.58,-1.448,-0.922,SUPPORTED
+penalty,imagenetr,100,dup-all|1|l1sq|1 minus dup-all|1|l2|0.01,last,-0.117,0.117,-0.453,0.214,-0.406,0.173,0.017,-0.167,-0.2,NOT SUPPORTED
+penalty,cub200,100,dup-all|1|l1sq|1 minus dup-all|1|l2|0.01,last,-0.735,0.282,-1.191,-0.289,-1.437,-0.034,-1.06,-0.551,-0.594,SUPPORTED
+penalty,imageneta,100,dup-all|1|none|0 minus dup-all|1|l2|0.01,last,0.022,0.076,-0.108,0.152,-0.167,0.211,0.066,0.066,-0.066,NOT SUPPORTED
+penalty,imagenetr,100,dup-all|1|none|0 minus dup-all|1|l2|0.01,last,-0.017,0.029,-0.056,0.017,-0.088,0.055,0.017,-0.033,-0.033,NOT SUPPORTED
+penalty,cub200,100,dup-all|1|none|0 minus dup-all|1|l2|0.01,last,0.028,0.088,-0.069,0.127,-0.191,0.248,0.127,0.0,-0.042,NOT SUPPORTED

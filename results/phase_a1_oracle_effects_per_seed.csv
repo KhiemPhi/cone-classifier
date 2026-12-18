@@ -1,0 +1,295 @@
+table,dataset,tasks,quantity,metric,mean,sd,class_ci_low,class_ci_high,seed_t_low,seed_t_high,seed_1993,seed_1994,seed_1995,verdict
+oracle accuracy,imageneta,100,mean|static,last,60.764,1.568,56.801,64.416,56.87,64.658,61.356,61.949,58.986,
+oracle accuracy,imagenetr,100,mean|static,last,76.017,0.376,74.255,77.807,75.084,76.95,76.25,76.217,75.583,
+oracle accuracy,cub200,100,mean|static,last,85.807,1.159,83.312,88.021,82.929,88.685,86.768,86.132,84.521,
+oracle accuracy,imageneta,100,mean|transported,last,61.4,1.891,57.403,64.816,56.702,66.098,62.804,62.146,59.25,
+oracle accuracy,imagenetr,100,mean|transported,last,76.939,0.268,75.181,78.559,76.273,77.604,77.05,77.133,76.633,
+oracle accuracy,cub200,100,mean|transported,last,87.348,1.025,85.116,89.366,84.801,89.895,88.295,87.489,86.26,
+oracle accuracy,imageneta,100,mean|oracle,last,61.905,2.074,57.997,65.319,56.753,67.056,63.002,63.199,59.513,
+oracle accuracy,imagenetr,100,mean|oracle,last,76.878,0.43,75.155,78.514,75.811,77.945,76.95,77.267,76.417,
+oracle accuracy,cub200,100,mean|oracle,last,88.21,0.377,86.033,90.244,87.274,89.147,88.634,87.913,88.083,
+oracle accuracy,imageneta,100,mean|native,last,60.895,1.609,56.891,64.552,56.9,64.891,61.619,62.014,59.052,
+oracle accuracy,imagenetr,100,mean|native,last,76.244,0.35,74.484,78.008,75.376,77.113,76.517,76.367,75.85,
+oracle accuracy,cub200,100,mean|native,last,85.878,1.208,83.376,88.071,82.878,88.878,86.938,86.132,84.563,
+oracle accuracy,imageneta,100,mean|full,last,61.773,2.36,57.956,65.19,55.91,67.636,63.265,63.002,59.052,
+oracle accuracy,imagenetr,100,mean|full,last,77.061,0.424,75.335,78.663,76.009,78.114,77.15,77.433,76.6,
+oracle accuracy,cub200,100,mean|full,last,88.338,0.331,86.181,90.389,87.515,89.16,88.719,88.126,88.168,
+oracle accuracy,imageneta,100,cone12|static,last,58.855,2.296,54.623,62.717,53.152,64.557,59.908,60.434,56.221,
+oracle accuracy,imagenetr,100,cone12|static,last,77.544,0.324,75.779,79.22,76.74,78.349,77.467,77.9,77.267,
+oracle accuracy,cub200,100,cone12|static,last,86.74,1.176,84.293,88.94,83.818,89.662,88.041,86.429,85.751,
+oracle accuracy,imageneta,100,cone12|transported,last,59.557,2.55,55.44,63.395,53.222,65.891,61.159,60.895,56.616,
+oracle accuracy,imagenetr,100,cone12|transported,last,78.55,0.301,76.902,80.13,77.801,79.299,78.833,78.583,78.233,
+oracle accuracy,cub200,100,cone12|transported,last,88.507,0.894,86.405,90.447,86.287,90.727,89.355,88.592,87.574,
+oracle accuracy,imageneta,100,cone12|oracle,last,60.149,2.262,55.956,63.913,54.531,65.768,61.422,61.488,57.538,
+oracle accuracy,imagenetr,100,cone12|oracle,last,79.167,0.372,77.52,80.745,78.242,80.092,79.283,79.467,78.75,
+oracle accuracy,cub200,100,cone12|oracle,last,89.836,0.196,87.834,91.617,89.349,90.323,89.949,89.61,89.949,
+oracle accuracy,imageneta,100,cone12|matched,last,60.259,2.642,56.018,63.973,53.696,66.822,61.817,61.751,57.209,
+oracle accuracy,imagenetr,100,cone12|matched,last,78.967,0.464,77.335,80.526,77.814,80.119,79.05,79.383,78.467,
+oracle accuracy,cub200,100,cone12|matched,last,90.105,0.024,88.179,91.832,90.044,90.165,90.119,90.076,90.119,
+oracle accuracy,imageneta,100,cone12|native,last,59.074,2.188,54.915,62.891,53.639,64.509,60.237,60.434,56.55,
+oracle accuracy,imagenetr,100,cone12|native,last,77.7,0.317,75.923,79.383,76.913,78.487,77.7,78.017,77.383,
+oracle accuracy,cub200,100,cone12|native,last,86.726,1.153,84.316,88.932,83.862,89.59,87.998,86.429,85.751,
+oracle accuracy,imageneta,100,cone12|full,last,60.193,2.471,55.97,63.927,54.054,66.332,61.685,61.554,57.34,
+oracle accuracy,imagenetr,100,cone12|full,last,79.3,0.391,77.682,80.85,78.33,80.27,79.5,79.55,78.85,
+oracle accuracy,cub200,100,cone12|full,last,89.836,0.234,87.896,91.575,89.256,90.416,89.822,89.61,90.076,
+oracle accuracy,imageneta,100,soft12|static,last,57.889,2.289,53.305,61.969,52.202,63.576,58.723,59.645,55.3,
+oracle accuracy,imagenetr,100,soft12|static,last,77.722,0.092,75.936,79.473,77.494,77.95,77.817,77.717,77.633,
+oracle accuracy,cub200,100,soft12|static,last,86.627,1.254,84.134,88.776,83.512,89.742,87.829,86.726,85.327,
+oracle accuracy,imageneta,100,soft12|transported,last,58.481,2.357,53.864,62.447,52.625,64.338,59.776,59.908,55.76,
+oracle accuracy,imagenetr,100,soft12|transported,last,78.783,0.394,77.112,80.409,77.804,79.762,79.15,78.833,78.367,
+oracle accuracy,cub200,100,soft12|transported,last,88.027,1.247,85.84,89.958,84.929,91.124,89.059,88.38,86.641,
+oracle accuracy,imageneta,100,soft12|oracle,last,58.833,2.433,54.204,62.718,52.788,64.878,60.171,60.303,56.024,
+oracle accuracy,imagenetr,100,soft12|oracle,last,79.139,0.425,77.415,80.79,78.084,80.194,79.35,79.417,78.65,
+oracle accuracy,cub200,100,soft12|oracle,last,89.921,0.088,87.983,91.709,89.702,90.14,89.822,89.992,89.949,
+oracle accuracy,imageneta,100,soft12|matched,last,59.228,2.148,54.595,63.215,53.892,64.563,60.434,60.5,56.748,
+oracle accuracy,imagenetr,100,soft12|matched,last,79.022,0.46,77.338,80.639,77.88,80.165,79.367,79.2,78.5,
+oracle accuracy,cub200,100,soft12|matched,last,89.695,0.278,87.778,91.523,89.004,90.385,89.949,89.737,89.398,
+oracle accuracy,imageneta,100,soft12|native,last,57.67,2.191,53.037,61.738,52.226,63.113,58.591,59.25,55.168,
+oracle accuracy,imagenetr,100,soft12|native,last,77.806,0.187,76.028,79.556,77.34,78.271,77.85,77.967,77.6,
+oracle accuracy,cub200,100,soft12|native,last,86.613,1.276,84.15,88.779,83.443,89.783,87.829,86.726,85.284,
+oracle accuracy,imageneta,100,soft12|full,last,58.964,2.267,54.292,62.94,53.331,64.597,60.105,60.434,56.353,
+oracle accuracy,imagenetr,100,soft12|full,last,79.25,0.548,77.587,80.85,77.887,80.613,79.567,79.567,78.617,
+oracle accuracy,cub200,100,soft12|full,last,89.723,0.418,87.767,91.536,88.684,90.762,89.525,89.44,90.204,
+oracle accuracy,imageneta,100,cone2|static,last,60.456,1.788,56.342,64.317,56.016,64.897,61.422,61.554,58.394,
+oracle accuracy,imagenetr,100,cone2|static,last,76.917,0.449,75.086,78.734,75.8,78.033,76.7,77.433,76.617,
+oracle accuracy,cub200,100,cone2|static,last,86.5,1.116,84.119,88.604,83.728,89.272,87.701,86.302,85.496,
+oracle accuracy,imageneta,100,cone2|transported,last,61.268,2.22,57.204,65.001,55.753,66.784,62.804,62.278,58.723,
+oracle accuracy,imagenetr,100,cone2|transported,last,78.194,0.549,76.517,79.813,76.831,79.558,78.583,78.433,77.567,
+oracle accuracy,cub200,100,cone2|transported,last,87.984,1.006,85.906,89.836,85.486,90.482,89.101,87.701,87.15,
+oracle accuracy,imageneta,100,cone2|oracle,last,61.663,1.578,57.593,65.368,57.744,65.583,62.607,62.541,59.842,
+oracle accuracy,imagenetr,100,cone2|oracle,last,78.361,0.632,76.705,79.959,76.792,79.93,78.683,78.767,77.633,
+oracle accuracy,cub200,100,cone2|oracle,last,89.666,0.107,87.715,91.436,89.401,89.932,89.779,89.567,89.652,
+oracle accuracy,imageneta,100,cone2|native,last,60.654,1.56,56.527,64.457,56.779,64.529,61.619,61.488,58.855,
+oracle accuracy,imagenetr,100,cone2|native,last,77.128,0.439,75.304,78.928,76.038,78.217,77.05,77.6,76.733,
+oracle accuracy,cub200,100,cone2|native,last,86.472,1.097,84.11,88.563,83.747,89.196,87.659,86.26,85.496,
+oracle accuracy,imageneta,100,cone2|full,last,61.729,1.806,57.753,65.349,57.244,66.215,62.804,62.739,59.645,
+oracle accuracy,imagenetr,100,cone2|full,last,78.594,0.627,76.966,80.176,77.037,80.151,78.833,79.067,77.883,
+oracle accuracy,cub200,100,cone2|full,last,89.582,0.024,87.627,91.392,89.521,89.642,89.567,89.567,89.61,
+oracle gaps,imageneta,100,mean|oracle minus mean|static,last,1.141,0.568,0.198,2.198,-0.269,2.551,1.646,1.251,0.527,SUPPORTED
+oracle gaps,imageneta,100,mean|transported minus mean|static,last,0.636,0.704,0.0,1.346,-1.112,2.385,1.448,0.197,0.263,SUPPORTED
+oracle gaps,imageneta,100,mean|oracle minus mean|transported,last,0.505,0.476,-0.063,1.109,-0.678,1.688,0.197,1.053,0.263,NOT SUPPORTED
+recovered fraction (%),imageneta,100,mean vs oracle,last,55.77,,5.69,107.23,,,,,,
+oracle gaps,imagenetr,100,mean|oracle minus mean|static,last,0.861,0.177,0.249,1.498,0.422,1.3,0.7,1.05,0.833,SUPPORTED
+oracle gaps,imagenetr,100,mean|transported minus mean|static,last,0.922,0.125,0.448,1.446,0.611,1.233,0.8,0.917,1.05,SUPPORTED
+oracle gaps,imagenetr,100,mean|oracle minus mean|transported,last,-0.061,0.178,-0.338,0.253,-0.504,0.382,-0.1,0.133,-0.217,NOT SUPPORTED
+recovered fraction (%),imagenetr,100,mean vs oracle,last,107.1,,78.67,200.0,,,,,,
+oracle gaps,cub200,100,mean|oracle minus mean|static,last,2.403,1.005,1.33,3.576,-0.093,4.899,1.866,1.781,3.562,SUPPORTED
+oracle gaps,cub200,100,mean|transported minus mean|static,last,1.541,0.191,0.929,2.209,1.066,2.016,1.527,1.357,1.739,SUPPORTED
+oracle gaps,cub200,100,mean|oracle minus mean|transported,last,0.862,0.834,0.141,1.634,-1.208,2.933,0.339,0.424,1.824,SUPPORTED
+recovered fraction (%),cub200,100,mean vs oracle,last,64.12,,47.85,89.93,,,,,,
+oracle gaps,imageneta,100,cone12|oracle minus cone12|static,last,1.295,0.231,0.311,2.332,0.72,1.869,1.514,1.053,1.317,SUPPORTED
+oracle gaps,imageneta,100,cone12|transported minus cone12|static,last,0.702,0.476,0.12,1.286,-0.481,1.885,1.251,0.461,0.395,SUPPORTED
+oracle gaps,imageneta,100,cone12|oracle minus cone12|transported,last,0.592,0.329,-0.066,1.338,-0.225,1.41,0.263,0.592,0.922,NOT SUPPORTED
+recovered fraction (%),imageneta,100,cone12 vs oracle,last,54.24,,18.73,110.03,,,,,,
+oracle gaps,imagenetr,100,cone12|oracle minus cone12|static,last,1.622,0.173,0.909,2.349,1.191,2.053,1.817,1.567,1.483,SUPPORTED
+oracle gaps,imagenetr,100,cone12|transported minus cone12|static,last,1.006,0.343,0.636,1.407,0.153,1.858,1.367,0.683,0.967,SUPPORTED
+oracle gaps,imagenetr,100,cone12|oracle minus cone12|transported,last,0.617,0.233,0.164,1.099,0.037,1.196,0.45,0.883,0.517,SUPPORTED
+recovered fraction (%),imagenetr,100,cone12 vs oracle,last,61.99,,48.41,83.41,,,,,,
+oracle gaps,cub200,100,cone12|oracle minus cone12|static,last,3.096,1.147,1.875,4.444,0.246,5.946,1.908,3.181,4.198,SUPPORTED
+oracle gaps,cub200,100,cone12|transported minus cone12|static,last,1.767,0.427,1.08,2.543,0.707,2.828,1.315,2.163,1.824,SUPPORTED
+oracle gaps,cub200,100,cone12|oracle minus cone12|transported,last,1.329,0.93,0.545,2.235,-0.982,3.64,0.594,1.018,2.375,SUPPORTED
+recovered fraction (%),cub200,100,cone12 vs oracle,last,57.08,,42.16,74.68,,,,,,
+oracle gaps,imageneta,100,cone12|matched minus cone12|static,last,1.404,0.467,0.421,2.433,0.244,2.565,1.909,1.317,0.987,SUPPORTED
+oracle gaps,imageneta,100,cone12|transported minus cone12|static,last,0.702,0.476,0.12,1.286,-0.481,1.885,1.251,0.461,0.395,SUPPORTED
+oracle gaps,imageneta,100,cone12|matched minus cone12|transported,last,0.702,0.137,0.021,1.429,0.362,1.043,0.658,0.856,0.592,SUPPORTED
+recovered fraction (%),imageneta,100,cone12 vs matched,last,50.0,,15.36,95.83,,,,,,
+oracle gaps,imagenetr,100,cone12|matched minus cone12|static,last,1.422,0.199,0.772,2.12,0.928,1.916,1.583,1.483,1.2,SUPPORTED
+oracle gaps,imagenetr,100,cone12|transported minus cone12|static,last,1.006,0.343,0.636,1.407,0.153,1.858,1.367,0.683,0.967,SUPPORTED
+oracle gaps,imagenetr,100,cone12|matched minus cone12|transported,last,0.417,0.332,0.028,0.808,-0.408,1.242,0.217,0.8,0.233,SUPPORTED
+recovered fraction (%),imagenetr,100,cone12 vs matched,last,70.7,,55.95,96.58,,,,,,
+oracle gaps,cub200,100,cone12|matched minus cone12|static,last,3.364,1.171,2.159,4.689,0.456,6.273,2.078,3.647,4.368,SUPPORTED
+oracle gaps,cub200,100,cone12|transported minus cone12|static,last,1.767,0.427,1.08,2.543,0.707,2.828,1.315,2.163,1.824,SUPPORTED
+oracle gaps,cub200,100,cone12|matched minus cone12|transported,last,1.597,0.896,0.828,2.465,-0.628,3.823,0.763,1.484,2.545,SUPPORTED
+recovered fraction (%),cub200,100,cone12 vs matched,last,52.52,,39.62,66.83,,,,,,
+oracle gaps,imageneta,100,soft12|oracle minus soft12|static,last,0.944,0.438,-0.069,1.987,-0.145,2.032,1.448,0.658,0.724,NOT SUPPORTED
+oracle gaps,imageneta,100,soft12|transported minus soft12|static,last,0.592,0.411,0.024,1.155,-0.429,1.614,1.053,0.263,0.461,SUPPORTED
+oracle gaps,imageneta,100,soft12|oracle minus soft12|transported,last,0.351,0.076,-0.429,1.164,0.162,0.54,0.395,0.395,0.263,NOT SUPPORTED
+recovered fraction (%),imageneta,100,soft12 vs oracle,last,,,,,,,,,,undefined
+oracle gaps,imagenetr,100,soft12|oracle minus soft12|static,last,1.417,0.356,0.705,2.17,0.532,2.302,1.533,1.7,1.017,SUPPORTED
+oracle gaps,imagenetr,100,soft12|transported minus soft12|static,last,1.061,0.304,0.665,1.49,0.306,1.816,1.333,1.117,0.733,SUPPORTED
+oracle gaps,imagenetr,100,soft12|oracle minus soft12|transported,last,0.356,0.202,-0.073,0.826,-0.145,0.856,0.2,0.583,0.283,NOT SUPPORTED
+recovered fraction (%),imagenetr,100,soft12 vs oracle,last,74.9,,56.92,109.74,,,,,,
+oracle gaps,cub200,100,soft12|oracle minus soft12|static,last,3.294,1.315,2.084,4.606,0.027,6.56,1.993,3.265,4.623,SUPPORTED
+oracle gaps,cub200,100,soft12|transported minus soft12|static,last,1.399,0.224,0.858,2.049,0.842,1.957,1.23,1.654,1.315,SUPPORTED
+oracle gaps,cub200,100,soft12|oracle minus soft12|transported,last,1.894,1.296,0.999,2.875,-1.324,5.113,0.763,1.612,3.308,SUPPORTED
+recovered fraction (%),cub200,100,soft12 vs oracle,last,42.49,,31.1,57.54,,,,,,
+oracle gaps,imageneta,100,soft12|matched minus soft12|static,last,1.339,0.438,0.332,2.318,0.25,2.427,1.712,0.856,1.448,SUPPORTED
+oracle gaps,imageneta,100,soft12|transported minus soft12|static,last,0.592,0.411,0.024,1.155,-0.429,1.614,1.053,0.263,0.461,SUPPORTED
+oracle gaps,imageneta,100,soft12|matched minus soft12|transported,last,0.746,0.212,0.084,1.432,0.22,1.272,0.658,0.592,0.987,SUPPORTED
+recovered fraction (%),imageneta,100,soft12 vs matched,last,44.26,,3.69,83.68,,,,,,
+oracle gaps,imagenetr,100,soft12|matched minus soft12|static,last,1.3,0.377,0.641,2.047,0.364,2.236,1.55,1.483,0.867,SUPPORTED
+oracle gaps,imagenetr,100,soft12|transported minus soft12|static,last,1.061,0.304,0.665,1.49,0.306,1.816,1.333,1.117,0.733,SUPPORTED
+oracle gaps,imagenetr,100,soft12|matched minus soft12|transported,last,0.239,0.118,-0.164,0.707,-0.055,0.533,0.217,0.367,0.133,NOT SUPPORTED
+recovered fraction (%),imagenetr,100,soft12 vs matched,last,81.62,,61.88,123.86,,,,,,
+oracle gaps,cub200,100,soft12|matched minus soft12|static,last,3.068,0.977,1.82,4.393,0.641,5.494,2.12,3.011,4.071,SUPPORTED
+oracle gaps,cub200,100,soft12|transported minus soft12|static,last,1.399,0.224,0.858,2.049,0.842,1.957,1.23,1.654,1.315,SUPPORTED
+oracle gaps,cub200,100,soft12|matched minus soft12|transported,last,1.668,0.971,0.754,2.675,-0.744,4.08,0.891,1.357,2.757,SUPPORTED
+recovered fraction (%),cub200,100,soft12 vs matched,last,45.62,,33.06,62.7,,,,,,
+oracle gaps,imageneta,100,cone2|oracle minus cone2|static,last,1.207,0.231,0.157,2.359,0.633,1.781,1.185,0.987,1.448,SUPPORTED
+oracle gaps,imageneta,100,cone2|transported minus cone2|static,last,0.812,0.532,0.153,1.566,-0.51,2.134,1.382,0.724,0.329,SUPPORTED
+oracle gaps,imageneta,100,cone2|oracle minus cone2|transported,last,0.395,0.668,-0.29,1.13,-1.265,2.055,-0.197,0.263,1.119,NOT SUPPORTED
+recovered fraction (%),imageneta,100,cone2 vs oracle,last,67.27,,23.08,169.45,,,,,,
+oracle gaps,imagenetr,100,cone2|oracle minus cone2|static,last,1.444,0.493,0.792,2.139,0.22,2.669,1.983,1.333,1.017,SUPPORTED
+oracle gaps,imagenetr,100,cone2|transported minus cone2|static,last,1.278,0.525,0.807,1.76,-0.026,2.582,1.883,1.0,0.95,SUPPORTED
+oracle gaps,imagenetr,100,cone2|oracle minus cone2|transported,last,0.167,0.145,-0.144,0.5,-0.194,0.528,0.1,0.333,0.067,NOT SUPPORTED
+recovered fraction (%),imagenetr,100,cone2 vs oracle,last,88.46,,72.76,115.94,,,,,,
+oracle gaps,cub200,100,cone2|oracle minus cone2|static,last,3.167,1.043,1.932,4.496,0.577,5.756,2.078,3.265,4.156,SUPPORTED
+oracle gaps,cub200,100,cone2|transported minus cone2|static,last,1.484,0.147,0.871,2.185,1.119,1.849,1.399,1.399,1.654,SUPPORTED
+oracle gaps,cub200,100,cone2|oracle minus cone2|transported,last,1.682,0.926,0.846,2.597,-0.617,3.981,0.679,1.866,2.502,SUPPORTED
+recovered fraction (%),cub200,100,cone2 vs oracle,last,46.88,,33.33,61.88,,,,,,
+recovery comparison,imageneta,100,"remaining gap, cone12 minus mean",last,0.088,0.56,-0.672,0.869,-1.303,1.479,0.066,-0.461,0.658,NOT SUPPORTED
+recovery comparison,imagenetr,100,"remaining gap, cone12 minus mean",last,0.678,0.111,0.326,1.034,0.402,0.953,0.55,0.75,0.733,SUPPORTED
+recovery comparison,cub200,100,"remaining gap, cone12 minus mean",last,0.466,0.185,-0.096,1.148,0.007,0.926,0.254,0.594,0.551,NOT SUPPORTED
+recovery comparison,imageneta,100,"remaining gap, soft12 minus mean",last,-0.154,0.448,-0.967,0.715,-1.267,0.96,0.197,-0.658,0.0,NOT SUPPORTED
+recovery comparison,imagenetr,100,"remaining gap, soft12 minus mean",last,0.417,0.104,0.072,0.78,0.158,0.675,0.3,0.45,0.5,SUPPORTED
+recovery comparison,cub200,100,"remaining gap, soft12 minus mean",last,1.032,0.547,0.389,1.746,-0.327,2.391,0.424,1.187,1.484,SUPPORTED
+recovery comparison,imageneta,100,"remaining gap, cone12 minus soft12",last,0.241,0.397,-0.581,1.068,-0.744,1.227,-0.132,0.197,0.658,NOT SUPPORTED
+recovery comparison,imagenetr,100,"remaining gap, cone12 minus soft12",last,0.261,0.035,-0.016,0.539,0.175,0.347,0.25,0.3,0.233,NOT SUPPORTED
+recovery comparison,cub200,100,"remaining gap, cone12 minus soft12",last,-0.565,0.382,-1.049,-0.087,-1.516,0.385,-0.17,-0.594,-0.933,SUPPORTED
+oracle accuracy,imageneta,100,mean|static,avg5,67.738,2.752,63.551,71.152,60.901,74.575,69.75,68.863,64.601,
+oracle accuracy,imagenetr,100,mean|static,avg5,80.413,0.611,78.775,82.015,78.895,81.932,80.233,81.094,79.912,
+oracle accuracy,cub200,100,mean|static,avg5,89.408,1.906,87.296,91.202,84.674,94.142,90.845,90.132,87.246,
+oracle accuracy,imageneta,100,mean|transported,avg5,68.345,3.019,64.133,71.711,60.847,75.844,70.483,69.661,64.892,
+oracle accuracy,imagenetr,100,mean|transported,avg5,81.317,0.625,79.822,82.816,79.764,82.869,81.18,81.999,80.772,
+oracle accuracy,cub200,100,mean|transported,avg5,90.766,1.437,89.073,92.303,87.197,94.336,91.967,91.159,89.174,
+oracle accuracy,imageneta,100,mean|oracle,avg5,68.82,3.09,64.629,72.187,61.145,76.495,70.896,70.295,65.269,
+oracle accuracy,imagenetr,100,mean|oracle,avg5,81.238,0.755,79.766,82.715,79.363,83.114,81.157,82.031,80.527,
+oracle accuracy,cub200,100,mean|oracle,avg5,91.498,0.974,89.963,92.966,89.078,93.919,92.516,91.406,90.574,
+oracle accuracy,imageneta,100,mean|native,avg5,67.779,2.754,63.625,71.226,60.939,74.62,69.736,68.972,64.631,
+oracle accuracy,imagenetr,100,mean|native,avg5,80.589,0.615,78.954,82.194,79.06,82.118,80.397,81.278,80.093,
+oracle accuracy,cub200,100,mean|native,avg5,89.454,1.908,87.355,91.224,84.716,94.193,90.981,90.066,87.316,
+oracle accuracy,imageneta,100,mean|full,avg5,68.729,3.069,64.558,72.095,61.106,76.352,70.825,70.156,65.207,
+oracle accuracy,imagenetr,100,mean|full,avg5,81.456,0.699,79.998,82.904,79.72,83.191,81.38,82.189,80.798,
+oracle accuracy,cub200,100,mean|full,avg5,91.58,0.902,90.03,93.021,89.34,93.82,92.531,91.47,90.738,
+oracle accuracy,imageneta,100,cone12|static,avg5,65.721,3.054,61.324,69.508,58.134,73.308,67.973,66.946,62.245,
+oracle accuracy,imagenetr,100,cone12|static,avg5,81.173,0.466,79.367,82.863,80.014,82.332,81.057,81.687,80.776,
+oracle accuracy,cub200,100,cone12|static,avg5,89.728,1.869,87.565,91.66,85.085,94.372,91.416,90.05,87.719,
+oracle accuracy,imageneta,100,cone12|transported,avg5,66.366,3.447,61.924,70.122,57.802,74.93,68.972,67.67,62.457,
+oracle accuracy,imagenetr,100,cone12|transported,avg5,82.284,0.389,80.743,83.826,81.319,83.25,82.478,82.538,81.837,
+oracle accuracy,cub200,100,cone12|transported,avg5,91.241,1.285,89.401,92.885,88.049,94.433,92.291,91.624,89.808,
+oracle accuracy,imageneta,100,cone12|oracle,avg5,66.87,3.254,62.44,70.556,58.785,74.955,69.316,68.118,63.176,
+oracle accuracy,imagenetr,100,cone12|oracle,avg5,82.873,0.534,81.349,84.333,81.546,84.201,83.105,83.253,82.262,
+oracle accuracy,cub200,100,cone12|oracle,avg5,92.365,0.529,90.862,93.768,91.05,93.679,92.872,92.406,91.816,
+oracle accuracy,imageneta,100,cone12|matched,avg5,66.959,3.377,62.544,70.664,58.57,75.348,69.471,68.286,63.12,
+oracle accuracy,imagenetr,100,cone12|matched,avg5,82.667,0.404,81.14,84.15,81.662,83.671,82.818,82.973,82.208,
+oracle accuracy,cub200,100,cone12|matched,avg5,92.406,0.476,90.9,93.793,91.224,93.587,92.855,92.454,91.908,
+oracle accuracy,imageneta,100,cone12|native,avg5,65.929,2.973,61.538,69.751,58.544,73.314,68.119,67.124,62.545,
+oracle accuracy,imagenetr,100,cone12|native,avg5,81.313,0.42,79.519,82.98,80.27,82.357,81.168,81.787,80.986,
+oracle accuracy,cub200,100,cone12|native,avg5,89.678,1.885,87.52,91.611,84.996,94.36,91.4,89.97,87.665,
+oracle accuracy,imageneta,100,cone12|full,avg5,66.814,3.526,62.437,70.498,58.055,75.573,69.627,67.956,62.858,
+oracle accuracy,imagenetr,100,cone12|full,avg5,82.957,0.526,81.444,84.429,81.651,84.264,83.191,83.326,82.355,
+oracle accuracy,cub200,100,cone12|full,avg5,92.349,0.478,90.843,93.753,91.162,93.535,92.731,92.502,91.813,
+oracle accuracy,imageneta,100,soft12|static,avg5,64.541,3.398,59.515,68.537,56.101,72.982,66.901,66.076,60.647,
+oracle accuracy,imagenetr,100,soft12|static,avg5,81.517,0.183,79.751,83.23,81.062,81.973,81.374,81.724,81.455,
+oracle accuracy,cub200,100,soft12|static,avg5,89.592,2.101,87.411,91.535,84.374,94.811,91.147,90.428,87.202,
+oracle accuracy,imageneta,100,soft12|transported,avg5,65.372,3.802,60.362,69.244,55.928,74.817,67.808,67.318,60.991,
+oracle accuracy,imagenetr,100,soft12|transported,avg5,82.64,0.267,81.0,84.221,81.978,83.303,82.831,82.756,82.335,
+oracle accuracy,cub200,100,soft12|transported,avg5,90.947,1.65,89.076,92.625,86.849,95.045,92.195,91.57,89.077,
+oracle accuracy,imageneta,100,soft12|oracle,avg5,65.999,3.406,61.201,69.901,57.537,74.461,68.427,67.464,62.105,
+oracle accuracy,imagenetr,100,soft12|oracle,avg5,82.992,0.417,81.393,84.52,81.957,84.027,83.25,83.214,82.511,
+oracle accuracy,cub200,100,soft12|oracle,avg5,92.413,0.496,90.917,93.784,91.181,93.646,92.755,92.64,91.844,
+oracle accuracy,imageneta,100,soft12|matched,avg5,65.99,3.561,61.101,69.863,57.144,74.837,68.354,67.722,61.895,
+oracle accuracy,imagenetr,100,soft12|matched,avg5,82.934,0.385,81.375,84.429,81.977,83.89,83.197,83.112,82.492,
+oracle accuracy,cub200,100,soft12|matched,avg5,92.426,0.67,90.95,93.766,90.76,94.091,93.012,92.57,91.695,
+oracle accuracy,imageneta,100,soft12|native,avg5,64.571,3.368,59.551,68.552,56.204,72.939,67.093,65.874,60.746,
+oracle accuracy,imagenetr,100,soft12|native,avg5,81.696,0.208,79.959,83.379,81.178,82.213,81.597,81.935,81.555,
+oracle accuracy,cub200,100,soft12|native,avg5,89.617,2.073,87.428,91.523,84.469,94.766,91.165,90.424,87.262,
+oracle accuracy,imageneta,100,soft12|full,avg5,65.883,3.524,61.024,69.774,57.13,74.636,68.597,67.151,61.901,
+oracle accuracy,imagenetr,100,soft12|full,avg5,83.007,0.454,81.377,84.555,81.88,84.134,83.322,83.212,82.487,
+oracle accuracy,cub200,100,soft12|full,avg5,92.419,0.367,90.929,93.783,91.507,93.332,92.738,92.502,92.018,
+oracle accuracy,imageneta,100,cone2|static,avg5,67.342,2.842,63.085,70.945,60.282,74.401,69.908,67.83,64.287,
+oracle accuracy,imagenetr,100,cone2|static,avg5,80.935,0.548,79.181,82.621,79.574,82.297,80.514,81.555,80.738,
+oracle accuracy,cub200,100,cone2|static,avg5,89.87,1.874,87.779,91.66,85.216,94.524,91.494,90.296,87.82,
+oracle accuracy,imageneta,100,cone2|transported,avg5,68.098,2.985,63.845,71.599,60.683,75.513,70.36,69.219,64.715,
+oracle accuracy,imagenetr,100,cone2|transported,avg5,82.195,0.532,80.637,83.721,80.873,83.517,82.154,82.747,81.685,
+oracle accuracy,cub200,100,cone2|transported,avg5,91.271,1.317,89.552,92.793,87.998,94.543,92.488,91.453,89.872,
+oracle accuracy,imageneta,100,cone2|oracle,avg5,68.37,2.774,64.199,71.807,61.48,75.26,70.602,69.242,65.265,
+oracle accuracy,imagenetr,100,cone2|oracle,avg5,82.323,0.562,80.766,83.8,80.928,83.718,82.346,82.873,81.75,
+oracle accuracy,cub200,100,cone2|oracle,avg5,92.414,0.628,90.925,93.754,90.855,93.973,92.932,92.594,91.716,
+oracle accuracy,imageneta,100,cone2|native,avg5,67.439,2.584,63.222,71.046,61.02,73.857,69.78,67.87,64.666,
+oracle accuracy,imagenetr,100,cone2|native,avg5,81.08,0.504,79.341,82.767,79.828,82.331,80.715,81.654,80.87,
+oracle accuracy,cub200,100,cone2|native,avg5,89.892,1.846,87.8,91.693,85.306,94.478,91.496,90.306,87.874,
+oracle accuracy,imageneta,100,cone2|full,avg5,68.334,2.709,64.241,71.781,61.604,75.063,70.348,69.398,65.254,
+oracle accuracy,imagenetr,100,cone2|full,avg5,82.566,0.517,81.009,84.04,81.281,83.851,82.574,83.079,82.044,
+oracle accuracy,cub200,100,cone2|full,avg5,92.449,0.571,90.967,93.805,91.03,93.868,92.847,92.706,91.795,
+oracle gaps,imageneta,100,mean|oracle minus mean|static,avg5,1.082,0.386,0.389,1.799,0.123,2.041,1.146,1.432,0.668,SUPPORTED
+oracle gaps,imageneta,100,mean|transported minus mean|static,avg5,0.607,0.276,0.085,1.152,-0.078,1.293,0.733,0.798,0.291,SUPPORTED
+oracle gaps,imageneta,100,mean|oracle minus mean|transported,avg5,0.475,0.139,0.11,0.87,0.129,0.82,0.413,0.634,0.377,SUPPORTED
+recovered fraction (%),imageneta,100,mean vs oracle,avg5,56.13,,15.01,85.3,,,,,,
+oracle gaps,imagenetr,100,mean|oracle minus mean|static,avg5,0.825,0.182,0.21,1.515,0.373,1.277,0.924,0.936,0.615,SUPPORTED
+oracle gaps,imagenetr,100,mean|transported minus mean|static,avg5,0.904,0.044,0.383,1.509,0.795,1.012,0.947,0.905,0.859,SUPPORTED
+oracle gaps,imagenetr,100,mean|oracle minus mean|transported,avg5,-0.079,0.146,-0.321,0.171,-0.442,0.285,-0.023,0.032,-0.244,NOT SUPPORTED
+recovered fraction (%),imagenetr,100,mean vs oracle,avg5,109.52,,83.23,196.56,,,,,,
+oracle gaps,cub200,100,mean|oracle minus mean|static,avg5,2.091,1.089,1.006,3.337,-0.615,4.796,1.67,1.274,3.327,SUPPORTED
+oracle gaps,cub200,100,mean|transported minus mean|static,avg5,1.359,0.495,0.747,2.093,0.128,2.589,1.122,1.026,1.928,SUPPORTED
+oracle gaps,cub200,100,mean|oracle minus mean|transported,avg5,0.732,0.597,0.114,1.42,-0.752,2.216,0.549,0.248,1.4,SUPPORTED
+recovered fraction (%),cub200,100,mean vs oracle,avg5,64.98,,51.61,89.49,,,,,,
+oracle gaps,imageneta,100,cone12|oracle minus cone12|static,avg5,1.149,0.207,0.39,1.933,0.636,1.662,1.343,1.172,0.932,SUPPORTED
+oracle gaps,imageneta,100,cone12|transported minus cone12|static,avg5,0.645,0.399,0.111,1.198,-0.346,1.636,0.998,0.724,0.212,SUPPORTED
+oracle gaps,imageneta,100,cone12|oracle minus cone12|transported,avg5,0.504,0.194,-0.029,1.051,0.023,0.985,0.344,0.448,0.719,NOT SUPPORTED
+recovered fraction (%),imageneta,100,cone12 vs oracle,avg5,56.14,,17.54,103.57,,,,,,
+oracle gaps,imagenetr,100,cone12|oracle minus cone12|static,avg5,1.7,0.304,0.95,2.502,0.945,2.455,2.048,1.566,1.486,SUPPORTED
+oracle gaps,imagenetr,100,cone12|transported minus cone12|static,avg5,1.111,0.289,0.671,1.593,0.394,1.828,1.422,0.851,1.061,SUPPORTED
+oracle gaps,imagenetr,100,cone12|oracle minus cone12|transported,avg5,0.589,0.148,0.214,1.009,0.22,0.957,0.626,0.715,0.425,SUPPORTED
+recovered fraction (%),imagenetr,100,cone12 vs oracle,avg5,65.37,,53.99,80.46,,,,,,
+oracle gaps,cub200,100,cone12|oracle minus cone12|static,avg5,2.636,1.343,1.42,3.99,-0.699,5.971,1.456,2.356,4.097,SUPPORTED
+oracle gaps,cub200,100,cone12|transported minus cone12|static,avg5,1.512,0.609,0.938,2.189,-0.001,3.026,0.875,1.573,2.089,SUPPORTED
+oracle gaps,cub200,100,cone12|oracle minus cone12|transported,avg5,1.124,0.772,0.398,1.984,-0.794,3.042,0.581,0.783,2.008,SUPPORTED
+recovered fraction (%),cub200,100,cone12 vs oracle,avg5,57.37,,45.32,75.53,,,,,,
+oracle gaps,imageneta,100,cone12|matched minus cone12|static,avg5,1.238,0.323,0.495,1.995,0.434,2.041,1.497,1.34,0.875,SUPPORTED
+oracle gaps,imageneta,100,cone12|transported minus cone12|static,avg5,0.645,0.399,0.111,1.198,-0.346,1.636,0.998,0.724,0.212,SUPPORTED
+oracle gaps,imageneta,100,cone12|matched minus cone12|transported,avg5,0.593,0.084,0.084,1.103,0.383,0.803,0.499,0.616,0.663,SUPPORTED
+recovered fraction (%),imageneta,100,cone12 vs matched,avg5,52.11,,14.55,88.06,,,,,,
+oracle gaps,imagenetr,100,cone12|matched minus cone12|static,avg5,1.493,0.244,0.801,2.239,0.888,2.098,1.762,1.286,1.432,SUPPORTED
+oracle gaps,imagenetr,100,cone12|transported minus cone12|static,avg5,1.111,0.289,0.671,1.593,0.394,1.828,1.422,0.851,1.061,SUPPORTED
+oracle gaps,imagenetr,100,cone12|matched minus cone12|transported,avg5,0.382,0.049,0.054,0.754,0.262,0.503,0.34,0.435,0.371,SUPPORTED
+recovered fraction (%),imagenetr,100,cone12 vs matched,avg5,74.41,,61.71,94.8,,,,,,
+oracle gaps,cub200,100,cone12|matched minus cone12|static,avg5,2.677,1.395,1.516,4.018,-0.788,6.142,1.439,2.404,4.189,SUPPORTED
+oracle gaps,cub200,100,cone12|transported minus cone12|static,avg5,1.512,0.609,0.938,2.189,-0.001,3.026,0.875,1.573,2.089,SUPPORTED
+oracle gaps,cub200,100,cone12|matched minus cone12|transported,avg5,1.165,0.82,0.483,2.013,-0.873,3.202,0.564,0.831,2.099,SUPPORTED
+recovered fraction (%),cub200,100,cone12 vs matched,avg5,56.49,,45.03,71.97,,,,,,
+oracle gaps,imageneta,100,soft12|oracle minus soft12|static,avg5,1.457,0.07,0.692,2.224,1.285,1.63,1.527,1.388,1.458,SUPPORTED
+oracle gaps,imageneta,100,soft12|transported minus soft12|static,avg5,0.831,0.453,0.287,1.424,-0.295,1.957,0.907,1.241,0.345,SUPPORTED
+oracle gaps,imageneta,100,soft12|oracle minus soft12|transported,avg5,0.626,0.484,0.021,1.293,-0.575,1.828,0.619,0.146,1.113,SUPPORTED
+recovered fraction (%),imageneta,100,soft12 vs oracle,avg5,57.03,,24.39,97.99,,,,,,
+oracle gaps,imagenetr,100,soft12|oracle minus soft12|static,avg5,1.474,0.41,0.744,2.267,0.455,2.494,1.876,1.49,1.056,SUPPORTED
+oracle gaps,imagenetr,100,soft12|transported minus soft12|static,avg5,1.123,0.299,0.648,1.629,0.381,1.865,1.457,1.032,0.881,SUPPORTED
+oracle gaps,imagenetr,100,soft12|oracle minus soft12|transported,avg5,0.351,0.153,-0.027,0.762,-0.029,0.732,0.42,0.459,0.176,NOT SUPPORTED
+recovered fraction (%),imagenetr,100,soft12 vs oracle,avg5,76.17,,60.95,103.11,,,,,,
+oracle gaps,cub200,100,soft12|oracle minus soft12|static,avg5,2.821,1.606,1.591,4.265,-1.167,6.81,1.609,2.212,4.642,SUPPORTED
+oracle gaps,cub200,100,soft12|transported minus soft12|static,avg5,1.355,0.452,0.811,2.07,0.231,2.479,1.048,1.143,1.874,SUPPORTED
+oracle gaps,cub200,100,soft12|oracle minus soft12|transported,avg5,1.466,1.156,0.676,2.373,-1.404,4.337,0.561,1.07,2.768,SUPPORTED
+recovered fraction (%),cub200,100,soft12 vs oracle,avg5,48.03,,36.4,62.9,,,,,,
+oracle gaps,imageneta,100,soft12|matched minus soft12|static,avg5,1.449,0.199,0.663,2.258,0.954,1.944,1.453,1.646,1.248,SUPPORTED
+oracle gaps,imageneta,100,soft12|transported minus soft12|static,avg5,0.831,0.453,0.287,1.424,-0.295,1.957,0.907,1.241,0.345,SUPPORTED
+oracle gaps,imageneta,100,soft12|matched minus soft12|transported,avg5,0.618,0.257,0.07,1.18,-0.02,1.256,0.546,0.405,0.903,SUPPORTED
+recovered fraction (%),imageneta,100,soft12 vs matched,avg5,57.35,,26.95,92.02,,,,,,
+oracle gaps,imagenetr,100,soft12|matched minus soft12|static,avg5,1.416,0.394,0.685,2.215,0.438,2.395,1.823,1.389,1.037,SUPPORTED
+oracle gaps,imagenetr,100,soft12|transported minus soft12|static,avg5,1.123,0.299,0.648,1.629,0.381,1.865,1.457,1.032,0.881,SUPPORTED
+oracle gaps,imagenetr,100,soft12|matched minus soft12|transported,avg5,0.293,0.119,-0.069,0.7,-0.001,0.588,0.366,0.357,0.157,NOT SUPPORTED
+recovered fraction (%),imagenetr,100,soft12 vs matched,avg5,79.29,,62.47,108.09,,,,,,
+oracle gaps,cub200,100,soft12|matched minus soft12|static,avg5,2.833,1.443,1.604,4.304,-0.752,6.419,1.865,2.142,4.492,SUPPORTED
+oracle gaps,cub200,100,soft12|transported minus soft12|static,avg5,1.355,0.452,0.811,2.07,0.231,2.479,1.048,1.143,1.874,SUPPORTED
+oracle gaps,cub200,100,soft12|matched minus soft12|transported,avg5,1.478,0.991,0.705,2.406,-0.984,3.94,0.817,1.0,2.618,SUPPORTED
+recovered fraction (%),cub200,100,soft12 vs matched,avg5,47.82,,36.49,62.74,,,,,,
+oracle gaps,imageneta,100,cone2|oracle minus cone2|static,avg5,1.028,0.361,0.164,2.01,0.13,1.926,0.695,1.412,0.978,SUPPORTED
+oracle gaps,imageneta,100,cone2|transported minus cone2|static,avg5,0.756,0.548,0.042,1.55,-0.605,2.118,0.452,1.389,0.428,SUPPORTED
+oracle gaps,imageneta,100,cone2|oracle minus cone2|transported,avg5,0.272,0.265,-0.173,0.739,-0.385,0.929,0.242,0.023,0.55,NOT SUPPORTED
+recovered fraction (%),imageneta,100,cone2 vs oracle,avg5,73.55,,16.4,141.4,,,,,,
+oracle gaps,imagenetr,100,cone2|oracle minus cone2|static,avg5,1.387,0.414,0.703,2.118,0.358,2.416,1.832,1.318,1.012,SUPPORTED
+oracle gaps,imagenetr,100,cone2|transported minus cone2|static,avg5,1.26,0.352,0.733,1.843,0.386,2.133,1.64,1.192,0.947,SUPPORTED
+oracle gaps,imagenetr,100,cone2|oracle minus cone2|transported,avg5,0.128,0.063,-0.142,0.412,-0.029,0.285,0.192,0.126,0.065,NOT SUPPORTED
+recovered fraction (%),imagenetr,100,cone2 vs oracle,avg5,90.8,,76.67,116.49,,,,,,
+oracle gaps,cub200,100,cone2|oracle minus cone2|static,avg5,2.544,1.247,1.431,3.863,-0.555,5.642,1.438,2.297,3.896,SUPPORTED
+oracle gaps,cub200,100,cone2|transported minus cone2|static,avg5,1.401,0.57,0.807,2.055,-0.015,2.816,0.994,1.156,2.052,SUPPORTED
+oracle gaps,cub200,100,cone2|oracle minus cone2|transported,avg5,1.143,0.7,0.46,1.907,-0.595,2.882,0.444,1.141,1.844,SUPPORTED
+recovered fraction (%),cub200,100,cone2 vs oracle,avg5,55.06,,43.83,70.51,,,,,,
+recovery comparison,imageneta,100,"remaining gap, cone12 minus mean",avg5,0.029,0.277,-0.511,0.576,-0.659,0.718,-0.068,-0.186,0.342,NOT SUPPORTED
+recovery comparison,imagenetr,100,"remaining gap, cone12 minus mean",avg5,0.667,0.017,0.299,1.058,0.625,0.71,0.649,0.683,0.669,SUPPORTED
+recovery comparison,cub200,100,"remaining gap, cone12 minus mean",avg5,0.392,0.313,-0.071,0.888,-0.387,1.171,0.032,0.535,0.608,NOT SUPPORTED
+recovery comparison,imageneta,100,"remaining gap, soft12 minus mean",avg5,0.152,0.614,-0.458,0.794,-1.373,1.677,0.206,-0.488,0.736,NOT SUPPORTED
+recovery comparison,imagenetr,100,"remaining gap, soft12 minus mean",avg5,0.43,0.011,0.1,0.783,0.402,0.458,0.442,0.427,0.42,SUPPORTED
+recovery comparison,cub200,100,"remaining gap, soft12 minus mean",avg5,0.734,0.682,0.191,1.283,-0.961,2.429,0.012,0.822,1.368,SUPPORTED
+recovery comparison,imageneta,100,"remaining gap, cone12 minus soft12",avg5,-0.122,0.372,-0.692,0.481,-1.047,0.802,-0.275,0.302,-0.394,NOT SUPPORTED
+recovery comparison,imagenetr,100,"remaining gap, cone12 minus soft12",avg5,0.237,0.027,0.004,0.489,0.171,0.304,0.207,0.256,0.249,SUPPORTED
+recovery comparison,cub200,100,"remaining gap, cone12 minus soft12",avg5,-0.342,0.393,-0.72,-0.002,-1.319,0.634,0.02,-0.287,-0.76,NOT SUPPORTED
